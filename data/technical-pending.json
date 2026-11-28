@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T20:00:16+01:00",
+  "generated_at": "2026-11-28T21:29:50+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -693,6 +693,27 @@
     ],
     "migliori-notebook": [
       {
+        "title": "MSI Cyborg 15 C2WFO-609ITY - Notebook Gaming. 15.6\" FHD, 144Hz | NVIDIA RTX 5060, GDDR7 8GB, Intel Core 7 240H, DDR4 16GBSSD 1TB PCIe4, Win 11 Home, [Layout e Garanzia ITA]",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "msi Cyborg A15 Max C1PWF-087ITY, Notebook Gaming 15.6\" FHD 144Hz, AMD Ryzen 9 180, NVIDIA RTX 5060 8GB, 1TB SSD PCIe4, DDR5 16GB, WiFi 6E, Win 11 Home [Layout e Garanzia ITA]",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HP OmniBook 3 16-by0003slx 16\" IPS, AMD Ryzen 5 40, 8GB, 512GB, Win11 | Notebook, AMD Radeon 610M, Display 16\" 2K (1920 x 1200) IPS 300 Nits, Windows 11, 16-by0003slx, Argento, QWE",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
         "ean": "",
@@ -1057,13 +1078,6 @@
     "migliori-monitor": [
       {
         "title": "BTICINO 317913 Videocitofono Easykit Essential, Kit Monofamiliare Espandibile, Plug-In 2 Fili, Monitor 7\" a Colori, Vivavoce, Visione Notturna, Audio Bidirezionale, Pulsantiera Est",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Gawfolk Monitor PC da gioco curvo ultra‑wide DQHD da 49 pollici, 165Hz | 1500R, 32:9 (5120×1440), 1MS, AdaptiveSync, 120% sRGB, altoparlanti integrati, altezza regolabile, HDMI2.1 ",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1452,13 +1466,6 @@
     ],
     "migliori-console-gaming": [
       {
-        "title": "Logitech G G29 Driving Force volante da corsa e pedali con ritorno di forza dinamico, PS5, PS4, PC, Mac,Driving Force Leva di Cambio,6 Marce di Velocità manopola ad H,Pomello del C",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Playstation 5 Console Edizione Digital Slim",
         "merchant": "",
         "ean": "",
@@ -1736,13 +1743,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "INTERPHONE LINK HD- Doppio - Interfono Casco Moto Auricolari Stereo Alta Fedeltà 40mm, Uso Pilota - Pilota, Distanza 300Mt, Autonomia 20 Ore, GPS, TFT, Impermeabile IPX67",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1922,6 +1922,13 @@
         "merchant": "unieuro",
         "ean": "1200130005060",
         "mpn": "JBLLIVE670NCSAT",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HyperX Cloud Mini – Gaming Headset (Multicolore)",
+        "merchant": "unieuro",
+        "ean": "0197192348017",
+        "mpn": "7G8F3AA",
         "status": "da_verificare"
       }
     ],
@@ -2197,20 +2204,6 @@
     ],
     "migliori-lavatrici": [
       {
-        "title": "COMFEE' Lavatrice Slim 9 kg Classe A 1400 Giri Motore BLDC Silenzioso | 15 Programmi, Steam, Quick Wash e Design Compatto per Famiglie e Grandi Carichi CFP01EW90W",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "COMFEE' Lavatrice Ultra Slim 7 kg Classe Motore BLDC | Vapore Igienizzante, Baby Care e 16 Programmi per Piccole Famiglie e Spazi Ridotti CFP01EW70W",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
         "merchant": "",
         "ean": "",
@@ -2219,6 +2212,13 @@
       },
       {
         "title": "Candy ProWash 300 Lavatrice 9 Kg, 1400 Giri, Classe A-20%, Bianca",
+        "merchant": "",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "COMFEE' Lavatrice Slim 9 kg Classe A 1400 Giri Motore BLDC Silenzioso",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -2284,6 +2284,13 @@
         "title": "COMFEE' Lavatrice Ultra Slim 6 kg Classe A Motore BLDC | Vapore Igienizzante, Baby Care e 16 Programmi per Piccoli Appartamenti CFP01EW60W",
         "merchant": "amazon",
         "ean": "6945878358553",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "COMFEE' Lavatrice Ultra Slim 7 kg Classe Motore BLDC | Vapore Igienizzante, Baby Care e 16 Programmi per Piccole Famiglie e Spazi Ridotti CFP01EW70W",
+        "merchant": "amazon",
+        "ean": "6945878358560",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2742,20 +2749,6 @@
     ],
     "migliori-moda": [
       {
-        "title": "Joma 101334.331.M Pantaloni Lunghi Sportivi, Cleo II, Uomo, Marino, M",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Barbie Pigiama Intero Bambina e Adolescente con Cappuccio - Regalo Ragazza (Rosa, 7-8 Anni)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -2948,6 +2941,20 @@
         "title": "Magliette Divertenti Scritte Ironiche - Essere Normale Maglietta",
         "merchant": "amazon",
         "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Marvel Classic Logo Spider-Man Fill Maglietta",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Confezione da 5 Pezzi - Maglietta a Maniche Corte 100% Cotone - 5-TS135, Nero, L",
+        "merchant": "amazon",
+        "ean": "8434152678114",
         "mpn": "",
         "status": "da_verificare"
       }
