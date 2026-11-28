@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T21:29:50+01:00",
+  "generated_at": "2026-11-28T23:00:13+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -1077,13 +1077,6 @@
     ],
     "migliori-monitor": [
       {
-        "title": "BTICINO 317913 Videocitofono Easykit Essential, Kit Monofamiliare Espandibile, Plug-In 2 Fili, Monitor 7\" a Colori, Vivavoce, Visione Notturna, Audio Bidirezionale, Pulsantiera Est",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
         "ean": "",
@@ -1722,27 +1715,6 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
-        "title": "Cuffie Bluetooth Auricolari Bluetooth 5.4 con 4 Mic, 56Ore HiFi Stereo | Cuffie Wireless in-Ear, ENC Cancellazione Rumore Cuffie Senza Fili, Cuffiette Bluetooth IP7 Impermeabile To",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Cuffie Bluetooth, Auricolari Bluetooth 5.4 In Ear HD HiFi Stereo con 4 Mic | Cuffiette Bluetooth 36 Ore LED Display, Cuffie Senza Fili IP7 Impermeabili, USB-C, Touch Control, Nero ",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Cuffie Bluetooth, Auricolari Bluetooth Stereo HiFi, 2026 Cuffie Wireless In Ear con 4 ENC HD, Cuffiette Sport Touch Control, Cuffie Senza Fili con 40H Display LED, Earbuds per Andr",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1929,6 +1901,27 @@
         "merchant": "unieuro",
         "ean": "0197192348017",
         "mpn": "7G8F3AA",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Marshall MAJOR IV Cuffie Con cavo e senza cavo A Padiglione MUSICA USB tipo C Bluetooth Nero",
+        "merchant": "unieuro",
+        "ean": "7340055379458",
+        "mpn": "MRS1005773",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Bianco",
+        "merchant": "unieuro",
+        "ean": "4548736142817",
+        "mpn": "SONWHCH520W.CE7",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Blu",
+        "merchant": "unieuro",
+        "ean": "4548736142862",
+        "mpn": "SONWHCH520L.CE7",
         "status": "da_verificare"
       }
     ],
@@ -2204,8 +2197,22 @@
     ],
     "migliori-lavatrici": [
       {
-        "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
-        "merchant": "",
+        "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A | Lavatrice con vapore, Riconoscimento del carico, Motore silenzioso e duraturo con 10 anni di assistenza, Made",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "COMFEE' Lavatrice 9 kg Classe A1400 Giri Motore Inverter Silenzioso | Vapore Igienico, Wool, Lavaggio Rapido e Pannello Touch per Famiglie e Grandi Carichi di Bucato CFP03EW90W-IT",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Hotpoint Ariston NFR89W IT - Lavatrice 9 kg | Libera Installazione, Carica Frontale. 1400 Giri/min, Classe A-20%. Anti Allergy, Igiene Vapore, 85 x 59,5 x 60,5 cm (AxLxP)",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2249,13 +2256,6 @@
         "title": "Samsung Lavatrice Crystal Clean WW90CGC04DTEET Libera installazione, 9 Kg, Wifi, Ecobubble, Vapore, Carica Frontale, 60l x 85h x 55p cm",
         "merchant": "amazon",
         "ean": "8806095210803",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "COMFEE' Lavatrice 9 kg Classe A1400 Giri Motore Inverter Silenzioso | Vapore Igienico, Wool, Lavaggio Rapido e Pannello Touch per Famiglie e Grandi Carichi di Bucato CFP03EW90W-IT",
-        "merchant": "amazon",
-        "ean": "6945878356726",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2404,13 +2404,6 @@
         "merchant": "unieuro",
         "ean": "8806084273680",
         "mpn": "D2R3S08NSWW.ABWQP",
-        "status": "da_verificare"
-      },
-      {
-        "title": "LG F4NX5009TKB Lavatrice Intelligente 9 kg Classe A 40% Bianoc/Nero",
-        "merchant": "unieuro",
-        "ean": "8806096639238",
-        "mpn": "F4NX5009TKBABWQPI",
         "status": "da_verificare"
       }
     ],
