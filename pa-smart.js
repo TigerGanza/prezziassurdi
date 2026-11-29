@@ -3,11 +3,38 @@ let installEvent=null,installed=matchMedia('(display-mode: standalone)').matches
 const key='pa_smart_search_dismiss_v12', installKey='pa_smart_app_installed_v12';
 function stored(k){try{return localStorage.getItem(k)==='1';}catch(_){return false;}}
 function save(k){try{localStorage.setItem(k,'1');}catch(_){}}
-let closedThisPage=false;
-function closePanel(){closedThisPage=true;save(key);const panel=document.getElementById('pa-smart-panel');if(panel)panel.hidden=true;}
+let closedThisPage=false, status=installed?'yes':'pending', history=stored(installKey), installGraceUntil=0, generation=0;
+const inInstallGrace=()=>Date.now()<installGraceUntil;
+if(installed){history=true;save(installKey);}
+function renderState(){
+ const panel=document.getElementById('pa-smart-panel'), reopen=document.getElementById('pa-smart-reopen'), button=document.getElementById('pa-smart-install');
+ if(!panel||!reopen||!button)return;
+ const suppress=installed||inInstallGrace()||status==='yes';
+ button.hidden=suppress;reopen.hidden=suppress||status==='pending';
+ panel.hidden=suppress||status==='pending'||closedThisPage||(status==='unknown'&&history)||(!history&&stored(key));
+}
+function closePanel(){closedThisPage=true;if(!history)save(key);renderState();}
 function track(name,params={}){try{if(localStorage.getItem('pa_analytics_consent_v1')==='yes'&&typeof window.gtag==='function')window.gtag('event',name,{...params,page_location:location.origin+location.pathname});}catch(_){} }
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;});
-window.addEventListener('appinstalled',()=>{installed=true;installEvent=null;save(installKey);track('pa_app_installed');closePanel();const b=document.getElementById('pa-smart-reopen');if(b)b.hidden=true;});
+function reliableAPI(){
+ const ua=navigator.userAgent||'';const m=ua.match(/(?:Chrome|Edg)\/(\d+)/);return typeof navigator.getInstalledRelatedApps==='function'&&!!m&&(/Android/i.test(ua)?Number(m[1])>=84:Number(m[1])>=140);
+}
+async function refreshStatus(){
+ if(installed||inInstallGrace()){status='yes';renderState();return;}
+ const token=++generation;
+ if(reliableAPI()){
+  const timer=setTimeout(()=>{if(token===generation&&!inInstallGrace()&&status==='pending'){status=installEvent?'no':'unknown';renderState();}},1800);
+  try{
+   const apps=await navigator.getInstalledRelatedApps();
+   if(token!==generation||inInstallGrace())return;
+   if(!Array.isArray(apps))throw Error('Invalid installed apps result');
+   if(apps.some(a=>a.platform==='webapp')){history=true;save(installKey);status='yes';}
+   else status='no';
+  }catch(_){if(token!==generation||inInstallGrace())return;status=installEvent?'no':'unknown';}finally{clearTimeout(timer);}
+ }else status=installEvent?'no':'unknown';
+ renderState();
+}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();if(inInstallGrace()||installed)return;installEvent=e;refreshStatus();});
+window.addEventListener('appinstalled',()=>{installGraceUntil=Date.now()+30000;generation++;status='yes';installEvent=null;history=true;save(installKey);track('pa_app_installed');renderState();});
 function boot(){
  const source=new URLSearchParams(location.search).get('utm_source');
  if(source==='opensearch')track('pa_browser_search_open');
@@ -20,9 +47,11 @@ function boot(){
  document.body.appendChild(panel);
  const reopen=document.createElement('button');reopen.type='button';reopen.id='pa-smart-reopen';reopen.textContent='Aggiungi Prezzi Assurdi al tuo dispositivo';form.insertAdjacentElement('afterend',reopen);
  const el=id=>document.getElementById(id),help=el('pa-smart-help'),install=el('pa-smart-install');
- if(installed||stored(installKey)){install.hidden=true;reopen.hidden=true;}
- else if(!stored(key)&&!closedThisPage)panel.hidden=false;
- reopen.onclick=()=>{panel.hidden=false;help.hidden=true;el('pa-smart-hide').focus();};
+ renderState();
+ refreshStatus();
+ window.addEventListener('pageshow',e=>{if(e.persisted)refreshStatus();});
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshStatus();});
+ reopen.onclick=()=>{if(installed||inInstallGrace()||status==='yes')return;closedThisPage=false;panel.hidden=false;help.hidden=true;el('pa-smart-hide').focus();};
  const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),android=/Android/i.test(ua);
  const show=html=>{help.innerHTML=html;help.hidden=false;};
  el('pa-smart-hide').onclick=()=>{closePanel();help.hidden=true;if(document.activeElement===el('pa-smart-hide')&&!reopen.hidden)reopen.focus();};
