@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T12:40:08+01:00",
+  "generated_at": "2026-11-29T14:18:41+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -693,6 +693,20 @@
     ],
     "migliori-notebook": [
       {
+        "title": "Lenovo IdeaPad Slim 3 14\" Notebook Intel Core 7 350, 16GB RAM, 512GB SSD | IPS Windows 11, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non i",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "ASUS Chromebook CM1405CM4A |Notebook con display 14\" FHD 60Hz |MediaTek™ Kompanio 540 | RAM 4GB|64G eMMC|ChromeOS | GRAY",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Zenbook 14 UX3480QA#B0H26232VY, Notebook con display 14\" OLED, 60Hz,Snapdragon® X X1 26 100 Processor,RAM 16GB, 512GB SSD, WIN11 Home, Blu",
         "merchant": "amazon",
         "ean": "",
@@ -717,13 +731,6 @@
         "title": "Lenovo Notebook Ram 16GB CPU Intel i5-1342H Monitor 15.6\" Full HD SSD 512 GB LAN, HDMI, USB Win 11 Pro e Libre Office Pc portatile pronto all'uso - Colore Nero",
         "merchant": "",
         "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Lenovo IdeaPad Slim 3 14\" Notebook Intel Core 7 350, 16GB RAM, 512GB SSD | IPS Windows 11, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore non i",
-        "merchant": "amazon",
-        "ean": "0828143069476",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1091,8 +1098,8 @@
     ],
     "migliori-monitor": [
       {
-        "title": "TCL 27P2A Monitor Gaming, 27 \", 2K UltraWide QHD, 2560 x 1440 Pixel, tempo di risposta 1 ms, refresh rate 200 Hz",
-        "merchant": "mediaworld",
+        "title": "LG Monitor 27US500, 27\" Ultra HD 4K, IPS, HDR 10 per lavoro e studio | Colori accurati con DCI-P3 90%, Refresh Rate 60Hz, FreeSync, HDMI 2.0, DP, Uscita Cuffie, Bianco",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2225,15 +2232,8 @@
     ],
     "migliori-lavatrici": [
       {
-        "title": "Hotpoint Ariston Ariston Lavatrice SLIM RSSG725DIT 7kg Classe B Antimacchi",
-        "merchant": "unieuro",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "LG F4WR6010AGW Lavatrice 10kg AI DD, Serie R5, Classe A-10%, 1400 giri, TurboWash 360, Lavaggio a vapore, White",
-        "merchant": "unieuro",
+        "title": "Cecotec Lavatrice Asciugatrice 8-5Kg Carico Frontale Bolero Wash&Dry 8580 Inverter Ice Blue A. 1400RPM, 16 Programmi, Inverter Plus, SteamMax, OnSmart, Smooth Wash, SpaCare, Guarni",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2432,6 +2432,13 @@
         "merchant": "unieuro",
         "ean": "8806095550282",
         "mpn": "WW90DB7U34GWU3",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Lavatrice Crystal Clean 8 kg WW80CGC04DAEET",
+        "merchant": "unieuro",
+        "ean": "8806095210285",
+        "mpn": "WW80CGC04DAEET",
         "status": "da_verificare"
       }
     ],
@@ -2770,7 +2777,7 @@
     ],
     "migliori-moda": [
       {
-        "title": "Amazon Essentials Felpa con Cappuccio da Donna in Felpa con Cappuccio e Zip Intera (Disponibile in Taglie Forti), UVA, XXL",
+        "title": "Tommy Hilfiger Pantaloni Chino Larghi Pieghettati Bambino KB0KB09780 Chino, Beige (Classic Beige), 4 Anni",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
