@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T21:16:41+01:00",
+  "generated_at": "2026-11-29T22:48:15+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -942,6 +942,27 @@
     ],
     "migliori-tablet": [
       {
+        "title": "Microsoft Surface Pro, 12\" | Snapdragon X Plus | 8GB RAM, 256GB SSD | 12\" LCD Touchscreen | Platino | Windows 11 Home | 1ª edizione",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Microsoft Surface Pro, 13\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD | 13\" OLED Touchscreen | Copilot+ PC | Platino | Windows 11 Home | Ultimo modello (12ª edizione)",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Microsoft Surface Pro, 13\" | Snapdragon X2 Elite | 16GB RAM, 1TB SSD | 13\" OLED Touchscreen | Copilot+ PC | Nero | Windows 11 Home | Ultimo modello (12ª edizione)",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Android 16 Tablet 12 Pollici con Gemini AI, Tablet con Cover, Tastiera & Mouse, Unisoc T615 Octa-Core, 36 GB RAM + 256 GB ROM + 1 TB TF, 2000x1200 Display HD, Fotocamera Doppia 5MP",
         "merchant": "amazon",
         "ean": "",
@@ -1077,27 +1098,6 @@
     ],
     "migliori-monitor": [
       {
-        "title": "AOC Gaming Monitor 24B36X 24 pollici 1920x1080, FHD, 144Hz, IPS Panel, 4ms GtG, (HDMI1x 1.4) HDR10, Nero",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "LG Monitor 24U411B 2026, 24\" Full HD IPS 144Hz FreeSync Premium | Colori accurati con HDR10, sRGB 99% e immagini fluide a 144Hz, ideale per lavoro, studio, streaming e gaming",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "LG Monitor 27U411B 27\" IPS Full HD 144Hz per lavoro, studio e gaming | 1ms MBR, colori accurati sRGB 99%, schermo antiriflesso, Flicker Safe e Reader Mode per il comfort visivo",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
         "ean": "",
@@ -1127,6 +1127,13 @@
       },
       {
         "title": "PHILIPS Monitor per PC 27E2N1100L - 27 FHD - VA - 1 ms - 100 Hz - Sincronizzazione adattiva",
+        "merchant": "",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "LG 27U411B Monitor 27\" Full HD (1920x1080) IPS 144Hz, 1ms MBR, HDR10, FreeSync Premium, sRGB 99%, HDMI, Schermo Antiriflesso, Design Borderless, Nero",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -1736,27 +1743,6 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
-        "title": "YAMAHA HPH-100 Cuffie On-Ear, Nero | Cuffie On-Ear ad Archetto con Vestibilità Confortevole, Suono Dinamico di Alta Qualità, Ideali per Tastiere Digitali Yamaha",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony MDR-7506 Cuffie monitor da studio chiuse con filo | Cuffie da studio, da 10 Hz a 20 kHz, registrazione e missaggio in studio, 63 ohm, design leggero e pieghevole (227 g), nero",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Soundcore di Anker Q20i, Cuffie Bluetooth Over-Ear con Cancellazione Rumore | ANC ibrida, 40 ore con ANC, audio Hi-Res, bassi potenti, modalità trasparenza, connessione wireless e ",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Soundcore di Anker Liberty 5, Cuffie Bluetooth In Ear con ANC, Dolby Audio | ANC in Tempo Reale, Riduzione della Voce 2X più Forte, Chiamate Chiare con 6 Mic IA, Lunga Durata, Nero",
         "merchant": "amazon",
         "ean": "6950469699748",
@@ -1774,6 +1760,13 @@
         "title": "Soundcore di Anker Space One, Cuffie Bluetooth Over-Ear con ANC Adattiva | Riduzione voce umana 2X più forte, 40 ore con ANC, audio Hi-Res Wireless LDAC, chiamate chiare e controll",
         "merchant": "amazon",
         "ean": "0194644127015",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Soundcore di Anker Q20i, Cuffie Bluetooth Over-Ear con Cancellazione Rumore | ANC ibrida, 40 ore con ANC, audio Hi-Res, bassi potenti, modalità trasparenza, connessione wireless e ",
+        "merchant": "amazon",
+        "ean": "1946441357206",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1943,6 +1936,20 @@
         "merchant": "unieuro",
         "ean": "7340055379458",
         "mpn": "MRS1005773",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Bianco",
+        "merchant": "unieuro",
+        "ean": "4548736142817",
+        "mpn": "SONWHCH520W.CE7",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Blu",
+        "merchant": "unieuro",
+        "ean": "4548736142862",
+        "mpn": "SONWHCH520L.CE7",
         "status": "da_verificare"
       }
     ],
@@ -2138,6 +2145,20 @@
       }
     ],
     "aspirapolvere-senza-fili-in-offerta": [
+      {
+        "title": "coovy SU7 Ultra Aspirapolvere senza Fili 650W/55000Pa/80Min Scopa Elettrica | Potente, Sta in Piedi da Solo, LED Touchscreen, Spazzola Anti Groviglio, per Tappeti Pavimento Peli An",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Dyson V8 Origin Aspirapolvere Senza Fili Potente, Scopa Elettrica Portatile | Scopa elettrica senza fili, leggera e senza sacco. Aspirazione 130 AW¹, fino a 40 min di autonomia², s",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
