@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T05:04:50+01:00",
+  "generated_at": "2026-11-29T06:35:11+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -388,6 +388,13 @@
     ],
     "tv-in-offerta": [
       {
+        "title": "LG OLED AI 65 Pollici, Serie B6E 2026 Smart TV 4K - OLED65B6ELC | Nero Perfetto, Dolby Vision & Atmos, Processore α8 Gen3, AI Magic Remote, WebOS con Gemini, Gaming VRR e G-Sync",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Xiaomi TV 32 pollici 2026, HD Smart TV Fire TV Dolby Audio L32MB-FAVEU | DTS-HD,DTS Virtual:X, DTS-HD, Alexa Voice Control, Compatible with Apple AirPlay",
         "merchant": "amazon",
         "ean": "6941948710535",
@@ -589,16 +596,16 @@
         "ean": "5901292530280",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "XIAOMI TV F 65 2025, 65 pollici (165 cm),4K UHD,Smart TV, Fire TV,Triple Tuner DVB-C/S/S2/T/T2, HDR10,MEMC, Modalità Game Boost 120Hz, Controllo Vocale Alexa, 2GB+32GB, Compatibile",
-        "merchant": "amazon",
-        "ean": "6941948706705",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "offerte-tv-55-65-pollici": [
+      {
+        "title": "LG OLED AI 65 Pollici, Serie B6E 2026 Smart TV 4K - OLED65B6ELC | Nero Perfetto, Dolby Vision & Atmos, Processore α8 Gen3, AI Magic Remote, WebOS con Gemini, Gaming VRR e G-Sync",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Hisense 55E7S PRO Smart TV 55\" QLED Ultra HD 4K 144Hz HDR Dolby Vision IQ | Dolby Atmos, VIDAA OS, Native 144Hz Game Mode, AI 4K Upscaling, IMAX, VIDAA OS, WiFi, BT, Airplay2, Alex",
         "merchant": "amazon",
@@ -701,13 +708,6 @@
       },
       {
         "title": "msi Cyborg A15 Max C1PWF-087ITY, Notebook Gaming 15.6\" FHD 144Hz, AMD Ryzen 9 180, NVIDIA RTX 5060 8GB, 1TB SSD PCIe4, DDR5 16GB, WiFi 6E, Win 11 Home [Layout e Garanzia ITA]",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HP OmniBook 3 16-by0003slx 16\" IPS, AMD Ryzen 5 40, 8GB, 512GB, Win11 | Notebook, AMD Radeon 610M, Display 16\" 2K (1920 x 1200) IPS 300 Nits, Windows 11, 16-by0003slx, Argento, QWE",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -2111,6 +2111,20 @@
     ],
     "aspirapolvere-senza-fili-in-offerta": [
       {
+        "title": "Proscenic P11 Ultra Aspirapolvere senza fili 500W/50Min/50KPA | Scopa Elettrica senza Fili Potente con Spazzola Anti-Groviglio, Display LED, Batteria Rimovibile, per Pavimenti/Tapp",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Lefant V1 Aspirapolvere Senza Fili Scopa Elettrica Potente Filo Batteria | Cordless Vacuum Cleaner Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti Peli di",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
         "ean": "",
@@ -2614,6 +2628,13 @@
     ],
     "friggitrici-ad-aria-offerte-confronto": [
       {
+        "title": "Cecotec Friggitrice ad Aria 8,5L doppio Grill e Affumicatore Cecofry&Grill Smokin' 8500 Plus. 2200 W, Doratura perfetta, Gusto Griglia, Temperatura regolabile 200º máx, 10 Menu, Pi",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Instant Pot - Friggitrice ad Aria Vortex Dual Truffle da 8L: formato famiglia con doppio cestello da 4L. 8 funzioni in 1: essicca, griglia, cuoce al forno, arrostisce, riscalda e m",
         "merchant": "amazon",
         "ean": "0810102268334",
@@ -2734,6 +2755,34 @@
       }
     ],
     "migliori-moda": [
+      {
+        "title": "Lacoste Tech Uomo - Sneakers Bianco - Taglia 40 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Jordan Luka Uomo - Sneakers Viola - Taglia 42.5 - Pelle",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Nike A'Two Uomo - Sneakers Bianco - Taglia 40.5 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Nike A'Two Uomo - Sneakers Bianco - Taglia 40 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
@@ -2915,37 +2964,37 @@
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Never Ever Give Up Inspirational Citazioni motivazionali Detti Maglietta",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Magliette Divertenti Scritte Ironiche - Essere Normale Maglietta",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Marvel Classic Logo Spider-Man Fill Maglietta",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Confezione da 5 Pezzi - Maglietta a Maniche Corte 100% Cotone - 5-TS135, Nero, L",
-        "merchant": "amazon",
-        "ean": "8434152678114",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
+      {
+        "title": "Lacoste Tech Uomo - Sneakers Bianco - Taglia 40 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Jordan Luka Uomo - Sneakers Viola - Taglia 42.5 - Pelle",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Nike A'Two Uomo - Sneakers Bianco - Taglia 40.5 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Nike A'Two Uomo - Sneakers Bianco - Taglia 40 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
@@ -3125,34 +3174,6 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 44 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492766",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 44.5 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492988",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 47 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492780",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Viola Taglia 40.5 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492223",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Viola Taglia 41 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492292",
         "mpn": "",
         "status": "da_verificare"
       }
