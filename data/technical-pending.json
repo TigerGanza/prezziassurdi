@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T08:04:50+01:00",
+  "generated_at": "2026-11-29T09:40:11+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -2749,6 +2749,13 @@
     ],
     "migliori-moda": [
       {
+        "title": "Amazon Essentials Felpa con Cappuccio da Donna in Felpa con Cappuccio e Zip Intera (Disponibile in Taglie Forti), UVA, XXL",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 45 - Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "",
@@ -2948,13 +2955,6 @@
         "title": "PUMA Sneakers Club II Era Unisex, White-Black-Vapor Gray, 37 EU | Eredità calcistica in pelle e suede, intersuola strutturata per muoversi comodi in città",
         "merchant": "amazon",
         "ean": "4067979300148",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Saucony Jazz Original Vintage, Sneaker Uomo, Black Silver White, 44 EU",
-        "merchant": "amazon",
-        "ean": "0883799403517",
         "mpn": "",
         "status": "da_verificare"
       }
