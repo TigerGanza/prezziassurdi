@@ -1,5 +1,22 @@
 [
   {
+    "asin": "B0HPGSZWJW",
+    "title": "Polase Sport Integratore Magnesio e Potassio, Gusto Arancia, 3x10 Bustine | con Vitamina C, Sali Minerali e Maltodestrine",
+    "price": 31.8,
+    "old_price": 53.7,
+    "discount": 41.0,
+    "image": "https://m.media-amazon.com/images/I/51k2BT6R7UL._SL500_.jpg",
+    "url": "https://www.amazon.it/dp/B0HPGSZWJW?tag=prezziassur00-21&linkCode=osi&th=1&psc=1",
+    "category": "integratori_magnesio",
+    "macro_group": "tempo_libero",
+    "seasonal_title": "",
+    "published_at": "2026-11-30T13:45:59.639692+01:00",
+    "source_merchant": "amazon",
+    "source_external_id": "",
+    "quality_status": "ready",
+    "quality_issues": []
+  },
+  {
     "asin": "B0DB7GH6K5",
     "title": "Sparrow Borraccia Termica con Cannuccia 750ml-Borracce Termica Acciaio Inox | Bottiglia Senza BPA & Antigoccia - Lavastoviglie, Caldo & Freddo, Viaggio, Sport - SwivelSip Borraccia Tappo Cannuccia",
     "price": 11.67,
@@ -1709,55 +1726,5 @@
     "source_external_id": "",
     "quality_status": "ready",
     "quality_issues": []
-  },
-  {
-    "asin": "W9AF5B287D",
-    "title": "Russell Hobbs 25400-56 ferro da stiro Ferro a vapore Piastra in Ceramica 3100 W Nero, Verde, Grigio",
-    "price": 34.99,
-    "old_price": 75.99,
-    "discount": 54.0,
-    "image": "https://www.unieuro.it/medias/sys_master/root/hf5/hb7/50518671065118/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8ed4c5c72953f6fbd743ac0c6b00c3d2-preview-sgmConversionBaseFormat-sgmEbayProductFormat.jpg",
-    "url": "https://www.awin1.com/pclick.php?p=41292798842&a=3086723&m=10139",
-    "category": "casa",
-    "macro_group": "awin_discovery",
-    "seasonal_title": "Offerta Unieuro",
-    "published_at": "2026-11-30T08:36:26.693123+01:00",
-    "source_merchant": "unieuro",
-    "source_external_id": "REM2540056",
-    "quality_status": "ready",
-    "quality_issues": [],
-    "merchant_offers": [
-      {
-        "merchant": "unieuro",
-        "merchant_name": "Unieuro",
-        "merchant_id": "10139",
-        "product_id": "REM2540056",
-        "awin_product_id": "41292798842",
-        "title": "Russell Hobbs 25400-56 ferro da stiro Ferro a vapore Piastra in Ceramica 3100 W Nero, Verde, Grigio",
-        "brand": "Russell Hobbs",
-        "ean": "5038061111019",
-        "mpn": "25400-56",
-        "price": 34.99,
-        "old_price": 75.99,
-        "discount": 54.0,
-        "image": "https://www.unieuro.it/medias/sys_master/root/hf5/hb7/50518671065118/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8ed4c5c72953f6fbd743ac0c6b00c3d2-preview-sgmConversionBaseFormat-sgmEbayProductFormat.jpg",
-        "url": "https://www.awin1.com/pclick.php?p=41292798842&a=3086723&m=10139",
-        "category": "Ferri da Stiro",
-        "category_path": "",
-        "availability": "in_stock",
-        "last_updated": "",
-        "attributes": {
-          "ambiguous_attributes": [
-            "color"
-          ],
-          "power_w": 3100.0
-        }
-      }
-    ],
-    "merchant_match_score": 100,
-    "merchant_ean": "5038061111019",
-    "merchant_prices_checked_at": "2026-11-30T13:15:06.910365+01:00",
-    "availability": "in_stock",
-    "price_observed_at": "2026-11-30T13:15:06.910365+01:00"
   }
 ]
