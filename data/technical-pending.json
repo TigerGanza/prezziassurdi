@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T15:36:39+01:00",
+  "generated_at": "2026-11-30T17:06:43+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -416,13 +416,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "LG OLED evo AI 48 Pollici, Serie G5 2025 Smart TV 4K - OLED48G56LS | Base da Appoggio Inclusa, Processore α11 Gen2, Brightness Booster, WebOS con AI, Dolby Vision, Atmos, VRR, GSYN",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi TV 32 pollici 2026, HD Smart TV Fire TV Dolby Audio L32MB-FAVEU | DTS-HD,DTS Virtual:X, DTS-HD, Alexa Voice Control, Compatible with Apple AirPlay",
         "merchant": "amazon",
         "ean": "6941948710535",
@@ -596,6 +589,13 @@
         "ean": "6942351432595",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
+        "merchant": "amazon",
+        "ean": "5901292530280",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "offerte-tv-55-65-pollici": [
@@ -699,13 +699,6 @@
       }
     ],
     "migliori-notebook": [
-      {
-        "title": "Dell 15 Laptop - Intel Core i5-1334U, 8GB RAM, 512GB SSD | 15.6'' FHD 120Hz Display, IPS, Intel UHD Graphics, Win 11 Home, QWERTY Italiano (Caricatore venduto separatamente)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
@@ -949,20 +942,6 @@
     ],
     "migliori-tablet": [
       {
-        "title": "TECLAST P50T Tablet 11\" 90Hz Android 16, 32GB+128GB+5TB 8000mAh BT 5.2 WiFi 6, Con custodia e penna, Octa-Core T7250 2GHz, Gemini AI, fotocamera 13MP + 5MP, Widevine L1, GPS, OTG",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "11 pollici Android Tablet, 24 GB RAM/256 GB ROM, 8000 mAh, BT 5.0, Oro",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tablet Android da 11 Pollici, Octa-Core, 24GB(4+20) RAM+128GB Memoria, Batteria 8200mAh, Widevine L1, Espandibile fino a 1TB, Doppia Fotocamera, Android Tablet per Studio, Lavoro e",
         "merchant": "",
         "ean": "",
@@ -985,6 +964,13 @@
       },
       {
         "title": "Lenovo Idea Tab Tablet 11\" 2.5K (2560x1600) 90Hz IPS, 8GB RAM, 128GB, WiFi, Lenovo Tab Pen Inclusa, MediaTek Dimensity 6300, Android 15, Ideale per Studio, Appunti e Intratteniment",
+        "merchant": "",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "TECLAST P50T Tablet 11\" 90Hz Android 16, 16GB+128GB+5TB 8000mAh BT5.2 WiFi6",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -1083,6 +1069,13 @@
       }
     ],
     "migliori-monitor": [
+      {
+        "title": "ARZOPA Monitor Portatile 16,1\" IPS 100% sRGB | Schermo FHD 1080P | HDR10 | Ultra Sottile 9.3mm | Altoparlanti Integrati | Plug & Play per Laptop, PC, Mac, Console - Z1C",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Edifier R1280DB Diffusori da Scaffale Azionati Via Bluetooth - Ingresso Ottico - Monitor da Studio Wireless - Casse Nearfield da 4 Pollici - 42w RMS - Venature del Legno",
         "merchant": "amazon",
@@ -2756,7 +2749,7 @@
     ],
     "migliori-moda": [
       {
-        "title": "PUMA Sneakers Anzarun Lite AC PS Bambini, Peacoat-White, 31 EU | Rete traspirante e comoda intersuola in EVA, suola antitraccia e aderente per ogni giornata",
+        "title": "Einhell Trapano a percussione TC-ID 650 E | 650 W | Capacità di foratura nel calcestruzzo: 13 mm | Arresto di profondità | Gancio da cintura",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
