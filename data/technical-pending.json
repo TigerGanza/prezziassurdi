@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T18:41:57+01:00",
+  "generated_at": "2026-11-30T20:12:56+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -381,34 +381,6 @@
     ],
     "tv-in-offerta": [
       {
-        "title": "Sony BRAVIA 6 OLED TV, 55 pollici | Smart TV 4K (Google TV), televisore a 120 Hz con Dolby Vision/Atmos, modello 55A62, anno 2026",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "TCL 55V6D – Smart TV 4K HDR10+ da 55\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "TCL 98RM7L – Smart TV RGB‑Mini LED 4K HDR10+ da 98\", 2.000nit | 2,880 Precise Color Zones, Dolby Vision IQ & Atmos, 2.1 Onkyo Sound, Game Master, 144Hz VRR, Apple AirPlay 2",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi TV 32 pollici 2026, HD Smart TV Fire TV Dolby Audio L32MB-FAVEU | DTS-HD,DTS Virtual:X, DTS-HD, Alexa Voice Control, Compatible with Apple AirPlay",
         "merchant": "amazon",
         "ean": "6941948710535",
@@ -542,6 +514,20 @@
         "status": "da_verificare"
       },
       {
+        "title": "TCL 55V6D – Smart TV 4K HDR10+ da 55\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
+        "merchant": "amazon",
+        "ean": "5901292530297",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
+        "merchant": "amazon",
+        "ean": "6941948710504",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Samsung Smart TV 55\" UE55U8090HUXZT Crystal UHD 4K, 2026 | HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, Samsung TV Plus, Knox Security, Vision AI",
         "merchant": "amazon",
         "ean": "8806097963431",
@@ -589,34 +575,41 @@
         "ean": "8718863051764",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
+        "merchant": "amazon",
+        "ean": "5901292530280",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "XIAOMI TV F 65 2025, 65 pollici (165 cm),4K UHD,Smart TV, Fire TV,Triple Tuner DVB-C/S/S2/T/T2, HDR10,MEMC, Modalità Game Boost 120Hz, Controllo Vocale Alexa, 2GB+32GB, Compatibile",
+        "merchant": "amazon",
+        "ean": "6941948706705",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "offerte-tv-55-65-pollici": [
       {
-        "title": "Sony BRAVIA 6 OLED TV, 55 pollici | Smart TV 4K (Google TV), televisore a 120 Hz con Dolby Vision/Atmos, modello 55A62, anno 2026",
+        "title": "Hisense 55E6ST Smart TV 55\" Direct LED Ultra HD 4K HDR 10 - Bordeless | DTS Virtual X, VIDAA OS, Game Mode Plus, AI 4K Upscaler, BT, WiFi, Alexa, AirPlay2, lativù 4K, HDMI 2.1 (eAR",
         "merchant": "amazon",
-        "ean": "",
+        "ean": "6942351430492",
         "mpn": "",
         "status": "da_verificare"
       },
       {
         "title": "TCL 55V6D – Smart TV 4K HDR10+ da 55\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
         "merchant": "amazon",
-        "ean": "",
+        "ean": "5901292530297",
         "mpn": "",
         "status": "da_verificare"
       },
       {
         "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
         "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Hisense 55E6ST Smart TV 55\" Direct LED Ultra HD 4K HDR 10 - Bordeless | DTS Virtual X, VIDAA OS, Game Mode Plus, AI 4K Upscaler, BT, WiFi, Alexa, AirPlay2, lativù 4K, HDMI 2.1 (eAR",
-        "merchant": "amazon",
-        "ean": "6942351430492",
+        "ean": "6941948710504",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1559,21 +1552,21 @@
     ],
     "migliori-soundbar": [
       {
-        "title": "Samsung Soundbar HW-B66CF/ZF Serie B, 4 Speaker, Wireless, Dolby 5.1ch, Audio a 3.1 Canali, DTS 5.1ch, Surround Sound Expansion, Voice Enhance Mode, Black, 2025",
-        "merchant": "",
+        "title": "Hisense AX5125H Soundbar 5.1.2, 500W, 2 altoparlanti posteriore 2 altoparlanti upfiring 1Subwoofer Esterno wireless, Dolby Atmos e DTS:X, Bluetooth, HDMI, USB, Ingresso Audio Ottic",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
         "title": "TCL S55HE Soundbar 2.1, 220W, Dolby Atmos, DTS Virtual:X, subwoofer wireless, Bluetooth 5.3, HDMI eARC, USB, ottico, montaggio a parete, telecomando incluso",
-        "merchant": "",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Hisense AX5125H Soundbar 5.1.2, 500W, 2 altoparlanti posteriore 2 altoparlanti upfiring 1Subwoofer Esterno wireless, Dolby Atmos e DTS:X, Bluetooth, HDMI, USB, Ingresso Audio Ottic",
+        "title": "Samsung Soundbar HW-B66CF/ZF Serie B, 4 Speaker, Wireless, Dolby 5.1ch, Audio a 3.1 Canali, DTS 5.1ch, Surround Sound Expansion, Voice Enhance Mode, Black, 2025",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -1708,6 +1701,27 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
+        "title": "GXTrust Zirox Cuffie Gaming Leggere per Xbox Series X/S, Nero/Verde | Driver da 50 mm, Jack Audio 3.5 mm, Cavo 1,2 m, Archetto Regolabile, Cuffie con Microfono Over-Ear",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5 | Nero, XBOX Series X|S, XBOX One, PlayStation, PS4, mobile, microfono Flip-to-Mute, casse 40 mm, leggere e",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Fosi Audio BOX X1 Preamplificatore Phono, Mini Preamplificatore Giradischi MM Bassissimo Rumore, Preamplificatore Hifi con Cuffia 3.5MM e Uscita RCA/TRS, Polo di Messa a Terra un A",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Music Sound MAXI2, Cuffie Wireless Around Ear Bluetooth 5.0, Play Time 22h, Charging Time 1,5h, Microfono Integrato, Comandi sul Padiglione e Archetto Regolabile, Verde",
         "merchant": "amazon",
         "ean": "",
@@ -1723,13 +1737,6 @@
       },
       {
         "title": "WeClear L2 Interfono Moto Bluetooth 5.3, Auricolare Casco Impermeabile IP67 | Interfono moto con batteria 1000mAh per 35H di autonomia, Supporta condivisione musica e luce RGB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Euphidra - ColorPro XD, 435 Castano Fondente, Gel Colorante Extradelicato 50 ml + Base Attivante 50 ml + Balsamo con Acido Jaluronico 20 ml + 1 paio di guanti usa e getta e 1 cuffi",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1901,20 +1908,6 @@
         "merchant": "unieuro",
         "ean": "1200130004742",
         "mpn": "JBLLIVE670NCWHT",
-        "status": "da_verificare"
-      },
-      {
-        "title": "JBL Live 670NC Auricolare Wireless A Padiglione Musica e Chiamate Bluetooth Blu",
-        "merchant": "unieuro",
-        "ean": "1200130004759",
-        "mpn": "JBLLIVE670NCBLU",
-        "status": "da_verificare"
-      },
-      {
-        "title": "JBL Live 670NC Auricolare Wireless A Padiglione Musica e Chiamate Bluetooth Sabbia",
-        "merchant": "unieuro",
-        "ean": "1200130005060",
-        "mpn": "JBLLIVE670NCSAT",
         "status": "da_verificare"
       }
     ],
@@ -2110,20 +2103,6 @@
       }
     ],
     "aspirapolvere-senza-fili-in-offerta": [
-      {
-        "title": "Proscenic P15 Aspirapolvere Senza Fili 55KPA/650W/70Mins, Scopa Elettrica Senza Fili PotenteAutoportante Anti-groviglio, Aspirapolvere Senza Fili Potente, per Tappeti/Pavimenti/Cap",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Dzaki Aspirapolvere Senza Fili, 45KPa 50Mins Scopa Elettrica Senza Fili con Autoportante, Display LED intelligente,Leggero aspirapolvere ricaricabile antigroviglio (Blu Arancione)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
@@ -2621,6 +2600,13 @@
     ],
     "friggitrici-ad-aria-offerte-confronto": [
       {
+        "title": "Midea Friggitrice ad Aria 1500W 4.5L Cottura Rapida | HeatXpress Cottura Rapida, Cestello PFAS-Free Antiaderente, Lavabile in Lavastoviglie, Pannello Touch, Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Instant Pot - Friggitrice ad Aria Vortex Dual Truffle da 8L: formato famiglia con doppio cestello da 4L. 8 funzioni in 1: essicca, griglia, cuoce al forno, arrostisce, riscalda e m",
         "merchant": "amazon",
         "ean": "0810102268334",
@@ -2741,6 +2727,20 @@
       }
     ],
     "migliori-moda": [
+      {
+        "title": "Only ONPLOUNGE LS Hood Felpa, Felpa con Cappuccio, Nero, M",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PUMA W CLOUDSPUN Felpa con Cappuccio",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Fila Orbit Men, Scarpe da Ginnastica Basse Uomo, Nero, 43 EU",
         "merchant": "amazon",
@@ -2932,20 +2932,6 @@
       },
       {
         "title": "Never Ever Give Up Inspirational Citazioni motivazionali Detti Maglietta",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Magliette Manica Corta Divertenti Ansia A Livello Agonistico Maglietta",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Marvel Avengers Team Retro Comic Vintage Maglietta",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
