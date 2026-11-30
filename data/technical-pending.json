@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T06:22:02+01:00",
+  "generated_at": "2026-11-30T07:52:02+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -693,6 +693,13 @@
     ],
     "migliori-notebook": [
       {
+        "title": "LENOVO Chromebook m CHROMEBOOK, 14 \", processore MediaTek Kompanio 540, ARM Mali-G57, RAM 4 GB, 64 GB SSD, Grey, Google Chrome OS",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
         "ean": "",
@@ -1084,6 +1091,13 @@
     ],
     "migliori-monitor": [
       {
+        "title": "ASUS ZenScreen MB16AWP Monitor PC 39,6 cm (15.6'') 1920 x 1080 Pixel Full HD LED Nero",
+        "merchant": "unieuro",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
         "ean": "",
@@ -1242,13 +1256,6 @@
         "merchant": "unieuro",
         "ean": "0197029615466",
         "mpn": "780G5AAABB",
-        "status": "da_verificare"
-      },
-      {
-        "title": "ASUS ZenScreen MB16AWP Monitor PC 39,6 cm (15.6'') 1920 x 1080 Pixel Full HD LED Nero",
-        "merchant": "unieuro",
-        "ean": "4711081309451",
-        "mpn": "90LM07I1-B01370",
         "status": "da_verificare"
       }
     ],
@@ -1927,13 +1934,6 @@
     ],
     "migliori-robot-aspirapolvere": [
       {
-        "title": "roborock F25 Steam Aspirapolvere Lavapavimenti a Vapore Senza Fili Aspirazione 25.000Pa, Lavaggio ad Alta Temperatura 95°C, Snodabile a 180° Piatto, Autonomia 80 Min,Anti-groviglio",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
         "merchant": "",
         "ean": "",
@@ -2118,6 +2118,27 @@
     ],
     "aspirapolvere-senza-fili-in-offerta": [
       {
+        "title": "SCOPA ELETTRICA BOSCH BCS711PET Unlimited 7, Potenza Max 15,2 W, Autonomia fino a 40 min, Contenitore polvere 0,3 l, Rosso",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Bosch BCS1041WAC Scopa elettrica, Unlimited 10, Bianco",
+        "merchant": "unieuro",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "SCOPA ELETTRICA MOVA MVVIMD10MAX, Potenza Max 450 W, Contenitore polvere fino a 0,35 l, BEIGE",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "coovy SU7 Ultra Aspirapolvere senza Fili 650W/55000Pa/80Min Scopa Elettrica | Potente, Sta in Piedi da Solo, LED Touchscreen, Spazzola Anti Groviglio, per Tappeti Pavimento Peli An",
         "merchant": "amazon",
         "ean": "",
@@ -2185,13 +2206,6 @@
         "merchant": "unieuro",
         "ean": "8806096154229",
         "mpn": "A9T-PRIME1C.DCBQ",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Bosch BCS1041WAC Scopa elettrica, Unlimited 10, Bianco",
-        "merchant": "unieuro",
-        "ean": "4242005469550",
-        "mpn": "BCS1041WAC",
         "status": "da_verificare"
       },
       {
@@ -3173,20 +3187,6 @@
     ],
     "lavapavimenti-elettriche": [
       {
-        "title": "DREAME G12 Pro Flex-A Aspirapolvere Lavapavimenti, Aspiraz. 23.000 Pa | Pulizia Bagn. e Asciutto, Ultralegg. 4,1 kg, Design da 9,9 cm, Pulizia Bordi su Due Lati, Zero Grovigli, Asc",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "DREAME H14 Pro Aspirapolvere Lavapavimenti, Design Piatto a 180° | Asciugatura in 5 min, Dosaggio Automatico del Detergente, Controllo Tramite App, Aspirazione da 18.000 Pa",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tineco Floor ONE S7 Stretch Ultra Lavapavimenti aspirapolvere senza fili | aspirazione 21000 Pa, Fino a 50 minuti di autonomia, MHCBS, FlashDry",
         "merchant": "amazon",
         "ean": "6932485005857",
@@ -3239,6 +3239,20 @@
         "title": "dreame H12 Pro Ultra Aspirapolvere Lavapavimenti, Aspirazione 16.000 Pa | Lav. e Asciug. Spazzola, Auto-pulizia con Doppia Rotazione e Raschietto, Pulizia su Due Lati, Rilevamento ",
         "merchant": "amazon",
         "ean": "6976233677378",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "DREAME H14 Pro Aspirapolvere Lavapavimenti, Design Piatto a 180° | Asciugatura in 5 min, Dosaggio Automatico del Detergente, Controllo Tramite App, Aspirazione da 18.000 Pa",
+        "merchant": "amazon",
+        "ean": "8050249741198",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "DREAME G12 Pro Flex-A Aspirapolvere Lavapavimenti, Aspiraz. 23.000 Pa | Pulizia Bagn. e Asciutto, Ultralegg. 4,1 kg, Design da 9,9 cm, Pulizia Bordi su Due Lati, Zero Grovigli, Asc",
+        "merchant": "amazon",
+        "ean": "6979932400001",
         "mpn": "",
         "status": "da_verificare"
       },
