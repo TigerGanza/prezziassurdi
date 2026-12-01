@@ -1,5 +1,22 @@
 [
   {
+    "asin": "B0F9LP8WN2",
+    "title": "Columbia Atlas Explorer 28L Backpack, Zaino da Trekking Unisex Adulto, Black, Taglia O/S",
+    "price": 60.0,
+    "old_price": 75.0,
+    "discount": 20.0,
+    "image": "https://m.media-amazon.com/images/I/41fVJqjIqvL._SL500_.jpg",
+    "url": "https://www.amazon.it/dp/B0F9LP8WN2?tag=prezziassur00-21&linkCode=osi&th=1&psc=1",
+    "category": "articoli_neve",
+    "macro_group": "fai_da_te_outdoor",
+    "seasonal_title": "",
+    "published_at": "2026-12-01T20:08:10.966885+01:00",
+    "source_merchant": "amazon",
+    "source_external_id": "",
+    "quality_status": "ready",
+    "quality_issues": []
+  },
+  {
     "asin": "B0B3RJNZXG",
     "title": "Thrustmaster T128 Volante da Corsa Force Feedback e Pedaliera - XBOX e PC | Soluzione di guida entry-level, su licenza ufficiale XBOX, palette cambio Mag-Shift, Hybrid drive, facile da montare",
     "price": 129.0,
@@ -1787,50 +1804,5 @@
     "source_external_id": "",
     "quality_status": "ready",
     "quality_issues": []
-  },
-  {
-    "asin": "B0FBHGF7VZ",
-    "title": "Samsung Galaxy Watch8 Classic (Black, BT, 46mm), Smartwatch Galaxy AI | Smartwatch Galaxy AI, Design Resistente agli Urti, Ghiera Girevole, Processore 3nm, Monitoraggio Attività Fisica e Sonno",
-    "price": 399.0,
-    "old_price": 529.0,
-    "discount": 25.0,
-    "image": "https://m.media-amazon.com/images/I/41shMsxyDtL._SL500_.jpg",
-    "url": "https://www.amazon.it/dp/B0FBHGF7VZ?tag=prezziassur00-21&linkCode=osi&th=1&psc=1",
-    "category": "wearables",
-    "macro_group": "tech",
-    "seasonal_title": "",
-    "published_at": "2026-12-01T13:53:25.688391+01:00",
-    "source_merchant": "amazon",
-    "source_external_id": "",
-    "quality_status": "ready",
-    "quality_issues": [],
-    "merchant_offers": [
-      {
-        "merchant": "unieuro",
-        "merchant_name": "Unieuro",
-        "merchant_id": "10139",
-        "product_id": "SAMSML320NDAAITV",
-        "awin_product_id": "41800807470",
-        "title": "Samsung Galaxy Watch8 Galaxy Watch 8, Bluetooth, 40mm",
-        "brand": "Samsung",
-        "ean": "8806097415800",
-        "mpn": "SM-L320NDAAITV",
-        "price": 229.9,
-        "old_price": 379.9,
-        "discount": 39.5,
-        "image": "https://www.unieuro.it/medias/sys_master/root/h10/h93/49474496757790/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-adc299d7376894f326e1445b982ed6f1-preview-sgmConversionBaseFormat-sgmEbayProductFormat.jpg",
-        "url": "https://www.awin1.com/pclick.php?p=41800807470&a=3086723&m=10139",
-        "category": "Smartwatch",
-        "category_path": "",
-        "availability": "in_stock",
-        "last_updated": "",
-        "attributes": {
-          "length_mm": 40.0
-        }
-      }
-    ],
-    "merchant_match_score": 90,
-    "merchant_ean": "8806097415800",
-    "merchant_prices_checked_at": "2026-12-01T11:51:30.152736+01:00"
   }
 ]
