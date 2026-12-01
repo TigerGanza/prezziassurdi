@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T22:26:39+01:00",
+  "generated_at": "2026-12-01T23:58:14+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -1119,20 +1119,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "PHILIPS Monitor 27E1N1100A 27 pollici 1920x1080, FHD, 120Hz, IPS Panel, 4ms GtG, Speakers, (HDMI1x 1.4) Nero",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "AOC 27B31H - Monitor Full HD da 27 pollici, 120 Hz, sincronizzazione adattiva dell'immagine 1920x1080, 1x D-Sub, 1x HDMI 1.4 nero, 27 inch FHD IPS, 100 Hz, No Altoparlanti",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
         "ean": "",
@@ -1148,6 +1134,13 @@
       },
       {
         "title": "PHILIPS 27E2N1500L 1000 Series LED-Monitor 68.6 cm (27\") - 2560 x 1440 QHD @ 75 Hz - IPS - 1000:1 - HDR10-4 ms - HDMI, DisplayPort - Schwarz (27E2N1500L/00)",
+        "merchant": "",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "AOC 27B31H - Monitor Full HD da 27 pollici, 120 Hz, sincronizzazione adattiva dell'immagine 1920x1080, 1x D-Sub, 1x HDMI 1.4 nero, 27 inch FHD IPS, 100 Hz, No Altoparlanti",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -1607,13 +1600,6 @@
       }
     ],
     "migliori-soundbar": [
-      {
-        "title": "ULTIMEA 5.1.2 Soundbar TV con Dolby Atmos, 460W, Sistema Audio Surround, 2 Altoparlanti Surround, APP Controllo, Soundbar con Subwoofer Home Theater, Bluetooth 5.4, HDMI eARC, Skyw",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Samsung Soundbar HW-B66CF/ZF Serie B, 4 Speaker, Wireless, Dolby 5.1ch, Audio a 3.1 Canali, DTS 5.1ch, Surround Sound Expansion, Voice Enhance Mode, Black, 2025",
         "merchant": "",
@@ -2784,6 +2770,13 @@
     ],
     "migliori-moda": [
       {
+        "title": "GUESS Donna Borsa a Spalla Bronna Shoulder Bag Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Jordan Luka Uomo - Sneakers Viola - Taglia 43 - Pelle",
         "merchant": "footlocker",
         "ean": "",
@@ -2981,13 +2974,6 @@
       },
       {
         "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete traspirante piedi asciutti, Suola Ammortizzazione antiscivolo, Comodo leggero per camminata, Allename",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Scarpe Sportive Uomo Scarpe Running Corsa Jogging Ginnastica Trail Sneakers | Hitmars Scarpe Running Uomo Donna, Fitness, Camminata, Outdoor, Antiscivolo, Sneakers Sportive, Trekki",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
