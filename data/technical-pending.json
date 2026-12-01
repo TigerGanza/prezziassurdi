@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T19:26:40+01:00",
+  "generated_at": "2026-12-01T20:56:40+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -1282,20 +1282,6 @@
     ],
     "migliori-smartwatch": [
       {
-        "title": "Samsung Galaxy Watch6 44mm, Smartwatch Analisi del Sonno, Monitoraggio Benessere, Batteria a lunga durata, Bluetooth, Ghiera Touch in Alluminio, Graphite (Ricondizionato)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Galaxy Watch8 Classic (Black, BT, 46mm), Smartwatch Galaxy AI | Smartwatch Galaxy AI, Design Resistente agli Urti, Ghiera Girevole, Processore 3nm, Monitoraggio Attività Fi",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "2026 Smartwatch Uomo GPS,2.06\" HD AMOLED Orologio Smartwatch con Chiamate",
         "merchant": "",
         "ean": "",
@@ -1383,6 +1369,13 @@
         "title": "Garmin vívoactive 6, 42mm, Smartwatch GPS, Bone & Lunar Gold | Display AMOLED 1,2\" 2.000 nit, Musica, GarminPay, +80 Sport, GPS, Cardio, Coach, Dinamiche di corsa, Autonomia 11 gio",
         "merchant": "amazon",
         "ean": "0753759342814",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Galaxy Watch8 Classic (Black, BT, 46mm), Smartwatch Galaxy AI | Smartwatch Galaxy AI, Design Resistente agli Urti, Ghiera Girevole, Processore 3nm, Monitoraggio Attività Fi",
+        "merchant": "amazon",
+        "ean": "8806097415510",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1757,6 +1750,13 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
+        "title": "Moman RS-H4P Auricolare Casco Moto 1000mAh Batteria con Hi-Fi per Singola | Cuffie Casco Moto Doppia Riduzione del Rumore con Microfono Morbida/Dura FM/IPX6/Controllo Musica/Vocale",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1958,30 +1958,9 @@
         "ean": "4548736142862",
         "mpn": "SONWHCH520L.CE7",
         "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Nero",
-        "merchant": "unieuro",
-        "ean": "4548736142374",
-        "mpn": "SONWHCH520B.CE7",
-        "status": "da_verificare"
       }
     ],
     "migliori-robot-aspirapolvere": [
-      {
-        "title": "DREAME L10s Pro Gen 3 Robot Aspirapolvere, Aspirazione 13.000 Pa, RoboSwing | Sistema Lavaggio DuoScrub, Sollevamento Mocio 7 mm, Pulizia Potente Tappeti, RoboSwing per Aree Diffic",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "DREAME L60 Ultra Robot Apirapolvere e Lavapavimenti, Aspirazione 35.000Pa | Autopulizia 100°C, Antigroviglio, Supera Ostacoli Fino a 4 cm, Pulisce Sotto Mobili Bassi e Divani, Oltr",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
         "merchant": "",
@@ -2833,20 +2812,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Jordan Ultra Uomo - Sneakers Beige - Taglia 46 - Pelle",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "NAME IT NKMSWEAT Pant Bru Noos Pantaloni Sportivi, Set Sail, 140 Bambino",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -2999,6 +2964,20 @@
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete traspirante piedi asciutti, Suola Ammortizzazione antiscivolo, Comodo leggero per camminata, Allename",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
@@ -3026,13 +3005,6 @@
       {
         "title": "Skechers Uomo Bobs Squad Chaos Daily Hype Sneakers, Black Knit, 44 EU",
         "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Jordan Ultra Uomo - Sneakers Beige - Taglia 46 - Pelle",
-        "merchant": "footlocker",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -3209,6 +3181,13 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 40.5 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492896",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 41 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492964",
         "mpn": "",
         "status": "da_verificare"
       }
