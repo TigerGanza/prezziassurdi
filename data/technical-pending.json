@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T11:22:00+01:00",
+  "generated_at": "2026-12-01T13:03:03+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -2146,6 +2146,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "Rowenta X Force Flex 14.60, Aspirapolvere Senza Fili, Fino a 200 Air Watt, Tecnologia Flex, Kit Animal Care, RH99A9",
+        "merchant": "unieuro",
+        "ean": "3221616060449",
+        "mpn": "RH99A9",
+        "status": "da_verificare"
+      },
+      {
         "title": "LG CordZero All in One A9T, Aspirapolvere senza filo 260W, Auto svuotamento, 2 spazzole + 2 accessori, Wi Fi, Beige",
         "merchant": "unieuro",
         "ean": "8806096154229",
@@ -2164,6 +2171,13 @@
         "merchant": "unieuro",
         "ean": "3221616061095",
         "mpn": "RO3126",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Rowenta X Force Flex 15.60, Aspirapolvere Senza Fili, Potenza di Aspirazione Elevata di 230 AW, Modello Animal Care RH99F1",
+        "merchant": "unieuro",
+        "ean": "3221616034303",
+        "mpn": "RH99F1",
         "status": "da_verificare"
       }
     ],
@@ -2663,6 +2677,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "Philips Serie 3000 Airfryer XL 6.2L, Friggitrice ad aria 14 in 1, App per ricette, Accessorio HD9270/96",
+        "merchant": "unieuro",
+        "ean": "8710103972143",
+        "mpn": "HD927096",
+        "status": "da_verificare"
+      },
+      {
         "title": "Ardes Eldorada Maxi Singolo 5 L Indipendente 1450 W Friggitrice ad aria calda Nero",
         "merchant": "unieuro",
         "ean": "8004032113198",
@@ -2716,6 +2737,13 @@
         "merchant": "unieuro",
         "ean": "8004032116564",
         "mpn": "72808530I",
+        "status": "da_verificare"
+      },
+      {
+        "title": "RGV Fry Type 6 Air Window Singolo 6 L Indipendente 1700 W Friggitrice ad aria calda Nero",
+        "merchant": "unieuro",
+        "ean": "8008336477116",
+        "mpn": "111360",
         "status": "da_verificare"
       }
     ],
