@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T08:23:16+01:00",
+  "generated_at": "2026-12-01T09:52:03+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -935,13 +935,6 @@
     ],
     "migliori-tablet": [
       {
-        "title": "HONOR Pad X9 Max 128GB WIFI SPACE GRAY",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tablet Android da 11 Pollici, Octa-Core, 24GB(4+20) RAM+128GB Memoria, Batteria 8200mAh, Widevine L1, Espandibile fino a 1TB, Doppia Fotocamera, Android Tablet per Studio, Lavoro e",
         "merchant": "",
         "ean": "",
@@ -1069,6 +1062,20 @@
       }
     ],
     "migliori-monitor": [
+      {
+        "title": "KOORUI Monitor Gaming 27 Pollici 180Hz IPS FHD Schermo PC Piatto G2711V | 27\" 1080p, Adaptive Sync, 99% sRGB, contrasto 1500:1, hardware low blue light, HDMI 1.4 e VESA",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PHILIPS Evnia Gaming Monitor 27M2N3201PL 27 pollici 1920x1080, FHD, 260Hz, Fast IPS Panel, 1ms GtG, (HDMI1x 2.0 DP 1x 1.4) HDR10, G-Sync Compatible Bianco",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
@@ -2155,6 +2162,20 @@
     ],
     "migliori-lavatrici": [
       {
+        "title": "Indesit IM 1072 MY TIME IT – Lavatrice 10 Kg | Libera Installazione, Carica Frontale, 1200 Giri/min, Classe A, Vapore, AcquaFlex, Antimacchia, 84,5 x 60 x 58 cm",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Whirlpool FFB 108 SILVER IT - Lavatrice 10 kg | 14 Programmi, Centrifuga 1400 Giri, Regolazione Automatica Temperatura, 59,5Lx85Hx60,5P, Elettrodomestici per la Casa",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
         "merchant": "",
         "ean": "",
@@ -2348,20 +2369,6 @@
         "merchant": "unieuro",
         "ean": "8806097804819",
         "mpn": "WW10FG6U34LKU3",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Lavatrice BESPOKE AI™ 9Kg WW90DB7U34GWU3",
-        "merchant": "unieuro",
-        "ean": "8806095550282",
-        "mpn": "WW90DB7U34GWU3",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Lavatrice Crystal Clean 8 kg WW80CGC04DAEET",
-        "merchant": "unieuro",
-        "ean": "8806095210285",
-        "mpn": "WW80CGC04DAEET",
         "status": "da_verificare"
       }
     ],
@@ -2714,27 +2721,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "PUMA Sneakers Club II Era Unisex, Black-White-Gold, 42 EU | Eredità calcistica in pelle e suede, intersuola strutturata per muoversi comodi in città",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PUMA Sneakers Milenio tech Unisex, Black-Shadow Gray, 45 EU | Look futuristico, vestibilità comoda e suola in gomma per un tocco sportivo in città",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PUMA Sneakers Anzarun Lite Unisex, Black-Black, 41 EU | Tomaia in rete ariosa e soletta SoftFoam+, comfort leggero e fresco per ogni occasione",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -2915,33 +2901,33 @@
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "Colorfamily Maglietta Personalizzata Uomo - Magliette Personalizzate con Foto, Logo e Testo - Maglie Personalizzate Stampa Fronte e Retro per Uomo Donna Bambino",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puzzletee Maglietta Padel Personalizzata sul Retro con Nome/Numero - T-Shirt Tecnica Traspirante Quick Dry - Uomo/Donna - Ideale Allenamento e Tornei - Nero, L",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "JOPHY & CO. T-Shirt Personalizzabile in Cotone, Maglietta Personalizzata con Stampa per Uomo e Donna, Idea Regalo Originale (IT, Testo, L, Regular, Regular, Nero)",
+        "merchant": "amazon",
+        "ean": "8054346377250",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
       {
         "title": "Nike A'Two Uomo - Sneakers Bianco - Taglia 41 - Rete/Sintetico",
         "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PUMA Sneakers Club II Era Unisex, Black-White-Gold, 42 EU | Eredità calcistica in pelle e suede, intersuola strutturata per muoversi comodi in città",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PUMA Sneakers Milenio tech Unisex, Black-Shadow Gray, 45 EU | Look futuristico, vestibilità comoda e suola in gomma per un tocco sportivo in città",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PUMA Sneakers Anzarun Lite Unisex, Black-Black, 41 EU | Tomaia in rete ariosa e soletta SoftFoam+, comfort leggero e fresco per ogni occasione",
-        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -3125,6 +3111,27 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492902",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492971",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 43 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492919",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 44 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492766",
         "mpn": "",
         "status": "da_verificare"
       }
