@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T21:33:20+01:00",
+  "generated_at": "2026-12-02T23:08:15+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -942,21 +942,21 @@
     ],
     "migliori-tablet": [
       {
+        "title": "Samsung Galaxy Tab A11+, Wi-Fi, 8GB RAM, 256GB | Tablet Android, 11\" 90Hz Dispaly, Silver [Versione italiana]",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Galaxy Tab A11+, WiFi, 6GB RAM, 128GB | Tablet Android, Design compatto, 8.7\" 90Hz Display, Silver [versione Italiana]",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Tablet Android da 11 Pollici, Octa-Core, 24GB(4+20) RAM+128GB Memoria, Batteria 8200mAh, Widevine L1, Espandibile fino a 1TB, Doppia Fotocamera, Android Tablet per Studio, Lavoro e",
-        "merchant": "",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Galaxy Tab A11+, Wi-Fi, 8GB RAM, 256GB",
-        "merchant": "",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Galaxy Tab A11+, WiFi, 6GB RAM, 128GB",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -1268,6 +1268,27 @@
     ],
     "migliori-smartwatch": [
       {
+        "title": "2026 Smartwatch Uomo Donna, 1.91\" Orologio Smart Watch Effettua e Rispondi alle Chiamate, 100+ Sportive Fitness Tracker con , Cardiofrequenzimetro Sonno Contapassi, IP68 Smart Watc",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Smartwatch Donna-3Cinturino,1.85''HD Orologio Smartwatch Donna con Chiamate/Notifiche WhatsApp, 120 Sportive Sonno Cardiofrequenzimetro SpO2 Contapassi, IP68 Smart Watch per Androi",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Smartwatch Donna con 7 Cinturini, 1,83'' Orologio Smartwatch con Chiamate Bluetooth, Notifiche, Contapassi, Sonno, Cardiofrequenzimetro, SpO2, Smart Watch per Android iOS, Regali C",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "RUIMEN Smartwatch Uomo Donna Chiamate e Whatsapp Smart Watch Contapassi Cardiofrequenzimetro da polso Saturimetro Orologio Smart Fitness Sportivo Impermeabile per Android iOS Galas",
         "merchant": "amazon",
         "ean": "",
@@ -1276,13 +1297,6 @@
       },
       {
         "title": "2026 Smartwatch Uomo 1,45\", 960mAh Orologio Smartwatch con Chiamate Bluetooth 5.3, 120+ Modalità Sportive/IP68 Impermeabile/Torcia LED/Bussola/Cardiofrequenzimetro/SpO2, Compatibil",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Apple Watch SE 3 GPS 44 mm Smartwatch | Cassa in alluminio galassia con Cinturino Sport sabbia - M/L",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1461,13 +1475,6 @@
         "merchant": "unieuro",
         "ean": "8806095084190",
         "mpn": "SM-R950NZKAITV",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Honor InfoWear Watch 2i 4,7 cm (1.85'') AMOLED 49.7 mm Digitale 390 x 450 Pixel Touch screen Nero",
-        "merchant": "unieuro",
-        "ean": "6977887510127",
-        "mpn": "5504ACGT_C",
         "status": "da_verificare"
       }
     ],
