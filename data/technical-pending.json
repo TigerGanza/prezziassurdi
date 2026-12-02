@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T15:22:00+01:00",
+  "generated_at": "2026-12-02T16:56:39+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -935,13 +935,6 @@
     ],
     "migliori-tablet": [
       {
-        "title": "Xiaomi REDMI Pad 2 4G, Tablet 4+128GB, Gray, Batteria 9000mAh(typ) | Display 11\" 2.5K ultra-definito, Processore Helio G100-Ultra, Quad speakers audio immersivo, Garanzia 2 anni",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tablet Android da 11 Pollici, Octa-Core, 24GB(4+20) RAM+128GB Memoria, Batteria 8200mAh, Widevine L1, Espandibile fino a 1TB, Doppia Fotocamera, Android Tablet per Studio, Lavoro e",
         "merchant": "",
         "ean": "",
@@ -1239,6 +1232,13 @@
       }
     ],
     "migliori-smartwatch": [
+      {
+        "title": "Apple Watch SE 3 GPS 44 mm Smartwatch | Cassa in alluminio galassia con Cinturino Sport sabbia - M/L",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "NAIXUES Smart Ring Uomo Donna, Anello Smart Fitness con Controllo Gestuale/Frequenza Cardiaca(HRV)/SpO2/Sonno/170+ Modalità Sport Impermeabil 5ATM, Smartwatch per Android e iOS, Mi",
         "merchant": "amazon",
@@ -2728,20 +2728,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Fitness Tracker Uomo Donna con ECG e HRV: Senza Schermo Bracciale Smart Band Cardiofrequenzimetro SpO2 Sonno Batteria a Lunghissima Durata e Impermeabile 3ATM 120+ Sport Smartband ",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Smart Band Senza Display Donna Uomo Con 176+ Sportmodi Batteria +45 giorni | Bracciale Fitness Tracker Smartband Contapassi Frequenza Cardiaca Monitoraggio del Sonno Analisi Della ",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -2918,6 +2904,20 @@
       },
       {
         "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete traspirante piedi asciutti, Suola Ammortizzazione antiscivolo, Comodo leggero per camminata, Allename",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Scarpe Sportive Uomo Scarpe Running Corsa Jogging Ginnastica Trail Sneakers | Hitmars Scarpe Running Uomo Donna, Fitness, Camminata, Outdoor, Antiscivolo, Sneakers Sportive, Trekki",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Hitmars Scarpe Running Uomo Ginnastica Donna Scarpe da Corsa Trekking Sneakers Trail Sportive Fitness Correre Running Shoes Camminare Verde EU 41",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -3138,13 +3138,6 @@
     ],
     "lavapavimenti-elettriche": [
       {
-        "title": "LAVAPAVIMENTI SEVERIN Lavapavimenti senza fili con rullo - SC7177, Potenza 150 W, Nero",
-        "merchant": "mediaworld",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tineco Floor ONE Switch S7 Stretch 5 in 1Aspirapolvere Lavapavimenti | ZeroTangle, Passaggio facile con il motore SwitchPro per la pulizia di tutta la casa, 25.000Pa",
         "merchant": "amazon",
         "ean": "",
@@ -3268,6 +3261,13 @@
         "merchant": "unieuro",
         "ean": "8059019084138",
         "mpn": "36800001",
+        "status": "da_verificare"
+      },
+      {
+        "title": "LAVAPAVIMENTI SEVERIN Lavapavimenti senza fili con rullo SC7177, Potenza 150 W, Nero",
+        "merchant": "mediaworld",
+        "ean": "4008146046315",
+        "mpn": "SC7177",
         "status": "da_verificare"
       },
       {
