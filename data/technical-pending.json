@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T11:22:01+01:00",
+  "generated_at": "2026-12-03T12:53:19+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -692,6 +692,13 @@
       }
     ],
     "migliori-notebook": [
+      {
+        "title": "ASUS TUF Gaming A16 FA608UP#B0H37D3XJD, Notebook con display 16\" IPS, Anti-glare, 144Hz, processore AMD Ryzen™ 7 260, NVIDIA® GeForce RTX™ 5070, RAM 16GB, 1TB SSD, WIN11 Home, Grig",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
@@ -1587,6 +1594,13 @@
     ],
     "migliori-soundbar": [
       {
+        "title": "Samsung Soundbar HW-S60D/ZF Serie S, 7 Speaker, Wireless Dolby Atmos, Audio a 5.0 Canali, Q-Simphony, Alexa integrato e compatibile con Google Assistant, Black 2024",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Samsung Soundbar HW-B66CF/ZF Serie B, 4 Speaker, Wireless, Dolby 5.1ch, Audio a 3.1 Canali, DTS 5.1ch, Surround Sound Expansion, Voice Enhance Mode, Black, 2025",
         "merchant": "",
         "ean": "",
@@ -1660,13 +1674,6 @@
         "title": "Bose Smart Soundbar Dolby Atmos, il Diffusore soundbar Bluetooth con controllo vocale e Amazon Alexa integrati, compatibile con Assistente Google, Nero",
         "merchant": "amazon",
         "ean": "0017817856164",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Soundbar HW-S60D/ZF Serie S, 7 Speaker, Wireless Dolby Atmos, Audio a 5.0 Canali, Q-Simphony, Alexa integrato e compatibile con Google Assistant, Black 2024",
-        "merchant": "amazon",
-        "ean": "8806095463339",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2819,13 +2826,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Mattel Disney Princess Bambola Cenerentola dal Look Distintivo | Moda scintillante con gonna rimovibile, cerchietto e scarpe, snodabile e da collezione, ispirata al film Disney, HL",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -2976,6 +2976,13 @@
         "title": "PUMA Unisex ST Runner v2 NL Sneakers, Puma Black-Puma White, 42 EU",
         "merchant": "amazon",
         "ean": "4059505005894",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Salomon ALPHACROSS 5 Gore-Tex Impermeabili Scarpe da Trail Running, Uomo",
+        "merchant": "amazon",
+        "ean": "0195751411905",
         "mpn": "",
         "status": "da_verificare"
       }
