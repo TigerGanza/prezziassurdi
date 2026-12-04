@@ -1,5 +1,22 @@
 [
   {
+    "asin": "B071YLTCRX",
+    "title": "Sant'Orsola - Vino Cuvèe Rosa, da Prestigiosa Uva Italiana, Gusto Morbido con Note Aromatiche e Fresche, 6x750 ml",
+    "price": 18.78,
+    "old_price": 24.7,
+    "discount": 24.0,
+    "image": "https://m.media-amazon.com/images/I/41RK6tFWLHL._SL500_.jpg",
+    "url": "https://www.amazon.it/dp/B071YLTCRX?tag=prezziassur00-21&linkCode=osi&th=1&psc=1",
+    "category": "vini",
+    "macro_group": "spesa_bevande",
+    "seasonal_title": "",
+    "published_at": "2026-12-04T15:42:57.638188+01:00",
+    "source_merchant": "amazon",
+    "source_external_id": "",
+    "quality_status": "ready",
+    "quality_issues": []
+  },
+  {
     "asin": "B09D9HBKFJ",
     "title": "Philips 3000 Ferro da Stiro Verticale a Vapore Pieghevole, 20 g/min, 1000W | Pronto in 30 sec, Custodia da viaggio, Compatto e Pieghevole, Serbatoio 100ml, Verde (STH3010/70)",
     "price": 34.99,
@@ -2073,65 +2090,6 @@
     ],
     "merchant_match_score": 100,
     "merchant_ean": "0745883942343",
-    "merchant_prices_checked_at": "2026-12-04T14:07:02.435417+01:00",
-    "availability": "in_stock",
-    "price_observed_at": "2026-12-04T14:07:02.435417+01:00"
-  },
-  {
-    "asin": "W817B8BE0A",
-    "title": "Macchina caffè americano BOSCH TKA3M133, 1200 W, Capacità fino a 10 Tazze, Filtro Removibile, Caraffa in Vetro, Sistema Antigoccia, Serbatoio Rimovibile, Facile Decalcificazione, Nero",
-    "price": 49.9,
-    "old_price": 70.99,
-    "discount": 29.7,
-    "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_155374865/fee_786_587_png",
-    "url": "https://www.awin1.com/pclick.php?p=41518760384&a=3086723&m=18529",
-    "category": "cucina",
-    "macro_group": "awin_discovery",
-    "seasonal_title": "Offerta Natale · MediaWorld",
-    "published_at": "2026-12-04T07:30:35.485490+01:00",
-    "source_merchant": "mediaworld",
-    "source_external_id": "434820",
-    "quality_status": "ready",
-    "quality_issues": [],
-    "merchant_offers": [
-      {
-        "merchant": "mediaworld",
-        "merchant_name": "MediaWorld",
-        "merchant_id": "18529",
-        "product_id": "434820",
-        "awin_product_id": "41518760384",
-        "title": "Macchina caffè americano BOSCH TKA3M133, 1200 W, Capacità fino a 10 Tazze, Filtro Removibile, Caraffa in Vetro, Sistema Antigoccia, Serbatoio Rimovibile, Facile Decalcificazione, Nero",
-        "brand": "Bosch",
-        "ean": "4242005396917",
-        "mpn": "TKA3M133",
-        "price": 49.9,
-        "old_price": 70.99,
-        "discount": 29.7,
-        "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_155374865/fee_786_587_png",
-        "url": "https://www.awin1.com/pclick.php?p=41518760384&a=3086723&m=18529",
-        "category": "Piccoli Elettrodomestici da Cucina e Caffè;Caffè;Macchine Caffè Americano",
-        "category_path": "",
-        "availability": "in_stock",
-        "last_updated": "",
-        "attributes": {
-          "color": "black",
-          "material": "glass",
-          "power_w": 1200.0
-        }
-      },
-      {
-        "merchant": "amazon",
-        "merchant_name": "Amazon",
-        "price": 39.73,
-        "old_price": null,
-        "discount": null,
-        "url": "https://www.amazon.it/dp/B0CF2QRZH9?tag=prezziassur00-21&linkCode=osi&th=1&psc=1",
-        "title": "Bosch TKA3M133 Macchina da Caffè Americano, 1200 Watt, Fino 10 Tazze, Nero | Macchina da Caffè, Filtro Removibile, Caraffa in Vetro, Sistema Antigoccia, Serbatoio Rimovibile, Facile Decalcificazione",
-        "image": "https://m.media-amazon.com/images/I/31FyiTjnosL._SL500_.jpg"
-      }
-    ],
-    "merchant_match_score": 100,
-    "merchant_ean": "4242005396917",
     "merchant_prices_checked_at": "2026-12-04T14:07:02.435417+01:00",
     "availability": "in_stock",
     "price_observed_at": "2026-12-04T14:07:02.435417+01:00"
