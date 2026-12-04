@@ -1,10 +1,24 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T17:53:37+01:00",
+  "generated_at": "2026-12-04T19:24:47+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
     "smartphone-in-offerta": [
+      {
+        "title": "Xiaomi POCO M8 Pro 5G, Smartphone 12+512GB, Nero, Snapdragon® 7s Gen 4 | Display AMOLED CrystalRes 6,83\" 1.5K, Fotocamera 50MP Light Fusion 800 con OIS, IP68, Garanzia 2 anni",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "REDMI Note 17 Pro Max 5G, Smartphone 8+256GB, Black, Batteria 9210mAh | Snapdragon® 6 Gen 5, Fotocamera OIS 50MP, HyperCharge 100W, Resistenza IP66/IP68, Flagship Display, Xiaomi H",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Blackview Wave 2C Smartphone Offerta Android 16, 12GB+32GB/1TB TF Cellulari Octa-Core, 5.0\", 4G Dual SIM Telefono Cellulare Offerta, WiFi 5G/3.5mm/ Face ID/3 Slot Eer Carte/3 Anni ",
         "merchant": "amazon",
@@ -83,9 +97,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "realme C100 5G Smartphone 128GB ROM, Batteria Titan 6600mAh e Ricarica Rapida 45W, Telefono Cellulare con 144Hz Ultra Brillante, Android 16 Cellulari Resistenza agli Urti Militare,",
+        "title": "Samsung Galaxy A17 5G, 128GB, Black [Versione Italiana] | 3 anni di Garanzia, Smartphone Android, Display Super AMOLED 6.7\", Batteria 5.000 mAh, Resistenza IP54, Memoria espandibil",
         "merchant": "amazon",
-        "ean": "6941764461970",
+        "ean": "8806097859369",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -104,13 +118,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Xiaomi POCO M8 5G, Smartphone 8+256GB, Argento,Snapdragon® 6 Gen 3 | Display AMOLED FIoW 6,77\" 120Hz, Doppia fotocamera AI 50MP, Design curvo 3D da 7,35 mm, Garanzia 2 anni",
-        "merchant": "amazon",
-        "ean": "6932554498078",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi POCO M8 5G, Smartphone 8+256GB, Nero, Snapdragon® 6 Gen 3 | Display AMOLED FIoW 6,77\" 120Hz, Doppia fotocamera AI 50MP, Design curvo 3D da 7,35 mm, Garanzia 2 anni",
         "merchant": "amazon",
         "ean": "6932554498054",
@@ -125,16 +132,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Motorola Moto G57 5G 8GB/256GB Regatta Blue",
+        "title": "Samsung Galaxy A17 5G, 128GB, Blue [Versione Italiana] | 3 anni di Garanzia, Smartphone Android, Display Super AMOLED 6.7\", Batteria 5.000 mAh, Resistenza IP54, Memoria espandibile",
         "merchant": "amazon",
-        "ean": "0840493619040",
+        "ean": "8806097859383",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Black [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Trascrizione Vocale, Tripla Camera, IP64,",
+        "title": "realme P3 5G Smartphone 8+256 GB, Grey | Processore Snapdragon 6 Gen 4 5G, Batteria titanica da 5260mAh,Ricarica rapida da 45W, AMOLED da 120 Hz, IP69",
         "merchant": "amazon",
-        "ean": "8806099422660",
+        "ean": "6941399056305",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -142,6 +149,13 @@
         "title": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Blue [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Trascrizione Vocale, Tripla Camera, IP64, ",
         "merchant": "amazon",
         "ean": "8806099422691",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Black [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Trascrizione Vocale, Tripla Camera, IP64,",
+        "merchant": "amazon",
+        "ean": "8806099422660",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -160,6 +174,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "Motorola moto g56 5G con 3 anni di garanzia (8/512GB, Fotocamera 50MP+8MP+flicker cam, Display 6.72\" FHD+ 120Hz, 5100mAh, MediaTek Dimensity 7060, Android 15), PANTONE Black Oyster",
+        "merchant": "amazon",
+        "ean": "0840493632346",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Motorola moto g56 5G 8/256GB, Fotocamera 50MP + sensore antisfarfallio, Display 6.72\" FHD+ 120Hz, batteria 5200mAh, MediaTek Dimensity 7060, Android 15, PANTONE Dill",
         "merchant": "amazon",
         "ean": "0840023292156",
@@ -167,16 +188,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "realme 16 5G Smartphone 6+256GB, Black | Batteria 6550mAh, Ricarica Rapida 45W, Display AMOLED 6,57 pollici, 120Hz, Fotocamera AI 50MP, Dimensity 6400 Turbo, IP69",
+        "title": "Samsung Galaxy A57 5G, 128GB, Awesome Gray [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Volto Migliore, Tripla Camera, IP68, 5.000 ",
         "merchant": "amazon",
-        "ean": "6941764459472",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Xiaomi POCO M8 Pro 5G, Smartphone 12+512GB, Nero, Snapdragon® 7s Gen 4 | Display AMOLED CrystalRes 6,83\" 1.5K, Fotocamera 50MP Light Fusion 800 con OIS, IP68, Garanzia 2 anni",
-        "merchant": "amazon",
-        "ean": "6932554481117",
+        "ean": "8806099224783",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -188,9 +202,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Redmi Note 15 5G 8+256 Black (No power adapter included)",
+        "title": "realme 14 Pro 5G Smartphone 12+512GB, Grey | Batteria 5130mAh, Ricarica Rapida 45W, Display 6,72 pollici, frequenza 120Hz, Fotocamera 50MP, Dimensity 7300 Energy, IP69",
         "merchant": "amazon",
-        "ean": "6932554469252",
+        "ean": "6941399077751",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -198,20 +212,6 @@
         "title": "Xiaomi REDMI Note 15 5G, Smartphone 8+512GB, Nero, Resistenza IP65 | Design ultrasottile, Fotocamera super nitida da 108 MP, Display FHD+ da 6,77\", Garanzia 2 anni",
         "merchant": "amazon",
         "ean": "6932554400408",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Xiaomi REDMI Note 15 5G, Smartphone 8+512GB, Blu Ghiacciaio Resistenza IP65 | Design ultrasottile, Fotocamera super nitida da 108 MP, Display FHD+ da 6,77\", Garanzia 2 anni",
-        "merchant": "amazon",
-        "ean": "6932554400644",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "REDMI Note 17 5G, Smartphone 6+128GB, Black, Batteria da 7700 mAh | Snapdragon® 4 Gen 4, Ricarica Turbo 45W, Display AMOLED FHD+ 6,99\" Protezione Occhi, Xiaomi HyperOS, IP65, Fotoc",
-        "merchant": "amazon",
-        "ean": "6939093039526",
         "mpn": "",
         "status": "da_verificare"
       }
@@ -295,9 +295,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "realme C100 5G Smartphone 128GB ROM, Batteria Titan 6600mAh e Ricarica Rapida 45W, Telefono Cellulare con 144Hz Ultra Brillante, Android 16 Cellulari Resistenza agli Urti Militare,",
+        "title": "Samsung Galaxy A17 5G, 128GB, Black [Versione Italiana] | 3 anni di Garanzia, Smartphone Android, Display Super AMOLED 6.7\", Batteria 5.000 mAh, Resistenza IP54, Memoria espandibil",
         "merchant": "amazon",
-        "ean": "6941764461970",
+        "ean": "8806097859369",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -316,13 +316,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Xiaomi POCO M8 5G, Smartphone 8+256GB, Argento,Snapdragon® 6 Gen 3 | Display AMOLED FIoW 6,77\" 120Hz, Doppia fotocamera AI 50MP, Design curvo 3D da 7,35 mm, Garanzia 2 anni",
-        "merchant": "amazon",
-        "ean": "6932554498078",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi POCO M8 5G, Smartphone 8+256GB, Nero, Snapdragon® 6 Gen 3 | Display AMOLED FIoW 6,77\" 120Hz, Doppia fotocamera AI 50MP, Design curvo 3D da 7,35 mm, Garanzia 2 anni",
         "merchant": "amazon",
         "ean": "6932554498054",
@@ -337,16 +330,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Motorola Moto G57 5G 8GB/256GB Regatta Blue",
+        "title": "Samsung Galaxy A17 5G, 128GB, Blue [Versione Italiana] | 3 anni di Garanzia, Smartphone Android, Display Super AMOLED 6.7\", Batteria 5.000 mAh, Resistenza IP54, Memoria espandibile",
         "merchant": "amazon",
-        "ean": "0840493619040",
+        "ean": "8806097859383",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Black [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Trascrizione Vocale, Tripla Camera, IP64,",
+        "title": "realme P3 5G Smartphone 8+256 GB, Grey | Processore Snapdragon 6 Gen 4 5G, Batteria titanica da 5260mAh,Ricarica rapida da 45W, AMOLED da 120 Hz, IP69",
         "merchant": "amazon",
-        "ean": "8806099422660",
+        "ean": "6941399056305",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -354,6 +347,13 @@
         "title": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Blue [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Trascrizione Vocale, Tripla Camera, IP64, ",
         "merchant": "amazon",
         "ean": "8806099422691",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Galaxy A27 5G, 128GB, RAM 6GB, Black [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Trascrizione Vocale, Tripla Camera, IP64,",
+        "merchant": "amazon",
+        "ean": "8806099422660",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -372,28 +372,21 @@
         "status": "da_verificare"
       },
       {
+        "title": "Motorola moto g56 5G con 3 anni di garanzia (8/512GB, Fotocamera 50MP+8MP+flicker cam, Display 6.72\" FHD+ 120Hz, 5100mAh, MediaTek Dimensity 7060, Android 15), PANTONE Black Oyster",
+        "merchant": "amazon",
+        "ean": "0840493632346",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Motorola moto g56 5G 8/256GB, Fotocamera 50MP + sensore antisfarfallio, Display 6.72\" FHD+ 120Hz, batteria 5200mAh, MediaTek Dimensity 7060, Android 15, PANTONE Dill",
         "merchant": "amazon",
         "ean": "0840023292156",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "realme 16 5G Smartphone 6+256GB, Black | Batteria 6550mAh, Ricarica Rapida 45W, Display AMOLED 6,57 pollici, 120Hz, Fotocamera AI 50MP, Dimensity 6400 Turbo, IP69",
-        "merchant": "amazon",
-        "ean": "6941764459472",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "tv-in-offerta": [
-      {
-        "title": "TCL 32V5D – Smart TV QLED Full HD HDR da 32\" con Fire TV | Direct LED, Apple AirPlay 2, Press & Ask Alexa, Metallic Bezel-Less Design",
-        "merchant": "amazon",
-        "ean": "5901292530341",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Hisense 32E4ST Smart TV 32\" Direct LED HD Ready (720p) HDR 10 - Borderless | DTS Virtual X, VIDAA OS, Game Mode, WiFi, AirPlay2, Works with Alexa, lativù, Tuner DVB-T2/S2/C, HDMI 1",
         "merchant": "amazon",
@@ -419,6 +412,13 @@
         "title": "Xiaomi TV F Pro 32 2025, 32 pollici (81 cm), QLED, Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2,Dolby Audio, DTS Virtual:X, DTS-HD, Controllo Vocale Alexa, Compatibile con Apple",
         "merchant": "amazon",
         "ean": "6941948706361",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Xiaomi TV F Pro 32 2026, 32 pollici (81 cm), QLED, Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2,Dolby Audio, DTS Virtual:X, DTS-HD, Controllo Vocale Alexa, Compatibile con Apple",
+        "merchant": "amazon",
+        "ean": "6941948710542",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -479,6 +479,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "TCL 50T69C – Smart TV QLED 4K HDR10+ da 50\", Google TV con Dolby Atmos | Game Mast, Dolby Vision, Motion Clarity, Google Assistant, Compatible with Alexa",
+        "merchant": "amazon",
+        "ean": "5901292528560",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "TCL 50V6D – Smart TV 4K HDR10+ da 50\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
         "merchant": "amazon",
         "ean": "5901292530303",
@@ -486,9 +493,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Hisense 50A7S Smart TV 50\" QLED Ultra HD 4K HDR Dolby Vision - Unibody Slim | Dolby Atmos, Hi-QLED Colour, AI 4K Upscaling, IMAX, VIDAA OS, Game Mode Plus, WiFi, BT, Airplay2, Alex",
+        "title": "Hisense 50E7DS Smart TV 50\" QLED Ultra HD 4K HDR Dolby Vision IQ | Dolby Atmos, Hi-QLED Colour, AI 4K Upscaling, IMAX, VIDAA OS, Game Mode Plus, WiFi, BT, Airplay2, Alexa, lativù 4",
         "merchant": "amazon",
-        "ean": "6942351435626",
+        "ean": "6942351431154",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -503,13 +510,6 @@
         "title": "Hisense 50E6ST Smart TV 50\" Direct LED Ultra HD 4K HDR 10 - Bordeless | DTS Virtual X, VIDAA OS, Game Mode Plus, AI 4K Upscaler, BT, WiFi, Alexa, AirPlay2, lativù 4K, HDMI 2.1 (eAR",
         "merchant": "amazon",
         "ean": "6942351430324",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "XIAOMI TV F 50, 50 pollici (127 cm), 4K UHD, Smart TV, Fire TV, Triple Tuner DVB-C/S/S2/T/T2,HDR10, MEMC, Modalità Game Boost 120Hz, Controllo Vocale Alexa, 2GB+32GB, Compatibile c",
-        "merchant": "amazon",
-        "ean": "6941948706682",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -542,16 +542,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
+        "title": "Hisense 55E7DS Smart TV 55\" QLED Ultra HD 4K HDR Dolby Vision IQ | Dolby Atmos, Hi-QLED Colour, AI 4K Upscaling, IMAX, VIDAA OS, Game Mode Plus, WiFi, BT, Airplay2, Alexa, lativù 4",
         "merchant": "amazon",
-        "ean": "6941948710504",
+        "ean": "6942351431345",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Hisense 55E7DS Smart TV 55\" QLED Ultra HD 4K HDR Dolby Vision IQ | Dolby Atmos, Hi-QLED Colour, AI 4K Upscaling, IMAX, VIDAA OS, Game Mode Plus, WiFi, BT, Airplay2, Alexa, lativù 4",
+        "title": "TCL 55T6C – Smart TV QLED 4K HDR10+ da 55\", Fire TV con Dolby Atmos | Game Mast, VRR, Dolby Vision, Motion Clarity, Press & Ask Alexa",
         "merchant": "amazon",
-        "ean": "6942351431345",
+        "ean": "5901292526481",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -570,9 +570,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Philips 65PQS8501/12 65 Inch Ambilight 4K QLED Smart TV | Pixel Precise Ultra HD, Titan OS, Dolby Atmos Sound",
+        "title": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026 | HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, Samsung TV Plus, Knox Security, Vision AI",
         "merchant": "amazon",
-        "ean": "8718863051764",
+        "ean": "8806097963448",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -591,9 +591,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026 | HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, Samsung TV Plus, Knox Security, Vision AI",
+        "title": "XIAOMI TV F 65 2025, 65 pollici (165 cm),4K UHD,Smart TV, Fire TV,Triple Tuner DVB-C/S/S2/T/T2, HDR10,MEMC, Modalità Game Boost 120Hz, Controllo Vocale Alexa, 2GB+32GB, Compatibile",
         "merchant": "amazon",
-        "ean": "8806097963448",
+        "ean": "6941948706705",
         "mpn": "",
         "status": "da_verificare"
       }
@@ -628,16 +628,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
+        "title": "Hisense 55E7DS Smart TV 55\" QLED Ultra HD 4K HDR Dolby Vision IQ | Dolby Atmos, Hi-QLED Colour, AI 4K Upscaling, IMAX, VIDAA OS, Game Mode Plus, WiFi, BT, Airplay2, Alexa, lativù 4",
         "merchant": "amazon",
-        "ean": "6941948710504",
+        "ean": "6942351431345",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Hisense 55E7DS Smart TV 55\" QLED Ultra HD 4K HDR Dolby Vision IQ | Dolby Atmos, Hi-QLED Colour, AI 4K Upscaling, IMAX, VIDAA OS, Game Mode Plus, WiFi, BT, Airplay2, Alexa, lativù 4",
+        "title": "TCL 55T6C – Smart TV QLED 4K HDR10+ da 55\", Fire TV con Dolby Atmos | Game Mast, VRR, Dolby Vision, Motion Clarity, Press & Ask Alexa",
         "merchant": "amazon",
-        "ean": "6942351431345",
+        "ean": "5901292526481",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -656,9 +656,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Philips 65PQS8501/12 65 Inch Ambilight 4K QLED Smart TV | Pixel Precise Ultra HD, Titan OS, Dolby Atmos Sound",
+        "title": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026 | HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, Samsung TV Plus, Knox Security, Vision AI",
         "merchant": "amazon",
-        "ean": "8718863051764",
+        "ean": "8806097963448",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -677,9 +677,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Samsung Smart TV 65\" UE65U8090HUXZT Crystal UHD 4K, 2026 | HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, Samsung TV Plus, Knox Security, Vision AI",
+        "title": "XIAOMI TV F 65 2025, 65 pollici (165 cm),4K UHD,Smart TV, Fire TV,Triple Tuner DVB-C/S/S2/T/T2, HDR10,MEMC, Modalità Game Boost 120Hz, Controllo Vocale Alexa, 2GB+32GB, Compatibile",
         "merchant": "amazon",
-        "ean": "8806097963448",
+        "ean": "6941948706705",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -721,7 +721,7 @@
         "status": "da_verificare"
       },
       {
-        "title": "15.6 Pollici PC Portatile con Pentium 6500Y, 16GB RAM 512GB SSD | Notebook Win 11 1920*1080 FHD IPS Schermo, Laptop Computer Portatile con 5000mAh HDMI Type-C USB3.2 WIFI5 BT5.0 We",
+        "title": "LEOXYN 15.6 Pollici PC Portatile con Pentium 6500Y, 16GB RAM 512GB SSD | Notebook Win 11 1920 * 1080 FHD IPS Schermo, Laptop Computer Portatile con 5000mAh HDMI Type-C USB3.2 WIFI5",
         "merchant": "amazon",
         "ean": "0762891480254",
         "mpn": "",
@@ -742,13 +742,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Lenovo Thinkpad Pc Portatile Notebook Intel Core i7 8th, 16 Gb Ram, 512 Gb SSD, Display da 14\", WiFi, BT, Windows 11 Pro + Libre Office (Ricondizionato)",
-        "merchant": "amazon",
-        "ean": "0647213774450",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PC Portatile 15,6 Pollici con Core i5 7Y54 Processore, Win 11 Notebook 16GB RAM 512GB SSD Office 365, Laptop 1920*1080 FHD Schermo Tastiera Numerico Retroilluminata Mini-HDMI USB3.",
         "merchant": "amazon",
         "ean": "0730763501789",
@@ -756,16 +749,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Lenovo IdeaPad Slim 3 Notebook 15\" IPS, Intel Core 5 320, RAM 16GB, 512GB SSD, Windows 11 Home, WiFi 6, Laptop per Casa, Ufficio, Studio, Multitasking, Uso Quotidiano - Caricatore ",
+        "title": "HP OmniBook 3 16-by0002slx 16\" IPS, AMD Ryzen 5 40, 16GB, 512GB, Win11 | Notebook, AMD Radeon 610M, Display 16\" 2K (1920 x 1200) IPS 300 Nits, Windows 11, 16-by0002slx, Argento, QW",
         "merchant": "amazon",
-        "ean": "0199276789938",
+        "ean": "0826581939887",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "MSI Raider GE66 Gaming Laptop (12UGS-098UK), 12th Gen i7-12700H, 15.6 Inch FHD 360 Hz Panel, NVIDIA GeForce RTX 3070 Ti, 16 GB, 1TB, Windows 11 - Titanium Blue",
+        "title": "HP 250R G9, Computer Portatile Notebook, Intel 5-120u 10 Core 1.4Ghz, Display 15.6'' FHD, Ram 16GB, SSD 512GB, Windows 11, Pronto all'uso con Libre Office",
         "merchant": "amazon",
-        "ean": "4719072914493",
+        "ean": "0196548520763",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -773,13 +766,6 @@
         "title": "HP Victus Gaming Laptop, 15,6\" FHD 144Hz, Core 5-210H, RTX 3050, FreeDOS | Notebook Gaming, NVIDIA GeForce RTX 3050 6GB VRAM, Intel Core 5-210H, 16GB DDR5, 512GB SSD, 144Hz, Argent",
         "merchant": "amazon",
         "ean": "0826581941118",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "ASUS V16 V3607VH#B0H37KKLCQ, Notebook con display 16\" LED, Anti-glare, 144Hz, Intel® Core™ 5 Processor 210H, NVIDIA® GeForce RTX™ 5050, RAM 16GB, 512GB SSD, WIN11 Home, Nero",
-        "merchant": "amazon",
-        "ean": "4711636636254",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -794,6 +780,20 @@
         "title": "MSI Cyborg 15 C13WEO-495ITY - Notebook Gaming. 15.6\" FHD , 144Hz 100% sRGB | NVIDIA RTX 5050, GDDR7 8GB, Raptor Lake i7-13620H, DDR4 16GB, SSD 512GB PCIe4, Win 11 Home [Layout e Ga",
         "merchant": "amazon",
         "ean": "4711377475457",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "ASUS V16 V3607VH#B0H37KKLCQ, Notebook con display 16\" LED, Anti-glare, 144Hz, Intel® Core™ 5 Processor 210H, NVIDIA® GeForce RTX™ 5050, RAM 16GB, 512GB SSD, WIN11 Home, Nero",
+        "merchant": "amazon",
+        "ean": "4711636636254",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "ASUS TUF Gaming A16 FA608UMI-TU205 - Computer portatile da gaming 40.6 cm WUXGA 144 Hz (AMD Ryzen 7 260, 16 GB RAM, 512 GB SSD, RTX 5060 8 GB, senza sistema operativo), grigio Jage",
+        "merchant": "amazon",
+        "ean": "4711636497633",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -842,6 +842,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "HP EliteDesk 800 G3 SFF i7‑7700 16GB SSD 512GB Win 11 (Ricondizionato) | Pc Desktop con Windows 11 Pro, Pc Fisso con Chiavetta Wi‑Fi, Installati Adobe Reader, LibreOffice, Chrome e",
+        "merchant": "amazon",
+        "ean": "0734690529083",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Pc Computer Business, Desktop Dell sff, pronto all'uso, Core i7 6th, Ram 16gb DRR4, Disco SSD 512 Nvme, Windows 11 e Office 2021, Wi fi, Garanzia 12 mesi (Ricondizionato) (i7|Ram 1",
         "merchant": "amazon",
         "ean": "0806891724625",
@@ -856,35 +863,14 @@
         "status": "da_verificare"
       },
       {
-        "title": "CALIBRO SERVICE Pc Fisso Desktop con i5 16 GB RAM - 512 GB SSD con Pacchetto Office Installato, Wifi Windows 11 Pro - Computer Fisso Veloce e Potente, Pc Desktop Pronto All'Uso, Pc",
+        "title": "Computer Ufficio Professionale Pc Fisso Completo Nuovo con Intel Core i5 16 GB RAM - 240 GB SSD + 320 GB HDD, Wifi Windows 11 Pro Computer Fisso Pronto all'uso - PC Desktop All in ",
         "merchant": "amazon",
-        "ean": "0742761767753",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Pc Computer Business e Office Multimedia | i7 8700 12-Threads, 4.6 GHz | 16 GB RAM | 512GB SSD | WLAN | DVD | USB3 | Windows 11 Professional Garanzia 36 Mesi",
-        "merchant": "amazon",
-        "ean": "8054111812283",
+        "ean": "0656272924874",
         "mpn": "",
         "status": "da_verificare"
       },
       {
         "title": "STGSivir PC Gaming Fisso, Core i7, RTX 3050 6G, 16G RAM, 512G SSD | Computer Gaming per Streaming, Editing Video, Compiti, fino a 3.9 GHz, WiFi, BT, 4K,HDMI,Win11 Pro, Case ARGB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "STGSivir PC Gaming Fisso, Core i7, RTX 3060 12G, 16G RAM, 512G SSD | Computer Gaming per Streaming, Editing Video, Compiti, fino a 3.9 GHz, WiFi, BT, 4K,HDMI,Win11 Pro, Case ARGB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "STGSivir PC Gaming Fisso, Ryzen 7 5700X, RTX 3060 12G, 32G DDR4, 1T SSD | Computer Gaming per Streaming, Editing Video, Compiti, fino a 4.6 GHz, WiFi, BT, 4K,HDMI,Win11 Pro, Case A",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -998,20 +984,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "DEERTiME Tablet Android Gemini AI, 30GB RAM+128GB ROM/2TB Tablet 10 Pollici, 8000mAh, 5G WiFi, Corpo Metallico, Unisoc Octa Core/5+8MP/Widevine L1/Face ID/BT5.0/GPS Tablets con Tas",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "TECLAST P30T 120Hz Tablet 10\" Android16, 2GHz 128GB+6TB TF con 10 Accessori | T7250 Octa-Core Gemini AI, Widevine L1/5G WiFi/6000mAh/GPS/OTG, Tablets con Tastiera+Custodia+Penna+Mo",
-        "merchant": "amazon",
-        "ean": "6940709681343",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tablet da 10 pollici, Android 15, 8 GB RAM + 128 GB ROM, schermo IPS | Processore Octa-Core, Wi-Fi 5G veloce, espandibile a 2 TB, Widevine L1, 13 MPx + 5 MP, batteria da 6000 mAh a",
         "merchant": "amazon",
         "ean": "0704090594752",
@@ -1026,9 +998,37 @@
         "status": "da_verificare"
       },
       {
+        "title": "Samsung SM-X230 Galaxy Tab A11+ 6+128GB 11\" Gray EE ITA | Galaxy Tab A11+, tablet da 11 pollici, 90 Hz, 6/128 GB, WiFi, grafite",
+        "merchant": "amazon",
+        "ean": "8806099019969",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Tablet Samsung SM-X130 8,7\" Octa Core 8 GB RAM 128 GB Argentato",
         "merchant": "amazon",
         "ean": "8806097781875",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Lenovo Idea Tab - Tablet Touch con IA integrata 11'' 2.5K, 90Hz (MediaTek Dimensity 6300, 8Core, RAM 8GB, UFS 2.2 128GB, Android 15, Wifi5 + Bluetooth) Lenovo Tab Pen - Grigio",
+        "merchant": "amazon",
+        "ean": "0198157038820",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Lenovo Idea Tab Tablet 11\" 2.5K (2560x1600) 90Hz IPS, 6GB RAM, 128GB, WiFi 5, Lenovo Tab Pen Inclusa, MediaTek Dimensity 6300, Android 15, Ideale per Studio, Appunti e Intrattenime",
+        "merchant": "amazon",
+        "ean": "0828132047454",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "RUSHAR Tablet 10.6 Pollici con Tastiera, Android 16 Tablet con 36GB RAM+512GB ROM(TF 1TB), 4G LTE+5G WiFi, IPS 2K HD, 8000mAh, Octa-Core, 13MP+8MP, BT 5.0, GPS, Tablets in offerta,",
+        "merchant": "amazon",
+        "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1040,13 +1040,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Samsung X135F Galaxy Tab A11 8.7\", LTE, 64GB 4GB RAM, Grigio",
-        "merchant": "amazon",
-        "ean": "3662515083502",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "ANTIOXID Tablet 11 pollici Android 16 tablet con sim,Dual SIM 4G LTE 5G Wi-Fi,2,0GHz Octa-Core, 8000mAh, 36 GB RAM + 512GB, 2000x1200/GPS,tablet in offerta con tastiera",
         "merchant": "amazon",
         "ean": "",
@@ -1054,16 +1047,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "TECLAST P50 Tablet 11 Pollici 90Hz Tablets Android 16, T7250 2GHz Octa-Core, 32GB RAM+128GB ROM(TF 6TB), 8000mAh, Dual SIM 4G LTE+5G WiFi, Widevine L1/13MP/GPS/OTG/BT5.2, Gemini AI",
+        "title": "TECLAST P50 Tablet 11 Pollici 90Hz Tablets Android 16, T7250 2GHz Octa-Core, 32GB+128GB+6TB TF, 8000mAh, Dual SIM 4G LTE+5G WiFi, Widevine L1/13MP/GPS, Gemini AI Tablet con Tastier",
         "merchant": "amazon",
-        "ean": "6940709681329",
+        "ean": "6940709681336",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "TECLAST T65 13.4\" 120Hz Android16 4G Lte, 2.2GHz 48GB+128GB 13+5MP | Doppio SIM 5G WiFi, Octa-Core, Widevine L1 1080, BT5, GPS, OTG",
+        "title": "TECLAST M60 Android 17 Tablet 12 Pollici 2K Tablets 90Hz, 4G LTE Dual SIM, 32GB RAM+128GB ROM(8TB TF), T7250 2GHz Octa Core, 80000mAh, 5G WiFi, Widevine L1, GPS/13MP, Gemini AI Gam",
         "merchant": "amazon",
-        "ean": "6940709620038",
+        "ean": "6940709681985",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1083,6 +1076,13 @@
       }
     ],
     "migliori-monitor": [
+      {
+        "title": "ASUS TUF GAMING VG259Q5A, Monitor Gaming 24,5\" Full HD Fast IPS, Nero | (1920 x 1080), 0,3ms Response Time, 200 Hz, Altoparlante Integrato, ELMB, HDMI, DisplayPort e Jack Audio, Di",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Vimar K40910 Kit Videocitofono Monofamiliare da Parete, Grigio la Targa e Bianco Il Monitor",
         "merchant": "amazon",
@@ -1161,9 +1161,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "BenQ Monitor Creator PD3205U 32\" 4K con copertura colore 99% sRGB e Rec.709 | Calibrato in fabbrica per colori accurati; la calibrazione software consente una regolazione precisa p",
+        "title": "Samsung Monitor Gaming Odyssey G5 (S32CG554), Curvo (1000R), 32\", 2560x1440 (WQHD 2K), HDR10, VA, 165 Hz, 1 ms (MPRT), FreeSync, HDMI, Display Port, Ingresso Audio, Flicker Free, E",
         "merchant": "amazon",
-        "ean": "4718755086601",
+        "ean": "8806095337265",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1303,16 +1303,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Smartwatch Uomo GPS, 1.43\" AMOLED Militari Orologio Smartwatch con Chiamate Bluetooth, 5 ATM Smart Watch con Sonno/Cardiofrequenzimetro/Torcia/Bussola, 160+ Sportive Fitness Tracke",
+        "title": "Smartwatch Uomo GPS,2.13\" AMOLED Militare Smartwatch con Torcia LED Bussola | Orologio Fitness con Chiamate Bluetooth, Cardiofrequenzimetro, SpO2, Sonno, 100+ Modalità Sportive, 3A",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Smartwatch Uomo GPS,2.13\" AMOLED Militare Smartwatch con Torcia LED Bussola | Orologio Fitness con Chiamate Bluetooth, Cardiofrequenzimetro, SpO2, Sonno, 100+ Modalità Sportive, 3A",
+        "title": "vivo Watch GT2 Smartwatch Uomo Donna, Batteria 25 Giorni, Display AMOLED 2,07'', Chiamate Bluetooth e GPS, 100+ Sport incl. Padel, 5ATM Impermeabile, Cardio SpO2 Sonno, NFC, Bianco",
         "merchant": "amazon",
-        "ean": "",
+        "ean": "6932204528391",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1331,16 +1331,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Amazfit Active 2 Smartwatch 43mm, Pagamento NFC, Mappe Offline, Pelle Nera | 1,75\" AMOLED, GPS, Batteria 10 Giorni, 160+ Modalità Sport, Resistente all’Acqua, Monitoraggio Frequenz",
+        "title": "Amazfit Active 3 Premium Smartwatch GPS Running 45mm, Batteria 12gg, NFC | AMOLED 1,32”Vetro Zaffiro, 4GB, Mappe Offline, 170+ Sport, 5 ATM, Cardiofrequenzimetro e Fitness Tracker ",
         "merchant": "amazon",
-        "ean": "6972596108818",
+        "ean": "6972596109792",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Amazfit Active 3 Premium Smartwatch GPS Running 45mm, Batteria 12gg, NFC | AMOLED 1,32”Vetro Zaffiro, 4GB, Mappe Offline, 170+ Sport, 5 ATM, Cardiofrequenzimetro e Fitness Tracker ",
+        "title": "Amazfit Active 2 Smartwatch 43mm, Pagamento NFC, Mappe Offline, Pelle Nera | 1,75\" AMOLED, GPS, Batteria 10 Giorni, 160+ Modalità Sport, Resistente all’Acqua, Monitoraggio Frequenz",
         "merchant": "amazon",
-        "ean": "6972596109792",
+        "ean": "6972596108818",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1366,16 +1366,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Garmin Forerunner 165, 43mm, Smartwatch GPS per la Corsa, Whitestone | VO2max, Report mattutino, HRV Status, Piani gratuiti 5K, 10K e 21K, Training Readiness, GarminPay, Autonomia ",
+        "title": "Garmin vívoactive 6, 42mm, Smartwatch GPS, Black | Display AMOLED 1,2\" 2.000 nit, Musica, GarminPay, +80 Sport, GPS, Cardio, Coach, Dinamiche di corsa, Autonomia 11 giorni",
         "merchant": "amazon",
-        "ean": "0753759326609",
+        "ean": "0753759342807",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Garmin vívoactive 6, 42mm, Smartwatch GPS, Black | Display AMOLED 1,2\" 2.000 nit, Musica, GarminPay, +80 Sport, GPS, Cardio, Coach, Dinamiche di corsa, Autonomia 11 giorni",
+        "title": "Garmin vívoactive 6, 42mm, Smartwatch GPS, Bone & Lunar Gold | Display AMOLED 1,2\" 2.000 nit, Musica, GarminPay, +80 Sport, GPS, Cardio, Coach, Dinamiche di corsa, Autonomia 11 gio",
         "merchant": "amazon",
-        "ean": "0753759342807",
+        "ean": "0753759342814",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1466,13 +1466,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Sony playstation 4 - PS4 VR Mega Pack 3 + Kamera + 5 giochi CUH-ZVR2, multicolore (435405)",
-        "merchant": "amazon",
-        "ean": "0711719806790",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Playstation Portal Remote Player – Midnight Black",
         "merchant": "amazon",
         "ean": "0711719592983",
@@ -1480,16 +1473,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "PlayStation 4 Slim 500GB E Chassis, Jet Black + 2° Dualshock 4 [Esclusiva Amazon.it]",
+        "title": "Nintendo Console Switch con Joy-Con Rosso Neon e Blu Neon",
         "merchant": "amazon",
-        "ean": "0711719725619",
+        "ean": "0045496453596",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Xbox One - Xbox One S 1 TB Naked, Bianco",
+        "title": "SONY PS5 with Blu-Ray 1TB SSD D-Chassis Slim EU",
         "merchant": "amazon",
-        "ean": "0889842701012",
+        "ean": "0711719577188",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1497,6 +1490,13 @@
         "title": "Xbox One S 500 GB",
         "merchant": "amazon",
         "ean": "0889842104851",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Microsoft Xbox One S 1TB Console [Edizione: Regno Unito]",
+        "merchant": "amazon",
+        "ean": "0889842105100",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1543,9 +1543,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Nintendo Console Switch con Joy-Con Rosso Neon e Blu Neon + Mario Kart 8 Deluxe - Videogioco Italiana - Versione su scheda",
+        "title": "Nintendo Switch 2",
         "merchant": "amazon",
-        "ean": "",
+        "ean": "0045496337414",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1557,9 +1557,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Nintendo - Console Nintendo Switch - Blu/Rosso Neon [ed. 2021] - schermo LCD 6,2\" - 32GB",
+        "title": "Nintendo Console Switch con Joy-Con Rosso Neon e Blu Neon + Mario Kart 8 Deluxe - Videogioco Italiana - Versione su scheda",
         "merchant": "amazon",
-        "ean": "0045496452629",
+        "ean": "",
         "mpn": "",
         "status": "da_verificare"
       }
@@ -1601,6 +1601,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "Hisense HS3100 Soundbar 3.1, Potenza 480W, Subwoofer Esterno wireless, Supporta Dolby Digital e DTS Virtual :X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
+        "merchant": "amazon",
+        "ean": "6942351409085",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "TCL A65K 3.1.2 channel soundbar with wireless subwoofer, Dolby Atmos | Audio by Bang & Olufsen, HDMI 2.1 eARC, Bluetooth 5.3, DTS:X, potenza di picco 460 W, adattamento AI Sonic",
         "merchant": "amazon",
         "ean": "5901292531508",
@@ -1625,13 +1632,6 @@
         "title": "Hisense HS2100 Soundbar 2.1, 240W, Subwoofer Sottile Esterno wireless, Supporta Dolby Digital e DTS Virtual:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
         "merchant": "amazon",
         "ean": "6942147497937",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Majority Bowfell Axis Soundbar 2.1 con Subwoofer per TV | Soundbar per dispositivi TV, HDMI eARC, Bluetooth 5.3, 40 cm, montaggio a parete per PC, soundbar, EQ, telecomando incluso",
-        "merchant": "amazon",
-        "ean": "5056444113375",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1934,6 +1934,13 @@
     ],
     "migliori-robot-aspirapolvere": [
       {
+        "title": "Lefant M330 Pro Aspirapolvere Robot Lavapavimenti 5000Pa Grigio | Navigazione Laser dToF, Sensori PSD 190°, Riconoscimento Tappeti, Anti-Groviglio, Zone Vietate, 150 Minuti, WiFi/A",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "DREAME Matrix10 Pro Robot Aspirapolvere Lavapavimenti, Aspir. 30.000 Pa | Cambio Multi-mocio, Vano 3 soluz. detergenti,Anti-Groviglio,Supera Ostacoli 4 cm,Rileva 280+ Tipi di Ogget",
         "merchant": "amazon",
         "ean": "",
@@ -2025,6 +2032,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "VONKO Robot Aspirapolvere Lavapavimenti con Stazione, 8000Pa, LiDAR 2.0 | Svuotamento automatico, 180 min, tappeti, App e Alexa, ideale per peli di animali e pavimenti duri, Nero A",
+        "merchant": "amazon",
+        "ean": "0766997324207",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ECOVACS DEEBOT T30e OMNI Robot aspirapolvere lavapavimenti, 25.000 Pa, ZeroTangle 3.0, spazzola later. ARClean, spazzola princip. tripla V, stazione OMNI svuot. automatico, asciuga",
         "merchant": "amazon",
         "ean": "6979463771144",
@@ -2033,6 +2047,13 @@
       },
       {
         "title": "roborock Q7 L5+ Robot Aspirapolvere con Stazione Svuotamento Automatico | 8.000 Pa, Quantità d'acqua Regolabile per il Lavaggio, Doppio Anti-groviglio, Auto Boost sui Tappeti, Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, Lavaggio Panno 75°C | Asciugatura Aria Calda 45°C, 18.500Pa, Antigroviglio, Evitare Ostacoli, Stazione Tutto in Uno, Modalit",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -2049,20 +2070,6 @@
         "title": "ILIFE A30 Pro Robot Aspirapolvere e Lavapavimenti, Stazione di Svuotamento Automatica per 60 Giorni, Navigazione LiDAR, Mappatura della Casa, Zone Interdette, App/Alexa/Telecomando",
         "merchant": "amazon",
         "ean": "6971263074678",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "DREAME D20 Air Plus Robot Aspirapolvere, Aspirazione 20.000 Pa | Stazione Auto-Svuot. 120 gg, Tecnologia Anti-Groviglio, Pulizia Bordo-Angolo, Pulizia Profonda Tappeti e Navigaz. S",
-        "merchant": "amazon",
-        "ean": "6979181921500",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "XIAOMI H40 Robot aspirapolvere con stazione auto-svuotamento, 10000 Pa | Stazione compatta sacchetto 4L, fino a 90 giorni senza intervento, Anti-Tangle, controllo App",
-        "merchant": "amazon",
-        "ean": "6932554432416",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2125,20 +2132,6 @@
     ],
     "aspirapolvere-senza-fili-in-offerta": [
       {
-        "title": "Vexilar Upgrade C8 Aspirapolvere con filo 70KPa con 2 Livelli Aspirazione, LED 5 in 1 Aspirapolvere Verticale, Cavo 7m, Ultra-leggero,Scopa Elettrica con Filo Potente per Tappeti/P",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Aspirapolvere Senza Fili 480W 45000Pa 50Mins, Per Pavimenti/Tappeti/Animali | Scopa Elettrica Senza Fili Potente Spazzola Antigroviglio, Parcheggio Verticale, Base a Parete, LED Ve",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
         "ean": "",
@@ -2156,6 +2149,13 @@
         "title": "Aspirapolvere Senza Fili 65KPa 650W 70Min Autoportante LED, Antigroviglio | Scopa Elettrica Senza Fili Potente 8 Stadi Filtrazione per Peli Animali, Pavimenti e Tappeti, Auto",
         "merchant": "amazon",
         "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Dyson V8 Cyclone Aspirapolvere Senza Filo, 60 Minuti, Potenza 150 AW | Spazzola Motorbar Anti Groviglio, Accessori Combinati e Stazione di Ricarica a Muro 2026, Colore Argento e Ni",
+        "merchant": "amazon",
+        "ean": "5025155136195",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2260,9 +2260,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "COMFEE' Lavatrice 9 kg Classe A1400 Giri Motore Inverter Silenzioso | Vapore Igienico, Wool, Lavaggio Rapido e Pannello Touch per Famiglie e Grandi Carichi di Bucato CFP03EW90W-IT",
+        "title": "LG F4NX1008NWK Lavatrice 8 kg a Carica Frontale Serie X1, Classe A, 1400 giri, Wi-Fi, 6 Motion Direct Drive, Lavaggio a Vapore Allergy Care, Libera installazione, Essence White",
         "merchant": "amazon",
-        "ean": "6945878356726",
+        "ean": "8806096095713",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2281,16 +2281,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Candy ProWash 500 Lavatrice 10 Kg, 1400 Giri, Classe A-20%, Bianca | Motore Inverter, Cicli Rapidi, Wi-Fi, App hOn, AI Silent Motion, Smart Spray, Silenziosa, LxPxA 60x52x85 cm, BR",
+        "title": "COMFEE' Lavatrice 9 kg Classe A1400 Giri Motore Inverter Silenzioso | Vapore Igienico, Wool, Lavaggio Rapido e Pannello Touch per Famiglie e Grandi Carichi di Bucato CFP03EW90W-IT",
         "merchant": "amazon",
-        "ean": "8059019102504",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Indesit IMA 864 MY TIME IT 8kg, classe A, White, 1400 giri, Display Digitale",
-        "merchant": "amazon",
-        "ean": "8050147731062",
+        "ean": "6945878356726",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2298,13 +2291,6 @@
         "title": "Candy RapidÓ Lavatrice Slim 7 Kg, Libera Installazione, Carica Frontale, Classe A, 1200 Giri, 9 Programmi Rapidi, Funzione Vapore, Wi-Fi + BLE e App hOn, 60 x 45 x 85 cm, Bianca - ",
         "merchant": "amazon",
         "ean": "8059019044651",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "COMFEE' Lavatrice Ultra Slim 7 kg Classe Motore BLDC | Vapore Igienizzante, Baby Care e 16 Programmi per Piccole Famiglie e Spazi Ridotti CFP01EW70W",
-        "merchant": "amazon",
-        "ean": "6945878358560",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2333,6 +2319,13 @@
         "title": "Candy Lavatrice Slim EY 26SW8-S Capacità 6Kg 1200 Giri Classe Energetica A-20% Colore Bianco",
         "merchant": "amazon",
         "ean": "8059019129860",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Candy Easy, Lavatrice Slim 7 KG, 15% più efficente della classe A, 1200 giri, Bianco, Inverter, Fresh Vapor, EY 27SE7-S",
+        "merchant": "amazon",
+        "ean": "8059019119731",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2425,6 +2418,13 @@
         "merchant": "unieuro",
         "ean": "8806095210285",
         "mpn": "WW80CGC04DAEET",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Hotpoint Ariston Lavatrice da incasso BI WMHG 71483 EU N",
+        "merchant": "unieuro",
+        "ean": "8050147619315",
+        "mpn": "869991619310",
         "status": "da_verificare"
       }
     ],
@@ -2535,16 +2535,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "CHiQ Frigorifero Americano 525L con No Frost e Distributore d'Acqua, Nero | 333L+192L, 4 Cassetti, 5 Balconcini, Congelamento -32°C, Multi Airflow, Compressore Inverter, Controllo ",
+        "title": "CHiQ Frigorifero Americano Door 458L con Dispenser Acqua 2,5L&No Frost Nero | 300+158L, Grande Capacità, Ultra Slim, Compressore Inverter, Super Congelamento -32°C, 37dB, Care+Spac",
         "merchant": "amazon",
-        "ean": "8592344705816",
+        "ean": "8592344705908",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "CHiQ Frigorifero Americano Door 458L con Dispenser Acqua 2,5L&No Frost Nero | 300+158L, Grande Capacità, Ultra Slim, Compressore Inverter, Super Congelamento -32°C, 37dB, Care+Spac",
+        "title": "Midea 555L Frigorifero Side by Side, Total No Frost, MDRS710FGD46 | 360° Multi Air Flow, Compressore Inverter, Ultra silenzioso 37 dB, 349 L frigorifero + 206 L congelatore, Acciai",
         "merchant": "amazon",
-        "ean": "8592344705908",
+        "ean": "6940461939393",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2677,9 +2677,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "Cecotec Friggitrice ad Aria Cecofry Advance 9000 Window Plus. 9L o Doppio Cestello 4,5L, 2200W, Temperatura Duale, 8 Menu, Pannello Touch, Finestra Visione, Cottura Rapida Uniforme",
+        "title": "Cecotec Friggitrice ad Aria 8L con Doppia Griglia - Air Fryer Cecofry&Grill Duoheat 8000. 2200W, Doratura Perfetta e Sapore Griglia su Carni, Temperatura tra 80-200°C, 8 Menu e Fin",
         "merchant": "amazon",
-        "ean": "8447562037181",
+        "ean": "8447420035243",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2917,9 +2917,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "PUMA Sneakers Shuffle Unisex, White-White-Team Gold, 40 EU | Soletta SoftFoam+, punta traforata e tallone in pelle scamosciata per un comfort classico ogni giorno",
+        "title": "PUMA Sneakers Club II Era Unisex, White-Black-Vapor Gray, 37 EU | Eredità calcistica in pelle e suede, intersuola strutturata per muoversi comodi in città",
         "merchant": "amazon",
-        "ean": "4063697815605",
+        "ean": "4067979300148",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2938,6 +2938,20 @@
         "status": "da_verificare"
       },
       {
+        "title": "Lotto Sneaker Unisex, Nero/Grigio, 41 EU, Nero/Grigio, 41 EU | Scarpe sportive per uomo e donna, extra leggere e comode, disponibili anche in taglie per bambini",
+        "merchant": "amazon",
+        "ean": "4068577006159",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Salomon ALPHACROSS 5 Gore-Tex Impermeabili Scarpe da Trail Running, Uomo",
+        "merchant": "amazon",
+        "ean": "0195751411905",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Hitmars Scarpe Running Uomo Scarpe da Corsa Trekking Ginnastica EU42 | Scarpe Sportive Uomo Trail Running Fitness Sneakers Casual Leggere Antiscivolo Traspiranti",
         "merchant": "amazon",
         "ean": "",
@@ -2945,21 +2959,14 @@
         "status": "da_verificare"
       },
       {
-        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
+        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da Corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete traspirante piedi asciutti, Suola Ammortizzazione antiscivolo, Comodo leggero per camminata, Allename",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Scarpe Sportive Uomo Scarpe Running Corsa Jogging Ginnastica Trail Sneakers | Hitmars Scarpe Running Uomo Donna, Fitness, Camminata, Outdoor, Antiscivolo, Sneakers Sportive, Trekki",
+        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete Traspirante Piedi asciutti, Suola Ammortizzazione Antiscivolo, Comodo Leggero per Camminata, Allename",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -2974,13 +2981,6 @@
       },
       {
         "title": "Colorfamily Maglietta Personalizzata Uomo - Magliette Personalizzate con Foto, Logo e Testo - Maglie Personalizzate Stampa Fronte e Retro per Uomo Donna Bambino",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puzzletee Maglietta Padel Personalizzata sul Retro con Nome/Numero - T-Shirt Tecnica Traspirante Quick Dry - Uomo/Donna - Ideale Allenamento e Tornei - Nero, XL",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -3115,9 +3115,9 @@
         "status": "da_verificare"
       },
       {
-        "title": "PUMA Sneakers Shuffle Unisex, White-White-Team Gold, 40 EU | Soletta SoftFoam+, punta traforata e tallone in pelle scamosciata per un comfort classico ogni giorno",
+        "title": "PUMA Sneakers Club II Era Unisex, White-Black-Vapor Gray, 37 EU | Eredità calcistica in pelle e suede, intersuola strutturata per muoversi comodi in città",
         "merchant": "amazon",
-        "ean": "4063697815605",
+        "ean": "4067979300148",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -3136,6 +3136,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "Lotto Sneaker Unisex, Nero/Grigio, 41 EU, Nero/Grigio, 41 EU | Scarpe sportive per uomo e donna, extra leggere e comode, disponibili anche in taglie per bambini",
+        "merchant": "amazon",
+        "ean": "4068577006159",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Hitmars Scarpe Running Uomo Scarpe da Corsa Trekking Ginnastica EU42 | Scarpe Sportive Uomo Trail Running Fitness Sneakers Casual Leggere Antiscivolo Traspiranti",
         "merchant": "amazon",
         "ean": "",
@@ -3143,21 +3150,14 @@
         "status": "da_verificare"
       },
       {
-        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
+        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da Corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete traspirante piedi asciutti, Suola Ammortizzazione antiscivolo, Comodo leggero per camminata, Allename",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Scarpe Sportive Uomo Scarpe Running Corsa Jogging Ginnastica Trail Sneakers | Hitmars Scarpe Running Uomo Donna, Fitness, Camminata, Outdoor, Antiscivolo, Sneakers Sportive, Trekki",
+        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete Traspirante Piedi asciutti, Suola Ammortizzazione Antiscivolo, Comodo Leggero per Camminata, Allename",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -3201,16 +3201,16 @@
     ],
     "lavapavimenti-elettriche": [
       {
-        "title": "Proscenic P20 Aspirapolvere Senza Fili 70KPa/680W/70Mins Potente | Scopa Elettrica Senza Fili con Bacchetta Pieghevole Spazzola Antigroviglio Aspirapolvere Lavapavimenti per Pavime",
+        "title": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione | Design anti-groviglio, Design piatto a 180°, Autopulizia, Pulizia dei bordi su entrambi i lati",
         "merchant": "amazon",
-        "ean": "",
+        "ean": "6974950108434",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione | Design anti-groviglio, Design piatto a 180°, Autopulizia, Pulizia dei bordi su entrambi i lati",
+        "title": "Tineco Floor ONE S7 Stretch Steam Lavapavimenti a Vapore Senza Fili | aspirazione 28000 Pa, 160℃ HyperSteam, Design 180° a posizione piatta, Sistema di autopulizia FlashDry, Autono",
         "merchant": "amazon",
-        "ean": "6974950108434",
+        "ean": "6971745581182",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -3236,13 +3236,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Tineco Floor ONE S7 Stretch Steam Lavapavimenti a Vapore Senza Fili | aspirazione 28000 Pa, 160℃ HyperSteam, Design 180° a posizione piatta, Sistema di autopulizia FlashDry, Autono",
-        "merchant": "amazon",
-        "ean": "6971745581182",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Tineco Floor ONE i6 Stretch Aspirapolvere e Lavapavimenti , 25.000Pa | Design piatto a 180°, Fino a 45 minuti di autonomia, Anti-Groviglio, Autopulizia",
         "merchant": "amazon",
         "ean": "6971745581151",
@@ -3264,6 +3257,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "DREAME G12 Pro Flex-A Aspirapolvere Lavapavimenti, Aspiraz. 23.000 Pa | Pulizia Bagn. e Asciutto, Ultralegg. 4,1 kg, Design da 9,9 cm, Pulizia Bordi su Due Lati, Zero Grovigli, Asc",
+        "merchant": "amazon",
+        "ean": "6979932400001",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "dreame H12 Pro Ultra Aspirapolvere Lavapavimenti, Aspirazione 16.000 Pa | Lav. e Asciug. Spazzola, Auto-pulizia con Doppia Rotazione e Raschietto, Pulizia su Due Lati, Rilevamento ",
         "merchant": "amazon",
         "ean": "6976233677378",
@@ -3274,13 +3274,6 @@
         "title": "DREAME T12 Pro-A Aspirap. Lavap., Ultrasottile da 9,85 cm, 25.000 Pa | Autopulente a 95 °C, Asciugatura a Caldo a 95 °C, 0 Grovigli e Striature, Leggero, Autonomia di 60 min",
         "merchant": "amazon",
         "ean": "6979181925027",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "DREAME H12 Pro FlexReach Aspirapolvere Lavapavimenti, Design Piatto a 180° | 18.000 Pa, 5 min di Asciugatura, Pulizia a Caldo a 90 °C, Pulizia dei Bordi su Due Lati, 50 Minuti di P",
-        "merchant": "amazon",
-        "ean": "6977328065582",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -3327,9 +3320,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "MOVA M50 Ultra Aspirapolvere Lavapavimenti Senza Fili, Powered by dreame | 22000Pa, 0-Gap Braccio Robotico, Manico Pieghevole ed Estensibile, Immersione a 100 °C, Asciugatura in 5 ",
+        "title": "Redkey W15 Aspirapolvere e Lavapavimenti Senza Fili, 26.000 Pa Autopulizia e Lavaggio, 910ml Doppio Serbatoio, 3 Modalità, Autonomia Lunga, Display LED, 3 in 1Aspirapolvere Senza F",
         "merchant": "amazon",
-        "ean": "6977728946269",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "MOVA M10 Neo Set aspirapolvere lavapavimenti, Powered by dreame | Design Reclinabile A 180°, Pulizia Su Entrambi I Lati, Aspirazione 20kpa, Autopulizia, Prestazioni Durature",
+        "merchant": "amazon",
+        "ean": "6978794734897",
         "mpn": "",
         "status": "da_verificare"
       },
