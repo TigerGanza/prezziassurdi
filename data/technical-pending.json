@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T08:48:38+01:00",
+  "generated_at": "2026-12-04T10:23:37+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -2197,27 +2197,6 @@
     ],
     "migliori-lavatrici": [
       {
-        "title": "Indesit IM 1072 MY TIME IT – Lavatrice 10 Kg | Libera Installazione, Carica Frontale, 1200 Giri/min, Classe A, Vapore, AcquaFlex, Antimacchia, 84,5 x 60 x 58 cm",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Whirlpool FFB 108 SILVER IT - Lavatrice 10 kg | 14 Programmi, Centrifuga 1400 Giri, Regolazione Automatica Temperatura, 59,5Lx85Hx60,5P, Elettrodomestici per la Casa",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Hotpoint Ariston NBT 1048 WD A IT - Lavatrice 10 kg | Libera Installazione, Carica Frontale.1400 Giri/min. Larghezza 59,5cm, Profondità 60,5cm, Altezza 85,0cm, Classe Energetica A",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
         "merchant": "",
         "ean": "",
@@ -2404,6 +2383,27 @@
         "merchant": "unieuro",
         "ean": "8806097015932",
         "mpn": "WW90FG3M05AWET",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Lavatrice AI Control 10Kg WW10FG6U34LKU3",
+        "merchant": "unieuro",
+        "ean": "8806097804819",
+        "mpn": "WW10FG6U34LKU3",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Lavatrice BESPOKE AI™ 9Kg WW90DB7U34GWU3",
+        "merchant": "unieuro",
+        "ean": "8806095550282",
+        "mpn": "WW90DB7U34GWU3",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Lavatrice Crystal Clean 8 kg WW80CGC04DAEET",
+        "merchant": "unieuro",
+        "ean": "8806095210285",
+        "mpn": "WW80CGC04DAEET",
         "status": "da_verificare"
       }
     ],
