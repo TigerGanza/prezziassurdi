@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T19:10:46+01:00",
+  "generated_at": "2026-12-05T19:51:07+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -2812,13 +2812,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "ONLY Onlblush Mid Flared DNM Tai021 Noos, Jeans Donna, Dark Blue Denim, M / 30L",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -2981,6 +2974,13 @@
       },
       {
         "title": "Hitmars Scarpe Running Uomo Scarpe da Corsa Trekking Ginnastica EU42 | Scarpe Sportive Uomo Trail Running Fitness Sneakers Casual Leggere Antiscivolo Traspiranti",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da Corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
