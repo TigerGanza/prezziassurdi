@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T16:00:58+01:00",
+  "generated_at": "2026-12-05T17:37:17+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -388,13 +388,6 @@
     ],
     "tv-in-offerta": [
       {
-        "title": "PHILIPS 50PQS7801/12 TV QLED, SMART TV, 50 \", Classe E",
-        "merchant": "mediaworld",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Hisense 32E4ST Smart TV 32\" Direct LED HD Ready (720p) HDR 10 - Borderless | DTS Virtual X, VIDAA OS, Game Mode, WiFi, AirPlay2, Works with Alexa, lativù, Tuner DVB-T2/S2/C, HDMI 1",
         "merchant": "amazon",
         "ean": "6942351429250",
@@ -594,6 +587,13 @@
         "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
         "merchant": "amazon",
         "ean": "5901292530280",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung 65\" UE65U7000HUXZT Crystal UHD 4K 50Hz, Smart TV Vision AI 2026 | Crystal 4K Processor, HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, pacchetto intra",
+        "merchant": "amazon",
+        "ean": "8806099323899",
         "mpn": "",
         "status": "da_verificare"
       }
@@ -1729,6 +1729,13 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
+        "title": "Beats Studio Buds+ Auricolari, 36 ore - Nero e oro | Ottima qualità di chiamata, vestibilità comoda, resistenti al sudore, ricarica Fast Fuel, compatibili Apple e Android",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "GXTrust Rayne II Cuffie Gaming Doppio Wireless PC PS5 Mobile Switch, Nero | Bluetooth/Ricevitore USB-C, Batteria da 60 Ore, 2.4 GHz, Design Leggero Over Ear con Microfono Cardioide",
         "merchant": "amazon",
         "ean": "",
@@ -1744,20 +1751,6 @@
       },
       {
         "title": "GXTrust Forze-B Cuffie PS4 e PS5 con Licenza Ufficiale PlayStation, Nero | Over-Ear, Microfono Ripiegabile, Archetto Regolabile, Jack Audio 3.5 mm, Cuffie Gaming Cablate",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore | Noise cancelling, bluetooth, audio Hi-Res, processore HD QN1, 34h batteria, connessione Multipoint, iOS e Android – Arge",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony WH-1000XM5 Premium Cuffie bluetooth con Cancellazione Rumore | Over-Ear, wireless, chiamate nitide, Hi-Res, 30 ore batteria, custodia rigida, iOS & Android, noise cancelling -",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1936,6 +1929,13 @@
         "merchant": "unieuro",
         "ean": "1200130005060",
         "mpn": "JBLLIVE670NCSAT",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HyperX Cloud Mini – Gaming Headset (Multicolore)",
+        "merchant": "unieuro",
+        "ean": "0197192348017",
+        "mpn": "7G8F3AA",
         "status": "da_verificare"
       }
     ],
@@ -2777,6 +2777,20 @@
     ],
     "migliori-moda": [
       {
+        "title": "LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion - General",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "JJIGLENN JJBASIC SQ 260 NOOS Jeans Slim Fit Blu 36/34 | Slim Fit, Washed, Casual, Temperatura massima 30°C ciclo normale",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Skechers Donna Bobs Squad Chaos Face Off Sneakers, Off White Engineered Knit, 37 EU",
         "merchant": "amazon",
         "ean": "",
@@ -2967,20 +2981,6 @@
       },
       {
         "title": "Mufanton Scarpe da Trail Running Uomo Scarpe Trekking Scarpe da Escursionismo Outdoor Antiscivolo Fitness Running Sneakers,Nero,EU39",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Hitmars Scarpe Running Uomo Scarpe da Corsa Trekking Ginnastica EU42 | Scarpe Sportive Uomo Trail Running Fitness Sneakers Casual Leggere Antiscivolo Traspiranti",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Hitmars Scarpe Running Uomo Sneakers Sport Corsa Trail Leggere Traspiranti | Hitmars Scarpe Sport Uomo Sneakers Uomo Scarpe da Corsa Sportive Ginnastica Passeggio Antiscivolo Chius",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
