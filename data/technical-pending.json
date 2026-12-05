@@ -1,24 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T12:57:35+01:00",
+  "generated_at": "2026-12-05T14:31:47+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
     "smartphone-in-offerta": [
-      {
-        "title": "OPPO Reno16 FS 5G, 512 GB, PURPLE",
-        "merchant": "mediaworld",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "OPPO Reno16 FS 5G, 512 GB, White",
-        "merchant": "mediaworld",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Blackview Wave 2C Smartphone Offerta Android 16, 12GB+32GB/1TB TF Cellulari Octa-Core, 5.0\", 4G Dual SIM Telefono Cellulare Offerta, WiFi 5G/3.5mm/ Face ID/3 Slot Eer Carte/3 Anni ",
         "merchant": "amazon",
@@ -212,6 +198,20 @@
         "title": "Xiaomi Redmi Note 17 5G Smartphone 8GB + 256GB 7700mAh Battery with 45W Turbo Charging 17.75 cm FHD+ Eye-Care AMOLED Display, Charger Included (Black)",
         "merchant": "amazon",
         "ean": "5025813825669",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Xiaomi REDMI Note 15 5G, Smartphone 8+512GB, Blu Ghiacciaio Resistenza IP65 | Design ultrasottile, Fotocamera super nitida da 108 MP, Display FHD+ da 6,77\", Garanzia 2 anni",
+        "merchant": "amazon",
+        "ean": "6932554400644",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Galaxy A37 5G, 128GB, RAM 6GB, Awesome Charcoal [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Suggerimento di Modifica, Trip",
+        "merchant": "amazon",
+        "ean": "8806099224851",
         "mpn": "",
         "status": "da_verificare"
       }
@@ -1685,6 +1685,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "Hisense AX5100Q Nero 5.1 canali 580 W",
+        "merchant": "unieuro",
+        "ean": "6942351412665",
+        "mpn": "AX5100Q",
+        "status": "da_verificare"
+      },
+      {
         "title": "LG Soundbar SQC1 160W 2.1 canali, Dolby Digital, Subwoofer wireless, NOVITÀ 2022",
         "merchant": "unieuro",
         "ean": "8806091897077",
@@ -1721,6 +1728,27 @@
       }
     ],
     "cuffie-bluetooth-in-offerta": [
+      {
+        "title": "GXTrust Rayne II Cuffie Gaming Doppio Wireless PC PS5 Mobile Switch, Nero | Bluetooth/Ricevitore USB-C, Batteria da 60 Ore, 2.4 GHz, Design Leggero Over Ear con Microfono Cardioide",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Logitech G G335, cuffia gaming cablata con microfono flip-to-mute | Jack 3,5 mm, memory foam, leggera, per PC, PlayStation, Xbox, Nintendo Switch/Switch 2 - Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "GXTrust Forze-B Cuffie PS4 e PS5 con Licenza Ufficiale PlayStation, Nero | Over-Ear, Microfono Ripiegabile, Archetto Regolabile, Jack Audio 3.5 mm, Cuffie Gaming Cablate",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore | Noise cancelling, bluetooth, audio Hi-Res, processore HD QN1, 34h batteria, connessione Multipoint, iOS e Android – Arge",
         "merchant": "amazon",
@@ -1908,27 +1936,6 @@
         "merchant": "unieuro",
         "ean": "1200130005060",
         "mpn": "JBLLIVE670NCSAT",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HyperX Cloud Mini – Gaming Headset (Multicolore)",
-        "merchant": "unieuro",
-        "ean": "0197192348017",
-        "mpn": "7G8F3AA",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Marshall MAJOR IV Cuffie Con cavo e senza cavo A Padiglione MUSICA USB tipo C Bluetooth Nero",
-        "merchant": "unieuro",
-        "ean": "7340055379458",
-        "mpn": "MRS1005773",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Bianco",
-        "merchant": "unieuro",
-        "ean": "4548736142817",
-        "mpn": "SONWHCH520W.CE7",
         "status": "da_verificare"
       }
     ],
@@ -2698,6 +2705,13 @@
         "status": "da_verificare"
       },
       {
+        "title": "SEVERIN Black Line Single XXL FR2462 FRIGGITRICE AD ARIA, capacità 7 l, Max potenza 1700 W, 12 programmi, da 60 °C a 200 °C, Nero",
+        "merchant": "mediaworld",
+        "ean": "4008146046575",
+        "mpn": "FR2462",
+        "status": "da_verificare"
+      },
+      {
         "title": "Moulinex EZ505D10 friggitrice Singolo 4,2 L Indipendente 1400 W Friggitrice ad aria calda Acciaio inox",
         "merchant": "unieuro",
         "ean": "3045380021761",
@@ -2800,20 +2814,6 @@
       {
         "title": "Brigros Albero di Natale Artificiale Innevato 180 cm, Base e Borsa",
         "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.05 Uomo - Sneakers Rosso - Taglia 40 - Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Nike Pegasus Uomo - Sneakers Nero - Taglia 44.5 - Rete/Sintetico",
-        "merchant": "footlocker",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2971,26 +2971,26 @@
         "ean": "0619567013233",
         "mpn": "",
         "status": "da_verificare"
-      }
-    ],
-    "migliori-sneakers": [
+      },
       {
-        "title": "Skechers Donna Bobs Squad Chaos Face Off Sneakers, Off White Engineered Knit, 37 EU",
+        "title": "Mufanton Scarpe da Trail Running Uomo Scarpe Trekking Scarpe da Escursionismo Outdoor Antiscivolo Fitness Running Sneakers,Nero,EU39",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Puma MB.05 Uomo - Sneakers Rosso - Taglia 40 - Rete/Sintetico",
-        "merchant": "footlocker",
+        "title": "Hitmars Scarpe Running Uomo Scarpe da Corsa Trekking Ginnastica EU42 | Scarpe Sportive Uomo Trail Running Fitness Sneakers Casual Leggere Antiscivolo Traspiranti",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
-      },
+      }
+    ],
+    "migliori-sneakers": [
       {
-        "title": "Nike Pegasus Uomo - Sneakers Nero - Taglia 44.5 - Rete/Sintetico",
-        "merchant": "footlocker",
+        "title": "Skechers Donna Bobs Squad Chaos Face Off Sneakers, Off White Engineered Knit, 37 EU",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -3181,6 +3181,20 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 41 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492964",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492902",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492971",
         "mpn": "",
         "status": "da_verificare"
       }
