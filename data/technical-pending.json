@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T05:53:04+01:00",
+  "generated_at": "2026-12-06T07:26:52+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -699,6 +699,13 @@
       }
     ],
     "migliori-notebook": [
+      {
+        "title": "ASUS Vivobook 15 F1504 NOTEBOOK, 15,6 \", processore Intel® Core 5 315 , Intel®, RAM 16 GB, 512 GB SSD, Silver, Windows 11 Home",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Acer Chromebook 315 | 15.6\" | Kompanio 540 | 4GB | 64GB | ChromeOS | 15.6\" FHD | MediaTek Kompanio 540 | 4GB RAM | 64GB eMMC | Tastiera IT QWERTY | ChromeOS | Alimentatore non incl",
         "merchant": "amazon",
@@ -1743,8 +1750,8 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
-        "title": "Beats Studio Buds+ Auricolari, 36 ore - Nero e oro | Ottima qualità di chiamata, vestibilità comoda, resistenti al sudore, ricarica Fast Fuel, compatibili Apple e Android",
-        "merchant": "amazon",
+        "title": "SONY WH-1000XM4C CUFFIE WIRELESS, Nero",
+        "merchant": "mediaworld",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -1955,20 +1962,6 @@
     ],
     "migliori-robot-aspirapolvere": [
       {
-        "title": "ECOVACS T80S OMNI Robot Aspirapolvere Lavapavimenti 24800 Pa OZMO ROLLER | TruEdge Generation 3.0 con Sensore 3D, Triple Lift, Lavaggio Mocio con Acqua Calda a 40-75 °C, Asciugatur",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "ECOVACS DEEBOT T30e OMNI Robot aspirapolvere lavapavimenti, 25.000 Pa, ZeroTangle 3.0, spazzola later. ARClean, spazzola princip. tripla V, stazione OMNI svuot. automatico, asciuga",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
         "merchant": "",
         "ean": "",
@@ -2056,6 +2049,13 @@
         "title": "VONKO Robot Aspirapolvere Lavapavimenti con Stazione, 8000Pa, LiDAR 2.0 | Svuotamento automatico, 180 min, tappeti, App e Alexa, ideale per peli di animali e pavimenti duri, Nero A",
         "merchant": "amazon",
         "ean": "0766997324207",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "ECOVACS DEEBOT T30e OMNI Robot aspirapolvere lavapavimenti, 25.000 Pa, ZeroTangle 3.0, spazzola later. ARClean, spazzola princip. tripla V, stazione OMNI svuot. automatico, asciuga",
+        "merchant": "amazon",
+        "ean": "6979463771144",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2791,6 +2791,34 @@
     ],
     "migliori-moda": [
       {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 43 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 40 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 44 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 46 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Tommy Jeans Maglietta Maniche Lunghe Uomo TJM Original Maniche Lunghe, Nero (Tommy Black), L",
         "merchant": "amazon",
         "ean": "",
@@ -2813,27 +2841,6 @@
       },
       {
         "title": "American Tourister Take2Cabin - Wizz Air/Vueling Borsa da Cabina 30 x 20 x 40 cm, 26,5 l, 0,60 kg, Bagaglio a Mano, Zaino da Aereo MS, Blau (Dark Navy)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Smart Tracker Tags 4 Pezzi, Funziona con Apple Dov'è (Solo iOS), Localizzatore Bluetooth Trova Oggetti 365 Giorni, Batteria Sostituibile, Impermeabile IP67, Chiavi/Portafoglio/Baga",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "LEE - Jeans Uomo - Vestibilità Dritta Regular - Extreme Motion - General",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "JJIGLENN JJBASIC SQ 260 NOOS Jeans Slim Fit Blu 36/34 | Slim Fit, Washed, Casual, Temperatura massima 30°C ciclo normale",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -2992,16 +2999,37 @@
         "ean": "4068577006159",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Mufanton Scarpe da Trail Running Uomo Scarpe Trekking Scarpe da Escursionismo Outdoor Antiscivolo Fitness Running Sneakers,Nero,EU39",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 43 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 40 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 44 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 46 - Cuoio, Tessile",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
@@ -3183,37 +3211,16 @@
         "ean": "4070032492896",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 41 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492964",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492902",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492971",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 43 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492919",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "lavapavimenti-elettriche": [
+      {
+        "title": "LAVAPAVIMENTI MIDEA MWD-X6, Potenza 120 W, Bianco - Nero",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione | Design anti-groviglio, Design piatto a 180°, Autopulizia, Pulizia dei bordi su entrambi i lati",
         "merchant": "amazon",
