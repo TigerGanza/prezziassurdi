@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T13:38:24+01:00",
+  "generated_at": "2026-12-06T15:16:54+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -700,13 +700,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Acer Aspire Lite 15 | PC Portatile | 15.6\" | Ultra 5 | 8GB | 512GB | 15.6\" FHD 60Hz | Intel Core Ultra 5 115U | 8GB RAM | 512GB SSD | Windows 11 Home | Tastiera QWERTY | Alimentato",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
         "ean": "",
@@ -717,6 +710,13 @@
         "title": "Lenovo Notebook Ram 16GB CPU Intel i5-1342H Monitor 15.6\" Full HD SSD 512 GB LAN, HDMI, USB Win 11 Pro e Libre Office Pc portatile pronto all'uso - Colore Nero",
         "merchant": "",
         "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Acer Aspire Lite 15 | PC Portatile | 15.6\" | Ultra 5 | 8GB | 512GB | 15.6\" FHD 60Hz | Intel Core Ultra 5 115U | 8GB RAM | 512GB SSD | Windows 11 Home | Tastiera QWERTY | Alimentato",
+        "merchant": "amazon",
+        "ean": "4711721025246",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1764,13 +1764,6 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
-        "title": "SONY WH-1000XM4C CUFFIE WIRELESS, Nero",
-        "merchant": "mediaworld",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1972,6 +1965,13 @@
         "ean": "4548736142862",
         "mpn": "SONWHCH520L.CE7",
         "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Nero",
+        "merchant": "unieuro",
+        "ean": "4548736142374",
+        "mpn": "SONWHCH520B.CE7",
+        "status": "da_verificare"
       }
     ],
     "migliori-robot-aspirapolvere": [
@@ -2160,13 +2160,6 @@
     ],
     "aspirapolvere-senza-fili-in-offerta": [
       {
-        "title": "FAMIVAC FV2 Aspirapolvere con Filo, 65Kpa/600W Scopa Elettrica Potente con Spazzola per Materasso, 1,3KG Ultra-Leggero, Cavo 7M, 1,5L, Antigroviglio & Autoportante per Tappeti/Pavi",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
         "ean": "",
@@ -2245,13 +2238,6 @@
       }
     ],
     "migliori-lavatrici": [
-      {
-        "title": "Samsung WD90DG6G94BB/U3 lavasciuga Slim Libera installazione Caricamento frontale Nero",
-        "merchant": "unieuro",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
         "merchant": "",
@@ -2453,6 +2439,13 @@
         "merchant": "unieuro",
         "ean": "8806095210285",
         "mpn": "WW80CGC04DAEET",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Hotpoint Ariston Lavatrice da incasso BI WMHG 71483 EU N",
+        "merchant": "unieuro",
+        "ean": "8050147619315",
+        "mpn": "869991619310",
         "status": "da_verificare"
       }
     ],
@@ -2805,6 +2798,13 @@
     ],
     "migliori-moda": [
       {
+        "title": "Columbia Lake 22, Piumino con Cappuccio, Uomo | Piumino Leggero con Cappuccio, Ideale per il Freddo, Colore: Collegiate Navy, Taglia: L",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Tommy Hilfiger Cintura da uomo con placca con bandiera Am0Am14322 Cintura fissa, MARRONE (Testa Di Morro), 80",
         "merchant": "amazon",
         "ean": "",
@@ -2821,34 +2821,6 @@
       {
         "title": "Calvin Klein Uomo Pantaloncini Boxer Vita Bassa Confezione da 3 Intimo, Multicolore (Black/White/Grey Heather), L",
         "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 43 - Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Jordan Luka Uomo - Sneakers Arancione - Taglia 44.5 - Pelle",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 43 - Cuoio, Tessile",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 40 - Cuoio, Tessile",
-        "merchant": "footlocker",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -3013,37 +2985,30 @@
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete traspirante piedi asciutti, Suola Ammortizzazione antiscivolo, Comodo leggero per camminata, Allename",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Scarpe Sportive Uomo Scarpe Running Corsa Jogging Ginnastica Trail Sneakers | Hitmars Scarpe Running Uomo Donna, Fitness, Camminata, Outdoor, Antiscivolo, Sneakers Sportive, Trekki",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Colorfamily Maglietta Personalizzata Uomo - Magliette Personalizzate con Foto, Logo e Testo - Maglie Personalizzate Stampa Fronte e Retro per Uomo Donna Bambino",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
-      {
-        "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 43 - Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Jordan Luka Uomo - Sneakers Arancione - Taglia 44.5 - Pelle",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 43 - Cuoio, Tessile",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 40 - Cuoio, Tessile",
-        "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
@@ -3225,16 +3190,37 @@
         "ean": "4070032492896",
         "mpn": "",
         "status": "da_verificare"
-      }
-    ],
-    "lavapavimenti-elettriche": [
+      },
       {
-        "title": "Shark HydroVac, Aspirapolvere e Lavapavimenti Senza Filo, Wet & Dry, Nero | Mop Autopulente, Spazzola Antimicrobica, Liquido Multisuperficie Neutralizza Odori, Serbatoio Acqua Spor",
-        "merchant": "amazon",
-        "ean": "",
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 41 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492964",
         "mpn": "",
         "status": "da_verificare"
       },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492902",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492971",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puma MB.01 Uomo Sneakers Viola Taglia 40.5 Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "4070032492223",
+        "mpn": "",
+        "status": "da_verificare"
+      }
+    ],
+    "lavapavimenti-elettriche": [
       {
         "title": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione | Design anti-groviglio, Design piatto a 180°, Autopulizia, Pulizia dei bordi su entrambi i lati",
         "merchant": "amazon",
