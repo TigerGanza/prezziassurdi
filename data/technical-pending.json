@@ -1,10 +1,31 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T20:06:33+01:00",
+  "generated_at": "2026-12-06T21:41:44+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
     "smartphone-in-offerta": [
+      {
+        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G BLACK 4+256GB",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Motorola moto g06 (4/256GB, Fotocamera 50MP+flicker cam, selfie 8MP, Display HD+ 6.88\", MediaTek Helio G81 Extreme, 5200mAh, Android 15), Arabesque",
         "merchant": "amazon",
@@ -48,20 +69,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
-        "merchant": "amazon",
-        "ean": "6942785104617",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
-        "merchant": "amazon",
-        "ean": "6942785104624",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "REDMI Note 17, Smartphone 4+128GB, Black, Batteria da 7700 mAh | Fotocamera 50MP, Ricarica Turbo 45W, Display AMOLED FHD+ 6,99\", Xiaomi HyperOS 3+Google Gemini, Resistenza Polvere&",
         "merchant": "amazon",
         "ean": "6939093040638",
@@ -86,13 +93,6 @@
         "title": "realme C100 5G Smartphone 128GB ROM, Batteria Titan 6600mAh e Ricarica Rapida 45W, Telefono Cellulare con 144Hz Ultra Brillante, Android 16 Cellulari Resistenza agli Urti Militare,",
         "merchant": "amazon",
         "ean": "6941764461970",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G BLACK 4+256GB",
-        "merchant": "amazon",
-        "ean": "6942785104693",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -218,6 +218,27 @@
     ],
     "migliori-smartphone-sotto-300-euro": [
       {
+        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G BLACK 4+256GB",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Motorola moto g06 (4/256GB, Fotocamera 50MP+flicker cam, selfie 8MP, Display HD+ 6.88\", MediaTek Helio G81 Extreme, 5200mAh, Android 15), Arabesque",
         "merchant": "amazon",
         "ean": "0840493601595",
@@ -260,20 +281,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
-        "merchant": "amazon",
-        "ean": "6942785104617",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
-        "merchant": "amazon",
-        "ean": "6942785104624",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "REDMI Note 17, Smartphone 4+128GB, Black, Batteria da 7700 mAh | Fotocamera 50MP, Ricarica Turbo 45W, Display AMOLED FHD+ 6,99\", Xiaomi HyperOS 3+Google Gemini, Resistenza Polvere&",
         "merchant": "amazon",
         "ean": "6939093040638",
@@ -298,13 +305,6 @@
         "title": "realme C100 5G Smartphone 128GB ROM, Batteria Titan 6600mAh e Ricarica Rapida 45W, Telefono Cellulare con 144Hz Ultra Brillante, Android 16 Cellulari Resistenza agli Urti Militare,",
         "merchant": "amazon",
         "ean": "6941764461970",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G BLACK 4+256GB",
-        "merchant": "amazon",
-        "ean": "6942785104693",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1090,6 +1090,20 @@
       }
     ],
     "migliori-monitor": [
+      {
+        "title": "Samsung Monitor Gaming Odyssey G3 G30H (LS24HG302EUXEN), Flat, 24\" | 16:9, FHD (1920x1080), HDR10, Frequenza di Aggiornamento 200Hz, Tempo di Risposta 1ms, AMD FreeSync Premium, HD",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Lenovo ThinkVision T24-40 Monitor 23,8” FHD IPS 48-120Hz, 99% sRGB, USB hub, USB-C 15W e USB-A, supporto ergonomico",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
@@ -3192,16 +3206,16 @@
         "status": "da_verificare"
       },
       {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42 Rete/Sintetico",
+        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
         "merchant": "footlocker",
-        "ean": "4070032492902",
+        "ean": "4070032492971",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
+        "title": "Puma MB.01 Uomo Sneakers Viola Taglia 42.5 Rete/Sintetico",
         "merchant": "footlocker",
-        "ean": "4070032492971",
+        "ean": "4070032492308",
         "mpn": "",
         "status": "da_verificare"
       }
