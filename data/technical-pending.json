@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T15:16:54+01:00",
+  "generated_at": "2026-12-06T16:51:33+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -388,6 +388,20 @@
     ],
     "tv-in-offerta": [
       {
+        "title": "LG OLED AI 65 Pollici, Serie B6E 2026 Smart TV 4K - OLED65B6ELC | Nero Perfetto, Dolby Vision & Atmos, Processore α8 Gen3, AI Magic Remote, WebOS con Gemini, Gaming VRR e G-Sync",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "LG OLED evo AI 42 Pollici, Serie C6 2026 Smart TV 4K - OLED42C64LA | Processore α11 Gen3, Dual AI Engine, Dolby Vision & Atmos, AI Magic Remote, Gemini, Gaming con VRR e G-Sync 165",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Hisense 32E4ST Smart TV 32\" Direct LED HD Ready (720p) HDR 10 - Borderless | DTS Virtual X, VIDAA OS, Game Mode, WiFi, AirPlay2, Works with Alexa, lativù, Tuner DVB-T2/S2/C, HDMI 1",
         "merchant": "amazon",
         "ean": "6942351429250",
@@ -582,23 +596,16 @@
         "ean": "5901292523343",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
-        "merchant": "amazon",
-        "ean": "5901292530280",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung 65\" UE65U7000HUXZT Crystal UHD 4K 50Hz, Smart TV Vision AI 2026 | Crystal 4K Processor, HDR10+, PurColor, Motion Xcelerator, Dynamic Sound Pack, Gaming Hub, pacchetto intra",
-        "merchant": "amazon",
-        "ean": "8806099323899",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "offerte-tv-55-65-pollici": [
+      {
+        "title": "LG OLED AI 65 Pollici, Serie B6E 2026 Smart TV 4K - OLED65B6ELC | Nero Perfetto, Dolby Vision & Atmos, Processore α8 Gen3, AI Magic Remote, WebOS con Gemini, Gaming VRR e G-Sync",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Hisense 55E6ST Smart TV 55\" Direct LED Ultra HD 4K HDR 10 - Bordeless | DTS Virtual X, VIDAA OS, Game Mode Plus, AI 4K Upscaler, BT, WiFi, Alexa, AirPlay2, lativù 4K, HDMI 2.1 (eAR",
         "merchant": "amazon",
@@ -693,7 +700,7 @@
     ],
     "migliori-notebook": [
       {
-        "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
+        "title": "Dulicet Notebook 15,6 Pollici M3-8100Y PC Portatile 16 GB 512 GB,Win11 pro | suite Office inclusa, schermo FHD 1920x1080, Wi-Fi 5 Dual-Band, Bluetooth 5.0, HDMI",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1091,20 +1098,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Lenovo L27-41 Monitor 27\" FHD (1920x1080) Frameless, IPS, 100Hz, Regolabile, Porte HDMI e VGA, Cavo HDMI incluso - Raven Black",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PHILIPS 27E2N1500L 1000 Series LED-Monitor 68.6 cm (27\") - 2560 x 1440 QHD @ 75 Hz - IPS - 1000:1 - HDR10-4 ms - HDMI, DisplayPort - Schwarz (27E2N1500L/00)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
         "ean": "",
@@ -1113,6 +1106,13 @@
       },
       {
         "title": "ASUS VY279HGR, Eye Care Monitor da 27\" FHD IPS (1920 x 1080), Nero",
+        "merchant": "",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PHILIPS 27E2N1500L 1000 Series LED-Monitor 68.6 cm (27\") - 2560 x 1440 QHD @ 75 Hz - IPS - 1000:1 - HDR10-4 ms - HDMI, DisplayPort - Schwarz (27E2N1500L/00)",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -1587,20 +1587,6 @@
     ],
     "migliori-soundbar": [
       {
-        "title": "Hisense HS3100 Soundbar 3.1, Potenza 480W, Subwoofer Esterno wireless, Supporta Dolby Digital e DTS Virtual :X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "TCL S60K 3.1 Channel Dolby Atmos Soundbar with Wireless Subwoofer | 3.1 Immersive Channels – Tutti Choral – Dolby Atmos – DTS:X – AI Sonic-adaptation - HDMI eARC",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Samsung Soundbar HW-B66CF/ZF Serie B, 4 Speaker, Wireless, Dolby 5.1ch, Audio a 3.1 Canali, DTS 5.1ch, Surround Sound Expansion, Voice Enhance Mode, Black, 2025",
         "merchant": "",
         "ean": "",
@@ -1763,6 +1749,34 @@
       }
     ],
     "cuffie-bluetooth-in-offerta": [
+      {
+        "title": "JBL Tune 530 BT Cuffie On-Ear Wireless con Bluetooth, Nero | Fino a 76 ore di Autonomia, Connessione Multipoint con Bluetooth 6.0, Google e Microsoft Swift Pair, Suono JBL Pure Bas",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Drsaec Cuffie Bluetooth Auricolari Bluetooth 5.4 con 4 Mic, 56Ore 6D Stereo | Cuffie Wireless in-Ear, ENC Cancellazione Rumore Cuffie Senza Fili, Cuffiette Bluetooth IP7 Impermeabi",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "JBES Cuffie Bluetooth, Auricolari Bluetooth 5.4 In Ear Stereo con 4 Microfono ENC, 60 Ore Cuffiette Wireless Cancellazione Rumore, IP5 Auricolare per iPhone e Androide, Earbuds (po",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Cuffie Bluetooth, 2026 Auricolari Bluetooth 5.4 In Ear HiFi Stereo, Nero | 45 Ore Cuffie Wireless con 4 Mic, LED Display, Cuffiette Bluetooth IP7 Impermeabili, Touch Control",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
@@ -1943,34 +1957,6 @@
         "merchant": "unieuro",
         "ean": "0197192348017",
         "mpn": "7G8F3AA",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Marshall MAJOR IV Cuffie Con cavo e senza cavo A Padiglione MUSICA USB tipo C Bluetooth Nero",
-        "merchant": "unieuro",
-        "ean": "7340055379458",
-        "mpn": "MRS1005773",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Bianco",
-        "merchant": "unieuro",
-        "ean": "4548736142817",
-        "mpn": "SONWHCH520W.CE7",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Blu",
-        "merchant": "unieuro",
-        "ean": "4548736142862",
-        "mpn": "SONWHCH520L.CE7",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Nero",
-        "merchant": "unieuro",
-        "ean": "4548736142374",
-        "mpn": "SONWHCH520B.CE7",
         "status": "da_verificare"
       }
     ],
@@ -2812,20 +2798,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo, Nero (Black), M",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Calvin Klein Uomo Pantaloncini Boxer Vita Bassa Confezione da 3 Intimo, Multicolore (Black/White/Grey Heather), L",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
         "ean": "",
@@ -3004,6 +2976,20 @@
         "title": "Colorfamily Maglietta Personalizzata Uomo - Magliette Personalizzate con Foto, Logo e Testo - Maglie Personalizzate Stampa Fronte e Retro per Uomo Donna Bambino",
         "merchant": "amazon",
         "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Puzzletee Maglietta Padel Personalizzata sul Retro con Nome/Numero - T-Shirt Tecnica Traspirante Quick Dry - Uomo/Donna - Ideale Allenamento e Tornei - Nero, M",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "JOPHY & CO. T-Shirt Personalizzabile in Cotone, Maglietta Personalizzata con Stampa per Uomo e Donna, Idea Regalo Originale (IT, Testo, L, Regular, Regular, Nero)",
+        "merchant": "amazon",
+        "ean": "8054346377250",
         "mpn": "",
         "status": "da_verificare"
       }
