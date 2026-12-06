@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T01:21:50+01:00",
+  "generated_at": "2026-12-06T02:51:51+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -2206,13 +2206,6 @@
         "merchant": "unieuro",
         "ean": "3221616060449",
         "mpn": "RH99A9",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Aspirapolvere senza filo Jet™ 65 pet 150W VS15A60AGR5",
-        "merchant": "unieuro",
-        "ean": "8806095112220",
-        "mpn": "VS15A60AGR5/WA",
         "status": "da_verificare"
       },
       {
