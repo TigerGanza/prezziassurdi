@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T07:26:52+01:00",
+  "generated_at": "2026-12-06T09:01:51+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -700,6 +700,20 @@
     ],
     "migliori-notebook": [
       {
+        "title": "ASUS Vivobook 15 F1504MA#B0H262LDPL, Notebook con display 15.6\" IPS, Anti-glare, 60Hz,Intel® Core™ 3 Processor 304,RAM 8GB, 256GB SSD, WIN11 Home, Argento, Caricatore non incluso",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Acer Aspire Lite 15 | PC Portatile | 15.6\" | Ultra 5 | 8GB | 512GB | 15.6\" FHD 60Hz | Intel Core Ultra 5 115U | 8GB RAM | 512GB SSD | Windows 11 Home | Tastiera QWERTY | Alimentato",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Vivobook 15 F1504 NOTEBOOK, 15,6 \", processore Intel® Core 5 315 , Intel®, RAM 16 GB, 512 GB SSD, Silver, Windows 11 Home",
         "merchant": "mediaworld",
         "ean": "",
@@ -1091,6 +1105,20 @@
     ],
     "migliori-monitor": [
       {
+        "title": "Lenovo L27-41 Monitor 27\" FHD (1920x1080) Frameless, IPS, 100Hz, Regolabile, Porte HDMI e VGA, Cavo HDMI incluso - Raven Black",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PHILIPS 27E2N1500L 1000 Series LED-Monitor 68.6 cm (27\") - 2560 x 1440 QHD @ 75 Hz - IPS - 1000:1 - HDR10-4 ms - HDMI, DisplayPort - Schwarz (27E2N1500L/00)",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Xiaomi Monitor G27i",
         "merchant": "",
         "ean": "",
@@ -1099,13 +1127,6 @@
       },
       {
         "title": "ASUS VY279HGR, Eye Care Monitor da 27\" FHD IPS (1920 x 1080), Nero",
-        "merchant": "",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "PHILIPS 27E2N1500L 1000 Series LED-Monitor 68.6 cm (27\") - 2560 x 1440 QHD @ 75 Hz - IPS - 1000:1 - HDR10-4 ms - HDMI, DisplayPort - Schwarz (27E2N1500L/00)",
         "merchant": "",
         "ean": "",
         "mpn": "",
@@ -2146,6 +2167,13 @@
     ],
     "aspirapolvere-senza-fili-in-offerta": [
       {
+        "title": "FAMIVAC FV2 Aspirapolvere con Filo, 65Kpa/600W Scopa Elettrica Potente con Spazzola per Materasso, 1,3KG Ultra-Leggero, Cavo 7M, 1,5L, Antigroviglio & Autoportante per Tappeti/Pavi",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
         "ean": "",
@@ -2224,6 +2252,13 @@
       }
     ],
     "migliori-lavatrici": [
+      {
+        "title": "Samsung WD90DG6G94BB/U3 lavasciuga Slim Libera installazione Caricamento frontale Nero",
+        "merchant": "unieuro",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Hisense WF5I8043BWF Lavatrice slim a Carica Frontale 8 kg, Classe A-30%, 1400 rpm, 15 Programmi, Connectivity, Vapore, Refresh, Display Touch, Maxi Cestello, Programma Rapido, Alta",
         "merchant": "amazon",
@@ -2425,13 +2460,6 @@
         "merchant": "unieuro",
         "ean": "8806095210285",
         "mpn": "WW80CGC04DAEET",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Hotpoint Ariston Lavatrice da incasso BI WMHG 71483 EU N",
-        "merchant": "unieuro",
-        "ean": "8050147619315",
-        "mpn": "869991619310",
         "status": "da_verificare"
       }
     ],
@@ -2791,6 +2819,34 @@
     ],
     "migliori-moda": [
       {
+        "title": "Calvin Klein Uomo Pantaloncini Boxer Confezione da 3 Intimo, Nero (Black), M",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Calvin Klein Uomo Pantaloncini Boxer Vita Bassa Confezione da 3 Intimo, Multicolore (Black/White/Grey Heather), L",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 43 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Jordan Luka Uomo - Sneakers Arancione - Taglia 44.5 - Pelle",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 43 - Cuoio, Tessile",
         "merchant": "footlocker",
         "ean": "",
@@ -2834,13 +2890,6 @@
       },
       {
         "title": "Joytential Asciuga Scarpe Elettrico, Asciugascarpe da Sci Portátil | Silencio, Timer 3/6/9 Ore, Eliminare i Cattivi Odori, Asciuga Scarpe per Stivali, Guanti, Bianco",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "American Tourister Take2Cabin - Wizz Air/Vueling Borsa da Cabina 30 x 20 x 40 cm, 26,5 l, 0,60 kg, Bagaglio a Mano, Zaino da Aereo MS, Blau (Dark Navy)",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -2978,30 +3027,23 @@
         "ean": "4067979300148",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Saucony Jazz Original Vintage, Sneaker Uomo, Black Silver White, 44 EU",
-        "merchant": "amazon",
-        "ean": "0883799403517",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "GemChve Sneakers donna uomo con cuscino d'aria, Black-White, 42 EU | Leggere e traspiranti, con ammortizzazione ad aria e suola antiscivolo. Per donna e uomo.",
-        "merchant": "amazon",
-        "ean": "0619567013233",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Lotto Sneaker Unisex, Nero/Grigio, 41 EU, Nero/Grigio, 41 EU | Scarpe sportive per uomo e donna, extra leggere e comode, disponibili anche in taglie per bambini",
-        "merchant": "amazon",
-        "ean": "4068577006159",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
+      {
+        "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 43 - Rete/Sintetico",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Jordan Luka Uomo - Sneakers Arancione - Taglia 44.5 - Pelle",
+        "merchant": "footlocker",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Vans Old Skool Uomo - Sneakers Marrone - Taglia 43 - Cuoio, Tessile",
         "merchant": "footlocker",
@@ -3197,23 +3239,16 @@
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
-      },
+      }
+    ],
+    "lavapavimenti-elettriche": [
       {
-        "title": "Scarpe da Running Uomo Corsa Sportive Ginnastica Trail Running Sneakers | Rete Traspirante Piedi asciutti, Suola Ammortizzazione Antiscivolo, Comodo Leggero per Camminata, Allename",
+        "title": "Shark HydroVac, Aspirapolvere e Lavapavimenti Senza Filo, Wet & Dry, Nero | Mop Autopulente, Spazzola Antimicrobica, Liquido Multisuperficie Neutralizza Odori, Serbatoio Acqua Spor",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 40.5 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492896",
-        "mpn": "",
-        "status": "da_verificare"
-      }
-    ],
-    "lavapavimenti-elettriche": [
       {
         "title": "LAVAPAVIMENTI MIDEA MWD-X6, Potenza 120 W, Bianco - Nero",
         "merchant": "mediaworld",
