@@ -980,7 +980,7 @@ function start(){
     // Real campaign artwork first; otherwise use existing editorial category artwork, explicitly labelled.
     const artByStore={footlocker:'guide-moda.jpg',manomano:'promo-cinematic-pa-v1-768.webp',unieuro:'offers-section-cinematic-pa-v1-768.webp',mediaworld:'offers-section-cinematic-pa-v1-768.webp',amazon:'promo-cinematic-pa-v1-768.webp'};
     const subject=(title+' '+desc).toLowerCase();
-    let art=artByStore[key]||'promo-cinematic.png';
+    let art=artByStore[key]||'promo-cinematic-pa-v1-768.webp';
     if(key==='msi')art=/monitor|display|schermo/.test(subject)?'guide-monitor-pa-v1-768.webp':/notebook|laptop|portatil/.test(subject)?'guide-notebook-pa-v1-768.webp':/desktop|computer|\bpc\b/.test(subject)?'guide-desktop-pa-v1-768.webp':'promo-cinematic-pa-v1-768.webp';
     const official=https(row.image_url||row.image||row.banner_url||row.banner);
     const top=card.querySelector('.pa-campaign-top');const side=card.querySelector('.pa-campaign-side');
