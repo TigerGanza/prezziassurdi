@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T20:46:20+01:00",
+  "generated_at": "2026-12-07T22:15:43+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -693,6 +693,13 @@
     ],
     "migliori-notebook": [
       {
+        "title": "Dell 15 Laptop - Intel Core i5-1334U, 8GB RAM, 512GB SSD | 15.6'' FHD 120Hz Display, IPS, Intel UHD Graphics, Win 11 Home, QWERTY Italiano (Caricatore venduto separatamente)",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
         "ean": "",
@@ -792,13 +799,6 @@
       }
     ],
     "migliori-pc-desktop": [
-      {
-        "title": "Lenovo A105 Computer desktop All-In-One, Display 24\" FHD, AMD Ryzen 5 40, RAM 16GB, 512GB SSD, 2x Altoparlanti, Windows 11 Home, WIFI, Tastiera + Mouse USB inclusi - Cloud Grigio",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Betashop PC Fisso Completo - Computer Desktop i7-4790 • RAM 32GB • SSD 1TB (512 SSD + 512HDD) • Grafica Integrata HD 430 • Wi-Fi • Masterizzatore DVD • HDMI • USB 3.0 • Windows 11 ",
         "merchant": "",
@@ -1778,20 +1778,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "2026 Cuffie Bluetooth 5.4, Auricolari Bluetooth Stereo HiFi Con 4 ENC Microfoni Anti-Rumore, Durata 56 Ore Cuffiette In Ear, Cuffiette Touch Control, Impermeabili IP7 Cuffie Senza ",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Cuffie Bluetooth 6.1 Sport, 2026 Auricolari Bluetooth HiFi Stereo | 120 Ore di Autonomia, 4 Microfoni ENC per Chiamate Nitide, LED Display, Compatibili con iOS e Android, IPX7",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1979,32 +1965,25 @@
         "ean": "7340055379458",
         "mpn": "MRS1005773",
         "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Bianco",
+        "merchant": "unieuro",
+        "ean": "4548736142817",
+        "mpn": "SONWHCH520W.CE7",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Blu",
+        "merchant": "unieuro",
+        "ean": "4548736142862",
+        "mpn": "SONWHCH520L.CE7",
+        "status": "da_verificare"
       }
     ],
     "migliori-robot-aspirapolvere": [
       {
         "title": "DREAME Aqua20 Pro Ultra Roller X Complete Robot Aspirapolvere Lavapavimenti | Aspirazione da 40.000 Pa, Lavaggio a Vapore a 180 °C, Lavaggio con Acqua Calda Pulita, MopExtend, Supe",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "roborock Saros 10R Robot Aspirapolvere Lavapavimenti 22.000Pa, 7,98 cm | Antigroviglio, Telaio AdaptiLift, Rimozione Automatica dei Moci, Pulizia degli Angoli e dei Bordi, Stazione",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, Lavaggio Panno 75°C | Asciugatura Aria Calda 45°C, 18.500Pa, Antigroviglio, Evitare Ostacoli, Stazione Tutto in Uno, Modalit",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "roborock Q10 S5+ Set Robot Aspirapolvere 10.000Pa, Panno Sollevabile, Nero | Panno Sollevabile, Pulizia VibraRise 2.0, Anti-groviglio, Evitamento degli Ostacoli, APP, Strategie dei",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -2077,6 +2056,13 @@
         "title": "Vexilar Upgrade 10,000Pa Robot Aspirapolvere Lavapavimenti con Mappatura, 3 Ore, Silenzioso W9 Aspirapolvere Robot Lavapavimenti Potente Laser per Pavimenti/Tappeti,Controllo Vocal",
         "merchant": "amazon",
         "ean": "6924843240062",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "roborock Qrevo S Pro Robot Aspirapolvere Lavapavimenti, Lavaggio Panno 75°C | Asciugatura Aria Calda 45°C, 18.500Pa, Antigroviglio, Evitare Ostacoli, Stazione Tutto in Uno, Modalit",
+        "merchant": "amazon",
+        "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -2252,6 +2238,13 @@
       }
     ],
     "migliori-lavatrici": [
+      {
+        "title": "Cecotec Lavatrice Asciugatrice 8-5Kg Carico Frontale Bolero Wash&Dry 8580 Inverter Ice Blue A. 1400RPM, 16 Programmi, Inverter Plus, SteamMax, OnSmart, Smooth Wash, SpaCare, Guarni",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
         "merchant": "",
@@ -2453,13 +2446,6 @@
         "merchant": "unieuro",
         "ean": "8806084273680",
         "mpn": "D2R3S08NSWW.ABWQP",
-        "status": "da_verificare"
-      },
-      {
-        "title": "LG F4NX5009TKB Lavatrice Intelligente 9 kg Classe A 40% Bianoc/Nero",
-        "merchant": "unieuro",
-        "ean": "8806096639238",
-        "mpn": "F4NX5009TKBABWQPI",
         "status": "da_verificare"
       }
     ],
