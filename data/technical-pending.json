@@ -1,10 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T06:32:37+01:00",
+  "generated_at": "2026-12-07T08:07:52+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
     "smartphone-in-offerta": [
+      {
+        "title": "Apple iPhone 17 Pro Max 1 TB: display 6,9\", ProMotion fino a 120Hz, chip A19 Pro, autonomia mai vista su iPhone, sistema di fotocamere Pro Fusion, fotocamera frontale Center Stage;",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "SAMSUNG Galaxy A57 5G 128GB, 128 GB, Awesome Gray",
         "merchant": "mediaworld",
@@ -205,13 +212,6 @@
         "title": "REDMI Note 17 Pro 5G Sky Blue 6G RAM 256G ROM（Not charger included）",
         "merchant": "amazon",
         "ean": "6939093005774",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Redmi Note 15 5G 8+256 Black (No power adapter included)",
-        "merchant": "amazon",
-        "ean": "6932554469252",
         "mpn": "",
         "status": "da_verificare"
       }
@@ -693,8 +693,15 @@
     ],
     "migliori-notebook": [
       {
-        "title": "MSI Raider GE66 Gaming Laptop (12UGS-098UK), 12th Gen i7-12700H, 15.6 Inch FHD 360 Hz Panel, NVIDIA GeForce RTX 3070 Ti, 16 GB, 1TB, Windows 11 - Titanium Blue",
-        "merchant": "amazon",
+        "title": "ASUS Vivobook 15 F1504 Notebook, 15,6 \", processore Intel® Core 7 350 , Intel®, RAM 16 GB, 512 GB SSD, Silver, Windows 11 Home",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "LENOVO Chrome CHROMEBOOK, 14 \", processore MediaTek Kompanio 540, ARM Mali-G57, RAM 4 GB, 128 GB Flash, Grey, Google OS",
+        "merchant": "mediaworld",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -752,6 +759,13 @@
         "title": "HP OmniBook 3 16-by0002slx 16\" IPS, AMD Ryzen 5 40, 16GB, 512GB, Win11 | Notebook, AMD Radeon 610M, Display 16\" 2K (1920 x 1200) IPS 300 Nits, Windows 11, 16-by0002slx, Argento, QW",
         "merchant": "amazon",
         "ean": "0826581939887",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "MSI Raider GE66 Gaming Laptop (12UGS-098UK), 12th Gen i7-12700H, 15.6 Inch FHD 360 Hz Panel, NVIDIA GeForce RTX 3070 Ti, 16 GB, 1TB, Windows 11 - Titanium Blue",
+        "merchant": "amazon",
+        "ean": "4719072914493",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -950,13 +964,6 @@
       },
       {
         "title": "Gleeso Tablet 10 Pollici Octa-Core Android Tablet, 20GB+64GB+1TB Espansione | Face ID e OTG, 1280*800 IPS, Schermo diviso, WiFi 6 e BT5.3, Doppia Fotocamera 5MP+8MP, 5000mAh, Widev",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Gleeso Tablet Bambini | Android 16 Tablet per Bambini 10 Pollici, Kids Tablet | 24GB+1TB TF | Controllo Parentale | 8MP Fotocamera | WiFi 6/BT 5.3, Tablet con Custodia Protettiva -",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1289,13 +1296,6 @@
     ],
     "migliori-smartwatch": [
       {
-        "title": "Garmin fēnix 8, 47mm, Smartwatch GPS Premium Multisport, Slate Grey | Display AMOLED 1,4\", Touchscreen, Speaker e Microfono, Torcia, Mappe, 90+ App per lo Sport, Autonomia 16 giorn",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "2026 Smartwatch Uomo GPS,2.06\" HD AMOLED Orologio Smartwatch con Chiamate",
         "merchant": "",
         "ean": "",
@@ -1383,6 +1383,13 @@
         "title": "Samsung Galaxy Watch8 (Dark Gray, BT, 40mm), Galaxy AI [Versione Italiana] | Smartwatch Galaxy AI, Allenatore Personale, Design Resistente agli Urti, Processore 3nm, Monitoraggio A",
         "merchant": "amazon",
         "ean": "8806097415800",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Garmin fēnix 8, 47mm, Smartwatch GPS Premium Multisport, Slate Grey | Display AMOLED 1,4\", Touchscreen, Speaker e Microfono, Torcia, Mappe, 90+ App per lo Sport, Autonomia 16 giorn",
+        "merchant": "amazon",
+        "ean": "0753759338060",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1778,6 +1785,13 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
+        "title": "Marshall MAJOR IV Cuffie Con cavo e senza cavo A Padiglione MUSICA USB tipo-C Bluetooth Nero",
+        "merchant": "unieuro",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1957,13 +1971,6 @@
         "merchant": "unieuro",
         "ean": "0197192348017",
         "mpn": "7G8F3AA",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Marshall MAJOR IV Cuffie Con cavo e senza cavo A Padiglione MUSICA USB tipo C Bluetooth Nero",
-        "merchant": "unieuro",
-        "ean": "7340055379458",
-        "mpn": "MRS1005773",
         "status": "da_verificare"
       },
       {
@@ -2232,6 +2239,13 @@
     ],
     "migliori-lavatrici": [
       {
+        "title": "SMEG W3C062A LAVATRICE, Caricamento frontale, 6 kg, 15 programmi, Profondità 45,5 cm, Giri 1400 rpm, Bianco, livello rumorosità centrifuga 74 dB(A), Classe A",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Whirlpool Lavatrice a libera installazione - WSB 624 S IT",
         "merchant": "unieuro",
         "ean": "",
@@ -2239,15 +2253,8 @@
         "status": "da_verificare"
       },
       {
-        "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A | Lavatrice con vapore, Riconoscimento del carico, Motore silenzioso e duraturo con 10 anni di assistenza, Made",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Electrolux Serie 500 Lavatrice TimeCare 8 kg 1200 Giri, EW5F8W | Lavaggi su misura del carico: AutoSense, programma Hygiene, partenza ritardata e cesto GentleCare",
-        "merchant": "amazon",
+        "title": "Bosch WAN28229IT Serie 4 Lavatrice 9kg 1400 giri/min Bianco Classe A",
+        "merchant": "",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2444,6 +2451,20 @@
     ],
     "migliori-frigoriferi": [
       {
+        "title": "FRIGORIFERO DA INCASSO HOTPOINT ARISTON HAC20D011A1, Capacità netta totale 300 l, Rumorosità: 34 dB(A), 4 ripiani, Dimensioni: L 54 cm A 193,5 P 54,5 cm, Bianco, Classe E",
+        "merchant": "mediaworld",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Samsung Frigorifero Combinato largo 75cm 538L RB53DG706AB1EF",
+        "merchant": "unieuro",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "BEKO RCSA300K40GN - Frigorifero Combinato Libera Installazione 291 Litri, 4 Ripiani in Vetro, Frigo con Congelatore 3 Cassetti, Elettrodomestici Cucina, Classe E, 54L x 181,4H x 57",
         "merchant": "",
         "ean": "",
@@ -2638,20 +2659,6 @@
         "ean": "8806095276878",
         "mpn": "RT31CG5624WWES",
         "status": "da_verificare"
-      },
-      {
-        "title": "LG GBBSJ10DPY Frigorifero combinato Fit&Max 60cm, Classe D, 333L, AI Inverter, Prime Silver",
-        "merchant": "unieuro",
-        "ean": "8806096558164",
-        "mpn": "GBBSJ10DPYAPYQEUZ",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung RT38CG6624S9 frigorifero Doppia Porta EcoFlex AI Libera installazione con congelatore Wifi 393 L Classe E, Inox",
-        "merchant": "unieuro",
-        "ean": "8806094914245",
-        "mpn": "RT38CG6624S9ES",
-        "status": "da_verificare"
       }
     ],
     "friggitrici-ad-aria-offerte-confronto": [
@@ -2791,6 +2798,13 @@
     ],
     "migliori-moda": [
       {
+        "title": "Albero di Natale Artificiale Premium 180cm – Realistico, Rami Fitti, con Base in Legno e Borsa per Riporre – Albero di Natale di Pure Living",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 44 - Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "",
@@ -2799,13 +2813,6 @@
       },
       {
         "title": "Skechers Burns- Agoura Uomo Scarpe da ginnastica, Grey, 42 EU | Skechers Burns - Sneaker Agoura da uomo, design sportivo, allenamento e tempo libero. Con memory foam per il massimo",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Tommy Hilfiger Uomo Felpa Track Top con Scollo Rotondo, Blu (Desert Sky), L",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
