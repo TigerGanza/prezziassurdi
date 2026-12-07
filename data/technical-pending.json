@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T08:07:52+01:00",
+  "generated_at": "2026-12-07T09:47:18+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -15,27 +15,6 @@
       {
         "title": "SAMSUNG Galaxy A57 5G 128GB, 128 GB, Awesome Gray",
         "merchant": "mediaworld",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G BLACK 4+256GB",
-        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -72,6 +51,20 @@
         "title": "realme P4 Lite Smartphone Batteria 6600mAh, 6,8\" HD+ a 120Hz Display, AI Gaming Partner, Fino a 12GB RAM e 64GB ROM, Dual SIM e microSD Slot, Ricarica 15W, ArmorShell, Android 16 C",
         "merchant": "amazon",
         "ean": "6944284636156",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
+        "merchant": "amazon",
+        "ean": "6942785104617",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
+        "merchant": "amazon",
+        "ean": "6942785104624",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -214,30 +207,16 @@
         "ean": "6939093005774",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "Redmi Note 15 5G 8+256 Black (No power adapter included)",
+        "merchant": "amazon",
+        "ean": "6932554469252",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "migliori-smartphone-sotto-300-euro": [
-      {
-        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "HONOR 600 SMART 5G BLACK 4+256GB",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Motorola moto g06 (4/256GB, Fotocamera 50MP+flicker cam, selfie 8MP, Display HD+ 6.88\", MediaTek Helio G81 Extreme, 5200mAh, Android 15), Arabesque",
         "merchant": "amazon",
@@ -270,6 +249,20 @@
         "title": "realme P4 Lite Smartphone Batteria 6600mAh, 6,8\" HD+ a 120Hz Display, AI Gaming Partner, Fino a 12GB RAM e 64GB ROM, Dual SIM e microSD Slot, Ricarica 15W, ArmorShell, Android 16 C",
         "merchant": "amazon",
         "ean": "6944284636156",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G BLACK 4+128GB",
+        "merchant": "amazon",
+        "ean": "6942785104617",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "HONOR 600 SMART 5G SILVER 4+128GB",
+        "merchant": "amazon",
+        "ean": "6942785104624",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -693,6 +686,13 @@
     ],
     "migliori-notebook": [
       {
+        "title": "ASUS ROG Strix G16 G615LP#B0H37B3PFK, Notebook con display 16\" IPS, Anti-glare, 300Hz, processore Intel® Core™ Ultra 7, NVIDIA® GeForce RTX™ 5070, RAM 16GB, 1TB SSD, WIN11 Home, Gr",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Vivobook 15 F1504 Notebook, 15,6 \", processore Intel® Core 7 350 , Intel®, RAM 16 GB, 512 GB SSD, Silver, Windows 11 Home",
         "merchant": "mediaworld",
         "ean": "",
@@ -1106,20 +1106,6 @@
     "migliori-monitor": [
       {
         "title": "【3TB HDD+12\" Monitor】Hiseeu 5MP Kit Videosorveglianza WiFi，10CH NVR | 4X5MP Telecamera WiFi,Visione Notturna a Colori,Rilevamento Movimento,Allarme Luce Sonora Telefono/PC Remoto A",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Monitor Gaming Odyssey G3 G30H (LS24HG302EUXEN), Flat, 24\" | 16:9, FHD (1920x1080), HDR10, Frequenza di Aggiornamento 200Hz, Tempo di Risposta 1ms, AMD FreeSync Premium, HD",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Lenovo ThinkVision T24-40 Monitor 23,8” FHD IPS 48-120Hz, 99% sRGB, USB hub, USB-C 15W e USB-A, supporto ergonomico",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -1997,6 +1983,27 @@
     ],
     "migliori-robot-aspirapolvere": [
       {
+        "title": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa | Anti Groviglio, Aspirapolvere Robot con Lavaggio ad Acqua Pulita,Mappatura ToF, Contenitore 800ml, 85mm, 2.4G Wi",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "DREAME X50 Ultra Complete Robot Aspirapolvere Lavapavimenti, 20.000 Pa | Rileva Ostacoli con IA, Navigazione 360°, Pulizia sotto Mobili Bassi e Divani, Pulizia Angoli-Bordi, Spazzo",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "FAMIVAC R10 Robot Aspirapolvere Lavapavimenti 3 in 1, 6000 Pa, 200 Min, Controllo APP/Alexa/Google Home e Telecomando, Silenzioso, Auto-Ricarica, per Pavimenti Duri, Tappeti e Peli",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti con Rullo 20.000Pa",
         "merchant": "",
         "ean": "",
@@ -2798,6 +2805,20 @@
     ],
     "migliori-moda": [
       {
+        "title": "Tommy Hilfiger Uomo Sneakers Court Detail Essential in Pelle, Bianco (White/Desert Sky), 45",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PUMA Sneakers Anzarun Lite Unisex, White-White, 42.5 EU | Tomaia in rete ariosa e soletta SoftFoam+, comfort leggero e fresco per ogni occasione",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Albero di Natale Artificiale Premium 180cm – Realistico, Rami Fitti, con Base in Legno e Borsa per Riporre – Albero di Natale di Pure Living",
         "merchant": "amazon",
         "ean": "",
@@ -2807,13 +2828,6 @@
       {
         "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 44 - Rete/Sintetico",
         "merchant": "footlocker",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Skechers Burns- Agoura Uomo Scarpe da ginnastica, Grey, 42 EU | Skechers Burns - Sneaker Agoura da uomo, design sportivo, allenamento e tempo libero. Con memory foam per il massimo",
-        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2999,26 +3013,26 @@
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Puzzletee Maglietta Padel Personalizzata sul Retro con Nome/Numero - T-Shirt Tecnica Traspirante Quick Dry - Uomo/Donna - Ideale Allenamento e Tornei - Nero, M",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
       {
-        "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 44 - Rete/Sintetico",
-        "merchant": "footlocker",
+        "title": "Tommy Hilfiger Uomo Sneakers Court Detail Essential in Pelle, Bianco (White/Desert Sky), 45",
+        "merchant": "amazon",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
       {
-        "title": "Skechers Burns- Agoura Uomo Scarpe da ginnastica, Grey, 42 EU | Skechers Burns - Sneaker Agoura da uomo, design sportivo, allenamento e tempo libero. Con memory foam per il massimo",
+        "title": "PUMA Sneakers Anzarun Lite Unisex, White-White, 42.5 EU | Tomaia in rete ariosa e soletta SoftFoam+, comfort leggero e fresco per ogni occasione",
         "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "On Cloudswift Uomo - Sneakers Blu - Taglia 44 - Rete/Sintetico",
+        "merchant": "footlocker",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -3209,13 +3223,6 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 41 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492964",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492971",
         "mpn": "",
         "status": "da_verificare"
       }
