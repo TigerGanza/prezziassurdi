@@ -1,10 +1,24 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T14:56:53+01:00",
+  "generated_at": "2026-12-08T16:25:22+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
     "smartphone-in-offerta": [
+      {
+        "title": "OPPO Reno15 FS 5G Smartphone Android, 8+512GB, Display 6.57\" 120Hz, Fotocamera Grandangolare 50MP FOV 100°, AI Portrait Glow, Batteria 6500mAh, IP69, Ricarica flash 80W SUPERVOOC, ",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "OPPO Reno16 FS 5G Smartphone 8+512GB 6500mAh 120Hz 50MP, Purple Black | Garanzia produttore 3 anni, 50MP anteriore e posteriore, 6500mAh, 45W SUPERVOOC, display 6.57\" AMOLED, OIS, ",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Violet Shadow [Versione Italiana] | 3 anni di Garanzia, Processore Potente, Batteria 5000 mAh, Multischermo, RAM 12GB, Camera 200 MP, Now Nudge",
         "merchant": "amazon",
@@ -200,20 +214,6 @@
         "ean": "6941764459472",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Samsung Galaxy A57 5G, 128GB, Awesome Gray [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Volto Migliore, Tripla Camera, IP68, 5.000 ",
-        "merchant": "amazon",
-        "ean": "8806099224783",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Xiaomi POCO M8 Pro 5G, Smartphone 12+512GB, Verde, Snapdragon® 7s Gen 4 | Display AMOLED CrystalRes 6,83\" 1.5K, Fotocamera 50MP Light Fusion 800 con OIS, IP68, Garanzia 2 anni",
-        "merchant": "amazon",
-        "ean": "6932554498443",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "migliori-smartphone-sotto-300-euro": [
@@ -394,6 +394,20 @@
       }
     ],
     "tv-in-offerta": [
+      {
+        "title": "Hisense 75UR9S Smart TV 75\" RGB MiniLED 4.000nit 180Hz 4K HDR Dolby Vision | Schermo Anti-Riflesso, Full Array Local Dimming, Dolby Atmos 4.1.2, IMAX, VIDAA OS, WiFi 6E, BT, Airpla",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S | Schermo Anti-Riflesso, Full Array Local Dimming, Dolby Atmos 2.1.2, IMAX, VIDAA OS, WiFi 6E, BT, Airplay2, Alexa, 2026 Model",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Xiaomi TV 43 pollici 2026, HD Smart TV Fire TV Dolby Audio L43MB-FAVEU | Triple Tuner DVB-C/S/S2/T/T2,HDR10, MEMC, Alexa Voice Control, 2GB+32GB, Compatible with Apple AirPlay",
         "merchant": "amazon",
@@ -589,23 +603,16 @@
         "ean": "6941948706705",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "TCL 65T8D – Smart TV QD‑Mini LED 4K HDR10+ da 65\", pensato per il gaming, 144Hz VRR",
-        "merchant": "amazon",
-        "ean": "5901292531065",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
-        "merchant": "amazon",
-        "ean": "5901292530280",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "offerte-tv-55-65-pollici": [
+      {
+        "title": "Hisense Smart TV RGB MiniLED 180Hz 55\" 4K 55UR8S | Schermo Anti-Riflesso, Full Array Local Dimming, Dolby Atmos 2.1.2, IMAX, VIDAA OS, WiFi 6E, BT, Airplay2, Alexa, 2026 Model",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
         "merchant": "amazon",
@@ -2111,13 +2118,6 @@
     ],
     "aspirapolvere-senza-fili-in-offerta": [
       {
-        "title": "Rowenta X-Force Flex 15.60, Aspirapolvere Senza Fili, Potenza di Aspirazione Elevata di 230 AW, Modello Animal Care RH99F1",
-        "merchant": "unieuro",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "Aspirapolvere Senza Fili Scopa Elettrica - Potente Filo Batteria Cordless Vacuum Cleaner Scope Elettriche Sacco Portatile Ciclonico Silenzioso per Divano Tappeti Parquet Pavimenti ",
         "merchant": "amazon",
         "ean": "",
@@ -2192,6 +2192,13 @@
         "merchant": "unieuro",
         "ean": "3221616061095",
         "mpn": "RO3126",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Rowenta X Force Flex 15.60, Aspirapolvere Senza Fili, Potenza di Aspirazione Elevata di 230 AW, Modello Animal Care RH99F1",
+        "merchant": "unieuro",
+        "ean": "3221616034303",
+        "mpn": "RH99F1",
         "status": "da_verificare"
       }
     ],
@@ -2756,6 +2763,34 @@
     ],
     "migliori-moda": [
       {
+        "title": "PUMA Sneakers Anzarun Lite Unisex, White-White, 43 EU | Tomaia in rete ariosa e soletta SoftFoam+, comfort leggero e fresco per ogni occasione",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PUMA Unisex Icra Trainer SD Low Top Sneaker, Peacoat-Puma White, 42.5 EU",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "PUMA Unisex Varion Ii Scarpe da campo indoor, Puma Black Cool Light Gray Yellow Blaze Gum, 40 EU",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "tectake® Gazebo Pieghevole 3 x 3 m, Idrorepellente, con Protezione UV 30+ | Piedi Regolabili in Altezza, Pop-up, comprese Corde di Tensionamento, Picchetti e Borsa da Trasporto, Us",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Only ONPLOUNGE LS Hood Felpa, Felpa con Cappuccio, Nero, M",
         "merchant": "amazon",
         "ean": "",
@@ -2936,37 +2971,16 @@
         "ean": "4064536376141",
         "mpn": "",
         "status": "da_verificare"
-      },
-      {
-        "title": "Hitmars Scarpe Running Uomo Ginnastica Donna Scarpe da Corsa Trekking Sneakers Trail Sportive Fitness Correre Running Shoes Camminare Azul EU 42",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Hitmars Scarpe Running Uomo Ginnastica Donna Scarpe da Corsa Trekking Sneakers Trail Sportive Fitness Correre Running Shoes Camminare Verde EU 40",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "JOMIX Scarpe da Ginnastica Uomo Sneaker Sportive Corsa Running Sneakers Casual Traspirante per Correre Camminare Trail Trekking SU138-13 (Bianco, 43)",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "SAGUARO Barefoot Shoes Uomo Scarpe Barefoot Donna Suola in Goccia Zero Sneakers Leggere Scarpe Trail Running Minimalista Antiscivolo — Adatte per Tempo Libero Città Viaggio Verde, ",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
       }
     ],
     "migliori-sneakers": [
+      {
+        "title": "PUMA Sneakers Anzarun Lite Unisex, White-White, 43 EU | Tomaia in rete ariosa e soletta SoftFoam+, comfort leggero e fresco per ogni occasione",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Bianco White Black, 43 EU | Pelle Elegante e vestibilità Comoda, Suola in Gomma Aderente per Comfort e Stile quotidiani",
         "merchant": "amazon",
@@ -3167,13 +3181,6 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492902",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492971",
         "mpn": "",
         "status": "da_verificare"
       }
