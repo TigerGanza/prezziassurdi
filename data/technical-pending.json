@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T11:51:33+01:00",
+  "generated_at": "2026-12-08T13:21:23+01:00",
   "policy": "La coda è una lista di modelli da verificare; non abilita la pubblicazione automatica di specifiche.",
   "scan_limit": 4000,
   "queue": {
@@ -423,13 +423,6 @@
         "status": "da_verificare"
       },
       {
-        "title": "Samsung 55\" QE55S99HATXZT OLED 4K Glare Free 165 Hz Smart TV Vision AI 2026",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "LG Smart TV Full HD 32 Pollici, Serie LR6000 2025-32LR60006LA | Smart TV WebOS, Processore α5 Gen6, HDR10 Pro, Audio 20W, 2 HDMI, Game Optimizer, Filmmaker Mode, 1080p",
         "merchant": "amazon",
         "ean": "8806096143346",
@@ -603,16 +596,16 @@
         "ean": "5901292531065",
         "mpn": "",
         "status": "da_verificare"
+      },
+      {
+        "title": "TCL 65V6D – Smart TV 4K HDR10+ da 65\" con Fire TV e Dolby Atmos | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Press & Ask Alexa",
+        "merchant": "amazon",
+        "ean": "5901292530280",
+        "mpn": "",
+        "status": "da_verificare"
       }
     ],
     "offerte-tv-55-65-pollici": [
-      {
-        "title": "Samsung 55\" QE55S99HATXZT OLED 4K Glare Free 165 Hz Smart TV Vision AI 2026",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
       {
         "title": "Xiaomi TV Pro 55 pollici 2026,4K UHD QLED Smart Fire TV,HDR10+, L55MB-FPVEU | Triple Tuner DVB-C/S/S2/T/T2, Game Boost 120Hz, Alexa Voice Control, 2GB+32GB, Compatible with Apple A",
         "merchant": "amazon",
@@ -707,6 +700,20 @@
     ],
     "migliori-notebook": [
       {
+        "title": "Acer Nitro V 16 AI | Notebook Gaming | AMD Ryzen™ 7 | RTX 5050 | 16GB | 1TB | 16\" WUXGA IPS 180 Hz | AMD Ryzen™ 7 260 | NVIDIA RTX 5050 | 16GB RAM | 1TB SSD | Windows 11 | Tastiera",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "ASUS ROG Strix G16 G615LR#B0H9MMYZM1 |Notebook con display 16\" IPS 300Hz | Intel® Core™ Ultra 9 290HX Plus | RAM 16GB | NVIDIA® GeForce RTX™ 5070 Ti | 1TB SSD | WIN11 HOME| GRAY",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "ASUS Vivobook 16 F1605VA#B0FZL8JLW9, Notebook con display 16\" Anti-glare, 60Hz,Intel® Core™ 9 Processor 270H,RAM 16GB, 1TB SSD, WIN11 Home, Argento",
         "merchant": "",
         "ean": "",
@@ -759,13 +766,6 @@
         "title": "Lenovo, Pc portatile Intel Core i5 Pronto All'Uso con Pacchetto libre office, Notebook Con Display HD da 14\", Ram 16Gb, SSD 512Gb, Garanzia Italiana (Ricondizionato)",
         "merchant": "amazon",
         "ean": "8050999940780",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Acer Nitro V 16 AI | Notebook Gaming | AMD Ryzen™ 7 | RTX 5050 | 16GB | 1TB | 16\" WUXGA IPS 180 Hz | AMD Ryzen™ 7 260 | NVIDIA RTX 5050 | 16GB RAM | 1TB SSD | Windows 11 | Tastiera",
-        "merchant": "amazon",
-        "ean": "",
         "mpn": "",
         "status": "da_verificare"
       },
@@ -1448,27 +1448,6 @@
         "ean": "6977887510127",
         "mpn": "5504ACGT_C",
         "status": "da_verificare"
-      },
-      {
-        "title": "IOPLEE IOPEXTWATCH669BK smartwatch e orologio sportivo 3,63 cm (1.43'') AMOLED Digitale 466 x 466 Pixel Touch screen Nero",
-        "merchant": "unieuro",
-        "ean": "8055776233055",
-        "mpn": "IOPEXTWATCH669",
-        "status": "da_verificare"
-      },
-      {
-        "title": "IOPLEE IOPEXTWATCH670BL smartwatch e orologio sportivo 3,63 cm (1.43'') AMOLED Digitale 466 x 466 Pixel Touch screen Blu",
-        "merchant": "unieuro",
-        "ean": "8055776233062",
-        "mpn": "IOPEXTWATCH670",
-        "status": "da_verificare"
-      },
-      {
-        "title": "IOPLEE IOPEXTWATCH671GR smartwatch e orologio sportivo 3,63 cm (1.43'') AMOLED Digitale 466 x 466 Pixel Touch screen Argento",
-        "merchant": "unieuro",
-        "ean": "8055776233079",
-        "mpn": "IOPEXTWATCH671",
-        "status": "da_verificare"
       }
     ],
     "migliori-console-gaming": [
@@ -1750,6 +1729,27 @@
     ],
     "cuffie-bluetooth-in-offerta": [
       {
+        "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate Multipiattaperma (Driver TriForce da 50 mm, Microfono cardioide HyperClear, Audio Surround 7.1) Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Logitech H111 Cuffie Cablate per Computer | Stereo con Microfono, Cancellazione Rumore, ‎Jack Audio da 3.5 mm, PC, Mac, Laptop, Smartphone, Tablet - Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "Logitech G G432 Cuffie Gaming Cablate | Audio 7.1, Cuffie DTS:X 2.0, Driver 50 mm, Jack USB/3,5 mm, Flip-to-Mute, Leggere, PC/Xbox One/PS4/Switch - Nero",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Soundcore P31i di Anker Cuffie Bluetooth con Cancellazione Adattiva Rumore | Audio Hi-Res, Auricolari con Funzione di Traduzione, 50 ore di Autonomia, Cancellazione Adattiva, IPX5,",
         "merchant": "amazon",
         "ean": "0194644247409",
@@ -1937,27 +1937,6 @@
         "ean": "7340055379458",
         "mpn": "MRS1005773",
         "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Bianco",
-        "merchant": "unieuro",
-        "ean": "4548736142817",
-        "mpn": "SONWHCH520W.CE7",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Blu",
-        "merchant": "unieuro",
-        "ean": "4548736142862",
-        "mpn": "SONWHCH520L.CE7",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Sony Cuffie Bluetooth wireless WH CH520 Durata della batteria fino a 50 ore con ricarica rapida, stile on ear Nero",
-        "merchant": "unieuro",
-        "ean": "4548736142374",
-        "mpn": "SONWHCH520B.CE7",
-        "status": "da_verificare"
       }
     ],
     "migliori-robot-aspirapolvere": [
@@ -2141,13 +2120,6 @@
       {
         "title": "Rowenta X-Force Flex 15.60, Aspirapolvere Senza Fili, Potenza di Aspirazione Elevata di 230 AW, Modello Animal Care RH99F1",
         "merchant": "unieuro",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "SCOPA ELETTRICA MIDEA MP09LITEEUWH, Potenza Max 350 W, Autonomia fino a 50 min, Contenitore polvere 0,5 l, Grigio",
-        "merchant": "mediaworld",
         "ean": "",
         "mpn": "",
         "status": "da_verificare"
@@ -2656,27 +2628,6 @@
     ],
     "friggitrici-ad-aria-offerte-confronto": [
       {
-        "title": "Philips Airfryer 2000 - Friggitrice ad aria 6.2L, Finestrella, 13 modalità | Touchscreen, Finestrella con Luce, RapidAir, 90% di Grassi in Meno, Facile da Pulire, App Ricette HomeI",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Melchioni Friggitrice Ad Aria Marianna Plus 5lt 1400w Bianco Con Oblo'",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Cecotec Friggitrice ad Aria Cecofry Fantastik Window 4000. Air Fryer Air Fryer. 1400 W, Capacità 4 L, 9 Menu, Controllo Tattile, Tecnologia Perfectcoo, Tempo Regolabile 80-200ºc, 0",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
         "title": "SEVERIN Friggitrice ad Aria Calda Dual Zone, 2600W, 8 Litri (2x 4L), Display Touch, 11 Programmi, Funzione Sync Cook e Finish, Mantenimento Caldo, 39,5 x 37,6 x 29,8 cm, Nero/Inox ",
         "merchant": "amazon",
         "ean": "4008146046643",
@@ -2812,21 +2763,21 @@
     ],
     "migliori-moda": [
       {
+        "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Bianco White Black, 43 EU | Pelle Elegante e vestibilità Comoda, Suola in Gomma Aderente per Comfort e Stile quotidiani",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
+        "title": "JACK & JONES Jjigordon Jjshark Sweat Pants Viy Noos, Pantaloni sportivi Uomo, Nero, L",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
+      {
         "title": "Uniexcosm Pantaloni Lunghi Donna con Coulisse e Tasche Blu Navy S | Pantaloni lunghi donna con vita elastica, coulisse e tasche, per jogging, yoga, fitness, passeggiate e uso quoti",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "TEDD Pigiama Ragazza Unicorno 100% Cotone Lungo Biancheria da Notte Vestiti Bambina Invernale Due Pezzi Impostato Natale Regalo per Bambini 1-12 Anni",
-        "merchant": "amazon",
-        "ean": "",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "JOMIX Scarpe da Calcio Uomo Scarpe da Calcetto Uomo – Multitacchetti TF per Campi Sintetici ed Erba Artificiale – Leggere, Resistenti e Antiscivolo MOS250437 (Blu, 45)",
         "merchant": "amazon",
         "ean": "",
         "mpn": "",
@@ -3023,6 +2974,13 @@
       }
     ],
     "migliori-sneakers": [
+      {
+        "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Bianco White Black, 43 EU | Pelle Elegante e vestibilità Comoda, Suola in Gomma Aderente per Comfort e Stile quotidiani",
+        "merchant": "amazon",
+        "ean": "",
+        "mpn": "",
+        "status": "da_verificare"
+      },
       {
         "title": "PUMA Smash V2 L, Sneakers Unisex - Adulto, Nero Puma Black Puma Black, 43 EU",
         "merchant": "",
@@ -3223,13 +3181,6 @@
         "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 42.5 Rete/Sintetico",
         "merchant": "footlocker",
         "ean": "4070032492971",
-        "mpn": "",
-        "status": "da_verificare"
-      },
-      {
-        "title": "Puma MB.01 Uomo Sneakers Bianco Taglia 43 Rete/Sintetico",
-        "merchant": "footlocker",
-        "ean": "4070032492919",
         "mpn": "",
         "status": "da_verificare"
       }
